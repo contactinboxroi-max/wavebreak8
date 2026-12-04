@@ -11,6 +11,39 @@ version stale (its anti-fog, 6-posts-a-day and necklace-ad items had all closed)
 open choices below, and do only repo work. Say plainly that posting, eBay changes and Meta numbers wait for a
 machine that has the keys.
 
+## Added 2026-12-04 (cloud session): try every tool from today's reels, ON THE LAPTOP
+The owner, 2026-12-04: "do it for all the reels i've sent because we might have missed something", after the cloud
+could not run them. Today's reels and their verdicts are the last five entries of `docs/instagram-saves.md` (from
+"Sent in chat 2026-12-04, 12:36 UTC"). Read those first: what was judged is not judged again, only tried.
+**Why the laptop:** in the cloud, running downloaded code was refused by the session's safety check, the rival
+stores answered a "Verifying your connection" robot check, and web.archive.org reset every connection.
+**Rules for every tool below:** read its code before running it; clone into a folder outside the repo; run it
+without the store's keys in its environment (never from the repo folder, so `.env` is not picked up); never post,
+like, comment, follow or send anything; respect any block or robot check (no disguised browser, no copied login).
+Stop and ask the owner before anything that needs their login, a paid key or a payment.
+1. **Marketing teardown** (`coreyhaines31/marketingskills`, `skills/reverse-engineer-marketing`; read in the cloud,
+   code checked, see `docs/instagram-saves.md`). Free Quick mode on Senior Snout (seniorsnout.com), then Landscape
+   mode: `node <skill>/scripts/teardown.mjs compare seniorsnout.com shopramply.com urbantailco.com --you
+   upagaindogs.pages.dev`; plus `shopify`, `stack --months 24`, `history` on each product page. Rivals and prices
+   already known: `research/findings/2026-12-01-q-0168.md` and `q-0173.md`. Output in a scratch folder; write
+   the findings as a research finding. No paid traffic source is held: say what the timing step could not do.
+2. **Trial Reel Lab** (`corbinsylk/trial-reel-lab`, code read in the cloud, safe: Python and ffmpeg). Run it on one
+   Up Again film (for example `brand/reels/up-again/still-jumps.mp4`) to see the five versions and captions. Do not
+   post: Trial Reels need 200 followers (`experts/04_platforms/METHOD.md`), and three of its five versions are near
+   copies.
+3. **IG Audit** (`corbinsylk/ig-audit`, not read yet). Read how it gets Instagram data first; run it on @upagaindogs
+   only if it uses public data or the API key the store already holds, never a copied login.
+4. **Post-mortem and Viral Radar** (corbinsylk; repository names not known). Look on github.com/corbinsylk; if they
+   are not public, tell the owner they come only by commenting "IG" on the reel, which is the owner's choice.
+5. **Last 30 Days** (`mvanhorn/last30days-skill`, judged C on 2026-12-03). Run only the parts that need no key or
+   login (YouTube, the open web) on "dog stairs for old dogs"; skip Reddit and X.
+6. **Not tried, on purpose:** Agent Reach (its Reddit route is a browser built to pass robot checks, row 9). The
+   Notion guide's Part 4 (the framework prompt) is behind Notion's sign up: the owner can open it signed in.
+The other two reels of the day (caption selling, pricing) name no tool: their ideas are already recorded (the
+caption test `up-again-caption-answer-2026-12` in `product data/brand_ab.json`, the bigger bundle held behind the
+price test). **Done when:** each item above is tried or its stop is written, in one line each, under the matching
+row of `docs/instagram-saves.md`, and the owner is told in a few plain lines what was new.
+
 ## Added 2026-11-30 (laptop session, late): the scent blanket, two offers drafted
 - **Latest:** the puppy work moved from the heartbeat toy (too loud, cheap copies at $17 to $22) to the litter
   scent blanket (q-0155, q-0156). `docs/scent-blanket-offers-draft-2026-11-30.md` holds two offers: for the

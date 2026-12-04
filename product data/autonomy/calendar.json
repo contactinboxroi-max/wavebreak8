@@ -3481,6 +3481,16 @@
    "then": "If a feeling won: tell the owner, then start up-again-caption-answer-2026-12 inside that feeling. If none won: say so; the caption test keeps waiting for the next big lever's winner.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "reel-tools-laptop",
+   "due": "2026-12-05",
+   "goal": "up-again",
+   "what": "On the laptop: try every tool from the reels sent on 2026-12-04 (marketing teardown on the dog stairs rivals, Trial Reel Lab, IG Audit, Post-mortem, Viral Radar, Last 30 Days without keys), by the brief in docs/continue-work.md, section \"Added 2026-12-04\".",
+   "why": "Owner 2026-12-04: \"do it for all the reels i've sent because we might have missed something\". The cloud could not run them (safety check on downloaded code, robot checks, web.archive.org unreachable).",
+   "then": "One line per tool under its row in docs/instagram-saves.md; tell the owner what was new.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
