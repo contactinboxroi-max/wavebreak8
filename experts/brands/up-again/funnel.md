@@ -119,6 +119,7 @@ Fix, cheapest first (testing.md step 2):
    reach by anyone: a collab post with a US account (shown to that account's followers; needs a partner who accepts)
    and the account's minimum age (removes viewers under it; brings no one in). Location tag, hour, hashtags and Trial
    Reels: no source that they move the country. Both controls are the owner's to decide (outreach; an account setting).
+   Collab: owner, 2026-12-04, "No" to finding partner accounts. Minimum age: not yet decided.
 3. A paid ad chooses the country and age, a feature of Meta's ad tool; organic posting cannot. The owner's "no ads
    yet. we start organically" (2026-12-01) stands; said once here, not proposed.
 
