@@ -13,8 +13,8 @@ machine that has the keys.
 
 ## Added 2026-12-04 (cloud session): try every tool from today's reels, ON THE LAPTOP
 The owner, 2026-12-04: "do it for all the reels i've sent because we might have missed something", after the cloud
-could not run them. Today's reels and their verdicts are the last five entries of `docs/instagram-saves.md` (from
-"Sent in chat 2026-12-04, 12:36 UTC"). Read those first: what was judged is not judged again, only tried.
+could not run them. Today's reels and their verdicts are in `docs/instagram-saves.md`, from the section
+"Sent in chat 2026-12-04, 12:36 UTC" to the end. Read those first: what was judged is not judged again, only tried.
 **Why the laptop:** in the cloud, running downloaded code was refused by the session's safety check, the rival
 stores answered a "Verifying your connection" robot check, and web.archive.org reset every connection.
 **Rules for every tool below:** read its code before running it; clone into a folder outside the repo; run it
@@ -697,3 +697,11 @@ A second session did what the first structure audit left out. Read these two fil
   `python gift_counts.py --up-again`. The first address, upagain-al6.pages.dev, was deleted on 2026-12-03 (owner:
   "Just remove it completely"). The Up Again Facebook Page's website was moved to https://upagaindogs.pages.dev the same day
   and read back from Meta (calendar `up-again-facebook-link`, done).
+- **Drawn films, 2026-12-04 (owner: "Get better at code animation first. scan for useful design, editing, production,
+  whatever useful film-making skills and repos out there, and create a unique style."):** a motion kit
+  (`brand/reels/up-again/anim.py`: timing, follow-through, a camera on every frame while the drawing changes on twos),
+  one dog puppet every drawn film shares, with a walk that climbs the real steps (`dog.py`), and a 10.8 s test gag drawn
+  four ways (`gag.py`; films `style-<look>.mp4`, all four in `style-side-by-side.mp4`). Waits on the owner to pick a
+  look; Claude's pick was 4 (ink, dog in colour) with the blanket coloured so the bed reads in the first frame
+  (`style-line-dog-blanket.jpg`). The tool scan behind it: `research/findings/2026-12-04-q-0197.md`. The eight
+  books-test films (`experts/brands/up-again/briefs/2026-12-04-books-test.md`) are made after that.

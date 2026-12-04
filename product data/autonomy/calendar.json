@@ -3473,12 +3473,22 @@
    "done": false
   },
   {
+   "id": "up-again-books-test-read",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "Read the books test at 24 hours per film (python brand_post.py status --brand=up-again). In order: middle skip rate of the 4 current-way films (2026-12-07) against the 4 book films (2026-12-08); then sends plus saves per 100 reached, each arm added up; then each day's profile visits and link taps per 1,000 views (Meta) and page visits and buy taps (python gift_counts.py --up-again). Win lines, kill condition and slots: experts/brands/up-again/briefs/2026-12-04-books-test.md. Say the feeling test's read beside it. Write the read in experts/brands/up-again/results.md: win, loss or told us nothing.",
+   "why": "Owner, 2026-12-04: 'Yes' to the 3 against 3 test of the Contagious and Made to Stick books against our current way.",
+   "then": "A win is repeated before it becomes a rule (docs/testing.md step 7). If the films did not post on Dec 7 and 8, move this date to 24 hours after the last of the eight.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "up-again-read-feeling",
    "due": "2026-12-07",
    "goal": "up-again",
    "what": "Read the feeling test after 17:00 UTC (24 hours after stopped-asking posts): python brand_post.py status --brand=up-again. Skip rate of still-jumps (worry, 2026-12-06 15:00 UTC) and stopped-asking (guilt, 17:00 UTC), each at 24 hours, against the average of the four pride films (stubborn-dog, lights-out, lights-out-plan, lights-out-proud), by the rule in experts/brands/up-again/pieces/still-jumps/1-idea.md. Write a dated line in experts/brands/up-again/results.md.",
    "why": "The feeling test had no read date on the calendar (found 2026-12-04), and the caption test up-again-caption-answer-2026-12 (product data/brand_ab.json, owner \"Yes\" 2026-12-04) waits on its winner.",
-   "then": "If a feeling won: tell the owner, then start up-again-caption-answer-2026-12 inside that feeling. If none won: say so; the caption test keeps waiting for the next big lever's winner.",
+   "then": "If a feeling won: tell the owner; start up-again-caption-answer-2026-12 inside that feeling only after the books test reads (calendar up-again-books-test-read, 2026-12-09), so the two do not overlap. If none won: say so; the caption test keeps waiting for the next big lever's winner.",
    "repeat_days": null,
    "done": false
   },
