@@ -6603,3 +6603,6 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   top of the Up Again page (funnel.md, layer 6, row 38; `carried-over.md` section 2 says AI-made pictures are never
   offered as proof). "No". It stays unlabelled, as kept on 2026-12-01 ("Keep it"). Not to be raised again without new
   evidence, said first.
+- **Who the drawn look reaches:** asked whether to screenshot the Country and Age tabs of stubborn-dog and lights-out
+  at 24 hours, the only way to see which look reaches US adults (the API gives none per Reel). "Yes". Calendar
+  `up-again-drawn-crowd`, 2026-12-05.

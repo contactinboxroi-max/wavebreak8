@@ -120,6 +120,9 @@ Fix, cheapest first (testing.md step 2):
    and the account's minimum age (removes viewers under it; brings no one in). Location tag, hour, hashtags and Trial
    Reels: no source that they move the country. Both controls are the owner's to decide (outreach; an account setting).
    Collab: owner, 2026-12-04, "No" to finding partner accounts. Minimum age: not yet decided.
+   **Owner, 2026-12-04: "Yes" to screenshots of who the drawn look reaches** (stubborn-dog and lights-out, Country
+   and Age tabs at 24 hours; calendar `up-again-drawn-crowd`, 2026-12-05, with its bar written before the data).
+   This differs from fix 1: it reads which look reaches buyers, the lever q-0197 left, not skip rates.
 3. A paid ad chooses the country and age, a feature of Meta's ad tool; organic posting cannot. The owner's "no ads
    yet. we start organically" (2026-12-01) stands; said once here, not proposed.
 
