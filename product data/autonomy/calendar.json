@@ -3502,6 +3502,24 @@
    "repeat_days": null,
    "done": true,
    "note": "Done 2026-12-04 on the laptop: each tool tried or its stop written under its row in docs/instagram-saves.md; finding q-0198."
+  },
+  {
+   "id": "up-again-christmas-films",
+   "due": "2026-12-07",
+   "goal": "up-again",
+   "what": "Next Up Again film session: make the three tests the owner said yes to on 2026-12-04 (Christmas scenes; the two new topics, night pain signs and a love story; one idea in 3 versions on one day). Rows in experts/brands/up-again/carried-over.md, section 3.",
+   "why": "Owner 2026-12-04: \"Yes 2, 3, 5 but don't make the films or the ideas yet. just make sure it gets attention next time I'm making films.\" Christmas films must post before 2026-12-25.",
+   "then": "At the next film session, start each with its 1-idea.md and question chain; Christmas first. A Christmas film claims nothing about arriving by Christmas unless the delivery record shows it.",
+   "repeat_days": null
+  },
+  {
+   "id": "up-again-stories-refill",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Up Again's daily Story: the scheduled week (story-* lines in product data/reel_schedule.json) ends 2026-12-10. Add the next week from films already posted with no AI footage (reel_schedule.py add ... --not-ai --story).",
+   "why": "Owner 2026-12-04: \"yes 4, now\" to one Story a day from films we already have.",
+   "then": "Add 7 more story lines and commit; check brand_stories.json shows the week posted.",
+   "repeat_days": 7
   }
  ]
 }
