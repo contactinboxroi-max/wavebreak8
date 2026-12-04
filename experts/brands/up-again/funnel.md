@@ -328,4 +328,52 @@ cover picture), or the grid crop set by hand in the app.
 the page itself.
 
 ## Layer 6: believes the page
-Not started.
+**Judged on:** buy taps for each page visit (the page's own count, `python gift_counts.py --up-again`; it counts
+visits, buy taps, payments and non-US buyers, and nothing in between, so where on the page a visitor stops is not
+known). What the buyer must believe is already written, not worked out again: the nine beliefs
+(`../../../docs/upagain-necessary-beliefs-2026-12-01.md`) and the check of every part
+(`../../../docs/upagain-lander-check-2026-12-01.md`).
+
+**Read for this walk (2026-12-04, about 12:00 UTC):** the live page at iPhone 13 size (390 by 664), screen by screen,
+opened with `?src=test` so the count leaves it out; its load measured from this machine (not a phone's network). The
+owner sent a Reel the same day (nick_saraev, "5 Claude plugins for 10x Better UI Designs": "Most AI websites look the
+same. You can spot them from a mile away."), read through Instagram's embed; it is one input for row 38.
+
+### What was measured
+- **10 visits from strangers since 2026-12-03 (8 from Facebook, 2 elsewhere, 0 from Instagram), 0 buy taps.** At even
+  5 buy taps for each 100 visits, 10 visits bring 0.5, and none happens 6 times in 10: no leak can be shown.
+- **Load:** the largest picture drawn at 0.66 s, the page loaded at 1.7 s, 19 files, about 1.0 MB. No leak found.
+
+### The visitor's small yeses, in order
+| # | Moment | The thought (the tiny yes) | The condition it needs | What the page shows | Status |
+|---|---|---|---|---|---|
+| 31 | first screen | "This is about my old dog and the bed." | the first screen says it in a picture and a line | the banner (free US shipping, ships from the USA, 3 to 8 days), "For dogs who have been with you a long time", a dog climbing the steps to a smiling owner, "Your old dog, back on the bed. On its own." | no leak found, judged |
+| 32 | first two screens | "My dog will actually use them." (belief 1) | a promise and a plan for a shy dog | "Your dog uses them within 14 days, or your money back. Keep the steps."; the first three days plan; "Some dogs need a few days" | answered (beliefs doc) |
+| 33 | second screen on | "They reach my bed; they suit my dog." (3, 4) | the height and weight limits, and how to check | the ten second check, the size table, "small dogs up to 25 lb" | answered |
+| 34 | lower | "They won't tip and hurt my dog." (2) | the top piece shown firm | "non slip bottom"; "zip them fully and check the top is firm" | weak (beliefs doc) |
+| 35 | the price | "Worth $69, not $30 to $40 on Amazon." (5) | the edge over Amazon said first | $89 struck, "Launch price: $69 for the first 50 families"; the 994 ratings are "sold elsewhere under another name", which a visitor can search for, and the same unit sells at $36.99 there | weak (beliefs doc) |
+| 36 | the price | "It arrives soon, before Christmas." (6) | a date | "3 to 8 days", "Order by December 14 for Christmas" | answered |
+| 37 | lower | "This shop is real; I'll get my money back." (7) | a real business, a way to pay that protects the buyer | PayPal and card, the policies page; "a small shop run by one person", a personal Gmail address, a free host's address (layer 5); no reviews of its own yet | weak: grows only with sales (beliefs doc) |
+| 38 | throughout | "This is real, not made up." | nothing that reads as fake | judged: the layout has none of the usual signs of an AI-made site (no gradients, glowing cards or emoji; plain type, a warm palette). The first and largest picture is AI-made (the owner's Gemini, 2026-12-01) and carries no label, the same woman as in the AI films; the other photos are labelled "A buyer's own photo" or "Maker's photo". Owner, 2026-12-01: "Keep it" | judged; the owner's decision stands |
+| 39 | any screen | "OK, I'll get them." | the buy button always in reach | "GET THEM" stays at the bottom of every screen; PayPal, Pay Later and card in the buy box | no leak |
+
+### Leaks and fixes
+**No leak can be shown in this layer yet:** 10 visits, 0 buy taps, and no count of where on the page a visitor
+leaves. Way: measure, done above. The page's own test is already written: the price, from paid order 51
+(`../../../docs/testing.md`, the Up Again page row).
+
+**The weak beliefs are known and written** (2, 5, 7: `../../../docs/upagain-necessary-beliefs-2026-12-01.md`); not
+worked out again here.
+
+**The Reel's point (38):** where the page could read as made up is its first picture, not its layout, and that picture
+is the owner's choice. A new design could not be judged on 10 visits, so it is not proposed. Its five plugins were not
+checked for whether they exist or are safe; adding one would be the owner's yes.
+
+**Said once, for the owner (38):** `carried-over.md`, section 2, says AI-made pictures are never offered as proof. The
+unlabelled first picture shows a dog climbing the steps, at the top of a page whose commonest worry is "my dog won't
+use them" (belief 1). The owner kept it on 2026-12-01, before that line was written on 2026-12-03.
+
+**Follow it down (testing.md step 8):** no buy tap yet, so layers 7 and 8 have nothing to read.
+
+## Layers 7 and 8: buys, keeps it
+Not started: 0 buy taps, 0 payments.
