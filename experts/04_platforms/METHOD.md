@@ -109,3 +109,12 @@ Each line: the fact, its source, the date read, and the finding that holds the e
 - 2026-12-01 (research/findings/2026-12-01-q-0070.md): the AI label cannot be read from TikTok page data (field empty on all 17 held posts, including one earlier read as labelled); no same-account labelled/unlabelled pair could be built, so the label's effect on reach is unknown.
 
 - 2026-12-02 (research/findings/2026-12-02-q-0081.md): TikTok discover (tag) pages carry no list of videos in their HTML, and WebSearch returns them and news write-ups rather than posts, so a "top posts of a tag" cannot be built from here; only posts whose URL is known can be read (tikwm single lookup works).
+
+**Instagram, who a new account's Reel is shown to first (2026-12-04)**
+- research/findings/2026-12-04-q-0197.md: Meta names no country, language or location rule for a Reel's first viewers;
+  they are "a small audience of people we think will enjoy it", matched by interest (people who engaged with similar
+  Reels). Country enters as one ranking signal, time spent on the Reel by viewers from your country. Two documented
+  controls change who can see a Reel, neither measured for reach: a collab post (shown to the partner's followers once
+  they accept; the API takes up to 3 collaborators) and a professional account's minimum age (removes viewers under it,
+  everywhere or by country). Location tags count for Feed only; hashtags for Search only; no source shows hour, region,
+  phone or VPN moves a Reel's country.

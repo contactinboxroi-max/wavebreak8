@@ -55,7 +55,10 @@ the sound is comes from each piece's `5-check.md`.
   arm, about 3 films an arm at today's reach. The opening words test's win line (10 points, written before the data)
   sits inside that noise, so a gap of 10 to 12.6 points there is a lead, not a finding.
 - **B against climb-again** (38.3% against 42.1%) is within chance: whether B's picture (the problem shown) adds
-  anything beyond the soun**Possible leak 1: near copies may reach almost no one (0a). Not known; corrected 2026-12-04 after the owner asked
+  anything beyond the sound cannot be told yet.
+
+### Leaks and fixes
+**Possible leak 1: near copies may reach almost no one (0a). Not known; corrected 2026-12-04 after the owner asked
 "How do you know?".** Way: measure, on the owner's date. What is measured: will-she-use-teach reached 14 people against
 its original's 106 (Meta, read about 10:10 UTC and again about 11:00 UTC, unchanged; 7 and 9 hours after posting),
 and it is the same film with only the opening words changed (frames compared). What is not known is why. Three
@@ -70,8 +73,6 @@ cases by then. lights-out against stubborn-dog: the same caption (checked word f
 picture and words in the first 3 seconds (the drawn lines wobble differently, so not identical pixels), different
 from 3 s to 13 s, and the same last 2 seconds. An earlier version of this file proposed holding the four copies; that
 is withdrawn, since it would remove the cases that answer the question.
-
-he schedule, so it needs the owner's yes.
 
 **Leak 2: silent openings (1).** Way: measure, done above. Already closed: all 8 queued films carry sound from the
 start (mean -20.3 to -21.9 dB over the first 3 seconds; the loudest moment in the first half second -6.2 to -14.0 dB
@@ -112,6 +113,12 @@ Fix, cheapest first (testing.md step 2):
    (priority 1). Not known whether it finds anything: earlier platform questions here often ended with no public
    source (view to profile visit, 2026-11-23; Trial Reels reach, 2026-11-24; the AI label's effect, q-0070). Any lever
    it names is still a guess until tried, and reading a try needs the app.
+   **Answered 2026-12-04** (`../../../research/findings/2026-12-04-q-0197.md`): Meta names no country or age rule for
+   a Reel's first viewers; it says they are matched by interest (people who engaged with similar Reels), so the film's
+   look picks the first crowd and no organic setting picks the country. Two documented controls, neither measured for
+   reach by anyone: a collab post with a US account (shown to that account's followers; needs a partner who accepts)
+   and the account's minimum age (removes viewers under it; brings no one in). Location tag, hour, hashtags and Trial
+   Reels: no source that they move the country. Both controls are the owner's to decide (outreach; an account setting).
 3. A paid ad chooses the country and age, a feature of Meta's ad tool; organic posting cannot. The owner's "no ads
    yet. we start organically" (2026-12-01) stands; said once here, not proposed.
 
