@@ -637,16 +637,26 @@ code read before running, run with no store keys in its environment; nothing pos
    payoff ("No more jumping.", 9.0 to 12.0 s) moved to the front, 18.05 s, which gives the ending away first; zoomed
    and faster (its rule for burned-in words); zoomed 5%; 5% faster. Captions written to scratch only. Nothing new:
    the one useful version (a different opening) is already our own A/B, and posting stays closed (followers).
-3. **IG Audit** (eb465b3): read; public data only (logged-out browsing and yt-dlp, no cookies), so it may run. Its
-   rubric scores a personal creator (a face photo, a pinned post "introduces the person"), a poor fit for a product
-   brand; @upagaindogs read logged out (1 follower; name field, bio, offer and link already in place; no highlights
-   seen). The competitor half (about 40 reels downloaded and transcribed at a human pace) was not run: the transcriber
-   crashes here, and proven references for Up Again already come from vidIQ's outlier search
-   (`experts/brands/up-again/evidence.md`).
-4. **Post-mortem** (`corbinsylk/post-mortem` 38d2c9c, public after all): read. It needs a screenshot of a reel's
-   retention graph from the Instagram app's Insights, which only the owner's phone has (the API gives no per-second
-   curve). Can run the day the owner sends one screenshot. **Viral Radar:** not public (his 7 public repositories
-   listed 2026-12-04); it comes only by commenting "IG" on his reel, the owner's choice.
+3. **IG Audit** (eb465b3): ran in full after the owner's "try again" (2026-12-04), faster-whisper fixed by running it
+   on the processor (`device="cpu"`; the graphics card setting crashed). Rivals picked by me: @myturnpaws (lift
+   harness brand, 2,993 followers), @seniordogdoc (vet, 197,268), @thelittlepomdad (7,459); 25 reels downloaded and
+   read. Scores out of 100: Up Again 54, myturnpaws 73, seniordogdoc 83, thelittlepomdad 52. Points lost, most first:
+   nothing pinned (12), no highlights (7, app only), no Story (7), small cover words (4), bio line 1 names the
+   product not the follower's gain (4). Its winners against flops on our 10: the two 3 view reels went up the same
+   day as the 194 and 142 view ones in the same look, and opened on a still dog; the top three open on the dog
+   moving toward the bed. Its gaps (topics carrying rivals' best reels that we never touch): signs of aging and pain
+   (seniordogdoc 237,276 and 51,223), a love and loss story (644,406), holidays (myturnpaws 118,700 and 98,600).
+   New evidence, not acted on: @myturnpaws posts several AI versions of one stairs scene with the same caption,
+   views 1.5K to 36.7K for one idea and 711 to 118.7K across the account, which bears on our near copies rule in
+   `experts/04_platforms/METHOD.md`; @thelittlepomdad's presenter is marked #syntheticperformer #ad (an AI person
+   in a paid Amazon promotion). Report in the session's scratch folder only, not kept.
+4. **Post-mortem** (`corbinsylk/post-mortem` 38d2c9c, public after all): ran. The retention graph came from the
+   Instagram app in BlueStacks as @upagaindogs (Profile, Your dashboard, Content, the reel; the reel's own menu has
+   no insights item), so no owner phone is needed. On the 2 a.m. reel (B-2am, 5.84 s): 38.3% skipped; the main drop
+   is at 1.88 s, inside the opening, 33.2 of 100 viewers lost while the dog sleeps and nothing moves. Its close
+   rewrite: start at 1.25 s on him standing, bigger words; its bolder one opens on a line about a year of 2 a.m.
+   asks, then the steps. One reel, one graph: a reading, not a rule. **Viral Radar:** not public (his 7 public
+   repositories listed 2026-12-04); it comes only by commenting "IG" on his reel, the owner's choice.
 5. **Last 30 Days** (`mvanhorn/last30days-skill` f9dadca): ran on "dog stairs for old dogs" with YouTube, Hacker News
    and GitHub only, no keys, no browser cookies, its downloaded native core switched off (Reddit, X, TikTok,
    Instagram excluded). 5 YouTube videos and 3 Hacker News stories, only 1 of 8 dated in the last 7 days; nothing
