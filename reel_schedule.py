@@ -3,8 +3,10 @@
     python reel_schedule.py list                 what is scheduled, posted or waiting
     python reel_schedule.py check                can this machine reach Meta for every brand named in the schedule
     python reel_schedule.py run [--commit]       post what is due (dry run without --commit)
-    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>" [--not-ai]
+    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>" [--not-ai] [--story]
                                                  --not-ai: no AI footage in it (motion graphics, real photos), so no AI label
+                                                 --story: post the film as a Story, not a Reel (no-AI films only; the
+                                                 film name is the Story's name, recorded in product data/brand_stories.json)
 
 The one list is `product data/reel_schedule.json`. One line per film: brand, film name, file (in the repo, so a cloud run
 has it), caption, time (UTC), and the owner's words. Nothing without the owner's words is posted. Each film posts once
@@ -51,8 +53,14 @@ def posted(brand):
     return _read(REC)[0].get(brand, [])
 
 
+def stories(brand):
+    return _read(b.STORIES)[0].get(brand, []) if b.STORIES.exists() else []
+
+
 def state(e):
-    return "posted" if any(p.get("film") == e["film"] for p in posted(e["brand"])) else ("due" if _t(e["at"]) <= _now() else "waiting")
+    done = (any(x.get("card") == e["film"] for x in stories(e["brand"])) if e.get("kind") == "story"
+            else any(p.get("film") == e["film"] for p in posted(e["brand"])))
+    return "posted" if done else ("due" if _t(e["at"]) <= _now() else "waiting")
 
 
 def _eastern_day(t):
@@ -72,7 +80,7 @@ def facebook_ok(e, rows, now):
 
 def cmd_list():
     for e in sorted(entries(), key=lambda e: e["at"]):
-        print(f"{e['at']}  {e['brand']:<14} {e['film']:<18} {state(e)}")
+        print(f"{e['at']}  {e['brand']:<14} {e['film']:<18} {state(e)}" + ("  (Story)" if e.get("kind") == "story" else ""))
 
 
 def cmd_check():
@@ -106,6 +114,15 @@ def cmd_run(commit):
             continue
         if not commit:
             print(f"WOULD POST {e['brand']} {e['film']}"); did = True; did_brands.add(e["brand"]); continue
+        if e.get("kind") == "story":                     # one Story a day (owner "yes 4, now", 2026-12-04); no AI label exists
+            if e.get("ai", True):                        # for a Story, so only films with no AI footage go out as one
+                print(f"SKIP {e['film']}: a Story cannot carry the AI label"); continue
+            mid = b.send_story(e["brand"], f)
+            data, nl = _read(b.STORIES) if b.STORIES.exists() else ({}, chr(10))
+            data.setdefault(e["brand"], []).append({"card": e["film"], "file": e["file"], "at": _now().isoformat(), "id": mid,
+                                                    "by_hand": "reel_schedule.py, owner approved: " + e["approved"]})
+            _write(b.STORIES, data, nl, 1)
+            print("STORY POSTED", e["brand"], e["film"], mid); did = True; did_brands.add(e["brand"]); continue
         mid = b.publish(e["brand"], "REELS", f, caption=e["caption"], ai=e.get("ai", True))
         r = b.call(e["brand"], "GET", mid, fields="permalink,is_ai_generated")
         data, nl = _read(REC)
@@ -131,7 +148,7 @@ def cmd_run(commit):
         print("NOTHING DUE")
 
 
-def cmd_add(brand, film, file, caption, at, words, not_ai=False):
+def cmd_add(brand, film, file, caption, at, words, not_ai=False, story=False):
     if brand not in b.BRANDS:
         sys.exit(f"unknown brand {brand}")
     if not (HERE / file).exists():
@@ -143,6 +160,8 @@ def cmd_add(brand, film, file, caption, at, words, not_ai=False):
     line = {"brand": brand, "film": film, "file": file, "caption": caption, "at": at, "approved": words}
     if not_ai:
         line["ai"] = False
+    if story:
+        line["kind"] = "story"
     data["entries"].append(line)
     _write(LIST, data, nl, 1)
     print("scheduled", brand, film, at)
@@ -154,5 +173,6 @@ if __name__ == "__main__":
     if a[:1] == ["list"]: cmd_list()
     elif a[:1] == ["check"]: cmd_check()
     elif a[:1] == ["run"]: cmd_run("--commit" in a)
-    elif a[:1] == ["add"] and len([x for x in a if x != "--not-ai"]) == 7: cmd_add(*[x for x in a[1:] if x != "--not-ai"], not_ai="--not-ai" in a)
+    elif a[:1] == ["add"] and len([x for x in a if x not in ("--not-ai", "--story")]) == 7:
+        cmd_add(*[x for x in a[1:] if x not in ("--not-ai", "--story")], not_ai="--not-ai" in a, story="--story" in a)
     else: sys.exit(__doc__)
