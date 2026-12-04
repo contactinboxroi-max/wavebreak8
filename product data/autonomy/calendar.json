@@ -2712,8 +2712,9 @@
    "due": "2026-12-04",
    "goal": "orders",
    "what": "Mask 3 pack, first order from One Cart Market Store (eBay 22-15418-41803, buyer shown delivery by December 4): read its tracking and any buyer message or feedback, and tell the owner whether anything says the masks differ from the listing photos",
-   "why": "One Cart's photos show a dark eye opening on the grin and the moustache; whether the eye area matches the listing photos was not confirmed when the supplier was switched on 2026-11-17. The old unpaid AliExpress order 1124194316296963 must not be paid.",
-   "then": "python order_guard.py for the order's state; read buyer mail. If a buyer says the masks differ, show the owner before any change to the listing."
+   "why": "One Cart's photos show a dark eye opening on the grin and the moustache; whether the eye area matches the listing photos was not confirmed when the supplier was switched on 2026-11-17. The old unpaid AliExpress order 1124194316296963 must not be paid. 2026-12-04 (daily operator): order_guard reads it DELIVERED 2026-11-28 (eBay); no buyer mail waiting and no feedback from this buyer yet (feedback_prep: arrived 5 days ago). Nothing says the masks differ from the photos.",
+   "then": "python order_guard.py for the order's state; read buyer mail. If a buyer says the masks differ, show the owner before any change to the listing.",
+   "done": true
   },
   {
    "id": "double-take-film-clips-2-3",

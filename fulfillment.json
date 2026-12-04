@@ -865,39 +865,12 @@
           "components": [
             {
               "name": "Fishing pliers, black handle, pliers only (no lanyard)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256806910822548.html",
+              "supplierUrl": "https://www.aliexpress.us/item/1005007307538297.html",
               "isChoice": null,
-              "variantPick": "Color: Black 1 piece (sku 12000039391496531)",
-              "cost": 2.21,
-              "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Black 1 piece (sku 12000039391496531). Backup read 2026-11-18: $2.21, stock 8, photos different. Choice not read; the cart is the authority.",
-              "backups": [
-                {
-                  "supplierItem": "1005007307538297",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005007307538297.html",
-                  "option": {
-                    "Color": "Black 1 piece"
-                  },
-                  "skuId": "12000040184135223",
-                  "cost": 2.31,
-                  "stock": 7,
-                  "photoMatch": "different",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 7,
-                      "max_delivery_days": 13
-                    }
-                  ],
-                  "read": "2026-11-30",
-                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
-                  "store": "Shop1103754511 Store",
-                  "sharesStock": false
-                }
-              ],
+              "variantPick": "Color: Black 1 piece (sku 12000040184135223)",
+              "cost": 2.31,
+              "note": "SWAPPED 2026-12-04 by backups.py from 3256806910822548 (see `replaced`, do not re-order it). Pick Color: Black 1 piece (sku 12000040184135223). Backup read 2026-11-30: $2.31, stock 7, photos different. Choice not read; the cart is the authority.",
+              "backups": [],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
@@ -906,9 +879,17 @@
                   "variantPick": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
                   "isChoice": true,
                   "replaced": "2026-11-18"
+                },
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256806910822548.html",
+                  "cost": 2.21,
+                  "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Black 1 piece (sku 12000039391496531). Backup read 2026-11-18: $2.21, stock 8, photos different. Choice not read; the cart is the authority.",
+                  "variantPick": "Color: Black 1 piece (sku 12000039391496531)",
+                  "isChoice": null,
+                  "replaced": "2026-12-04"
                 }
               ],
-              "skuId": "12000039391496531"
+              "skuId": "12000040184135223"
             }
           ],
           "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
