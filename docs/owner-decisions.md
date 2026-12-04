@@ -6594,3 +6594,21 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   page's full source, behind a tap. `bash cloudflare/upagain/deploy.sh main`; checked on https://upagaindogs.pages.dev:
   every photo loads, PayPal buttons load, no console errors. The $69 arm of `up-again-price-89-2026-12` now runs on
   this page from 2026-12-03; visits before it were counted on the old page the same day.
+
+## 2026-12-04: Up Again page, design fixes from three Claude design skills, and the size picture out (owner: "1, 2")
+- **How it came:** the owner sent a reel naming three free Claude design skills (Impeccable, Taste, Emil Kowalski's;
+  `docs/instagram-saves.md`, 2026-12-04) and, to "C for now", answered "What do we care trying it?". Not installed:
+  read as methods, their scripts not run. Three readers each applied one skill to this page on a phone.
+- **1, published:** design only, every word kept except "No PayPal account needed" moved above the pay buttons. The
+  sticky GET THEM now lands on the pack and colour choices (it landed below them and then covered the buy box) and
+  steps aside while the choices or pay buttons show; the colour photo is smaller on phones, so choices, price and pay
+  fit one screen; the pay box holds the live PayPal stack's 152 px while it loads; "Checkout opens soon" shows only
+  when checkout is really closed (it showed until PayPal loaded); small text up to 13 to 15.5 px; the orange darkened
+  to #A4551F (white on it 5.39:1, was 4.41:1); 44 px tap targets, press feedback, reduced motion respected; no
+  sideways scroll at 195 px (a phone at 200% text zoom).
+- **2, published:** the maker's size picture out of the gallery (4 photos now): labelled "4-Step", it draws five
+  standing levels, while every photo of the unit shows four. Its numbers stay in the fit table.
+- **Price test:** published before any paid order, so both arms of `up-again-price-89-2026-12` run on this page.
+- **Checked:** `bash cloudflare/upagain/deploy.sh main` (pay and count tests passed); the live page's bytes match the
+  repo; at 390 px with real PayPal (visit tagged src=test): GET THEM lands with choices at 14 px and the pay buttons
+  ending at 515 of 844, the bar steps aside, PayPal and card buttons load, no console errors.
