@@ -1698,11 +1698,23 @@ def status(brand):
         if "length_s" not in p and p.get("kind") != "still":
             try:
                 import imageio_ffmpeg
-                p["length_s"] = round(imageio_ffmpeg.count_frames_and_secs(str(film_path(brand, p["film"])))[1], 1)
+                import reel_schedule
+                f = film_path(brand, p["film"])
+                if not f.exists():  # a film posted from reel_schedule.json lives where its entry says
+                    f = next(HERE / e["file"] for e in reel_schedule.entries()
+                             if e["brand"] == brand and e["film"] == p["film"])
+                p["length_s"] = round(imageio_ffmpeg.count_frames_and_secs(str(f))[1], 1)
             except Exception:
                 pass
         watch = p.get("ig_reels_avg_watch_time")
-        watch = f"{watch / 1000:.1f}s of {p.get('length_s', '?')}s" if watch is not None else "?"
+        skip = (p.get("reels_skip_rate") or 0) / 100
+        stayed = ""
+        if watch is not None and p.get("length_s") and skip < 1:
+            # Those who stayed past 3 s: the skippers watched 0 to 3 s each, so the stayers' average lies between
+            # these two (arithmetic, funnel.md layer 2). Over 100% means they watched it again.
+            lo, hi = (watch / 1000 - 3 * skip) / (1 - skip), watch / 1000 / (1 - skip)
+            stayed = f" (past 3 s: {100 * lo / p['length_s']:.0f}% to {100 * hi / p['length_s']:.0f}% of it)"
+        watch = f"{watch / 1000:.1f}s of {p.get('length_s', '?')}s{stayed}" if watch is not None else "?"
         kept = (p.get("shares") or 0) + (p.get("saved") or 0)
         print(f"{p['at'][:16]}  {p['film']:<16} views {p.get('views')}  reach {p.get('reach')}  "
               f"skip {p.get('reels_skip_rate')}%  watch {watch}  shares {p.get('shares')}  saves {p.get('saved')}  "

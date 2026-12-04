@@ -128,4 +128,66 @@ old look of the dog (2, judged only), the AI look against the drawn one (4), the
 waits its turn behind the big levers (testing.md step 3).
 
 ## Layer 2: watched to the end
+**Judged on:** how much of the film the people who stayed past 3 seconds watched. Meta gives average watch time for
+all views and the skip rate; the stayers' share is computed (testing.md: compute). The skippers watched 0 to 3 s each,
+so the stayers' average lies between two bounds; over 100% means they watched it again. `python brand_post.py status`
+prints it for every film since 2026-12-04 ("past 3 s: X% to Y% of it"). Why it matters: Instagram names average watch
+time among its top signals (`../../../research/findings/2026-11-30-q-0133.md`); on 39 mask Reels, average watch
+seconds ranked a pushed film above one that was not 68% of the time, weaker than skip rate's 83% (`carried-over.md`,
+section 1).
+
+**Read for this walk (2026-12-04, about 11:00 UTC):** Meta's numbers for the 9 posted films; frames every 0.5 s of the
+6 with over 100 views and of two queued drawn films (stubborn-dog, stopped-asking); shot changes found by ffmpeg; the
+card words and timings of will-she-use from its script (`brand/reels/up-again/reel_will_she_use.py`).
+
+### What was measured (computed 2026-12-04)
+| Film | Length | Watched, all views | Stayers past 3 s watched |
+|---|---|---|---|
+| B "2 a.m." (one shot) | 6.0 s | 85% | 108% to 139% |
+| A "every night" (one shot) | 6.8 s | 72% | 111% to 175% |
+| night-pain back (41 views) | 10.3 s | 66% | 118% to 159% |
+| night-pain floor | 10.9 s | 50% | 89% to 135% |
+| climb-again | 12.7 s | 62% | 90% to 107% |
+| will-she-use (product cards) | 9.8 s | 48% | 63% to 91% |
+
+will-she-use-teach (17 views), c-her-hand and e-he-waits (3 each): too few to read. Lengths of the five films posted by
+hand were measured on the Reels downloaded from Instagram (no repo file), the rest on the repo file.
+
+**What it says:** on 5 of these 6 films, the people who got past 3 seconds watched to the end or near it (worst case
+89% to 118%), and on the two one-shot films of 6 to 7 seconds they watched it again. So for these films the viewer
+is lost in the first 3 seconds (38.3% to 62.3% left there), not after. The one exception is will-she-use, the film of
+product cards: even in the best case its stayers left with about 1 to 3.6 seconds still to play.
+
+**What it cannot say:** it is an average: a few who watch twice can hide many who left halfway. One film's exception
+cannot be split from its causes: will-she-use differs in everything (no dog, product from the first frame, fast
+cards, a sales card at the end). And it says nothing yet about the 15 s drawn films now queued, the first this long.
+
+### The viewer's small yeses, in order (3 s to the end)
+| # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
+|---|---|---|---|---|---|
+| 8 | 3 s on | "I still don't know how this ends." | the first words leave a question the next shots keep open | "2 a.m. Again." (what happens?), "He used to just jump." (and now?), "He's 15. He does not accept help." (so how does he get up?). will-she-use answers its own question in its words at 1 s ("A 3 day plan.") and spends the rest listing the plan | judged only |
+| 9 | every few seconds | "Something new is happening." | a new picture, move or line before attention runs out | the longest stretch with nothing new: climb-again 3.5 to 7.4 s (the dog sits and looks up), floor about 3.5 to 6.5 s; the drawn films change at least every 2.5 s, then end on a still card for 2.5 s. climb-again's stayers still watched 90% to 107% | no leak found |
+| 10 | as words show | "I can read this in time." | words held long enough. Netflix's limit for adult subtitles: up to 20 characters a second (its English timed text style guide, read 2026-12-04) | the AI films hold one short line the whole film (2 to 3 a second); the drawn films 12 to 14; will-she-use 18.6 (its opening, 41 characters in 2.2 s) and 17.2 (31 in 1.8 s; 25.6 counting the Day pills) | close to the limit on will-she-use only; a lead |
+| 11 | when the product shows | "This is turning into an ad." | the product comes as the answer to the dog's problem; the sales card last and short | B, A, back and floor show no product and no sales card; climb-again brings the steps at 7.5 s as the answer and has no sales card; will-she-use is the product from the first frame and ends on 2.6 s of "A buyer's own photo" and "Link in bio"; all 8 queued films end on 2.5 s of the same card | **possible leak 4**, one film |
+| 12 | the last beat | "Aww. That's what I hoped." | the last beat answers the question with a feeling | climb-again: he climbs up to her; B: she strokes him; floor: he lies on the floor, no answer; the drawn films: he sleeps on the bed, then the card | judged only |
+| 13 | the end | "Again." | the end runs back into the start | B and A (one shot, 6 to 7 s): watched again (above) | measured on two films |
+
+### Leaks and fixes
+**Possible leak 4: the sales card at the end (11). One film; the cause is not known.** Way: measure, on reads already
+on the calendar. will-she-use is the only posted film with the card and the only one whose stayers left before the
+end, but it differs in everything else too. It matters now because all 8 queued films end on the card, from 12.5 s of
+15 s on the drawn ones, and it is where the film asks for the link (layer 5: 2 link taps so far). Written before
+their data, on the calendar read of 2026-12-06 (`up-again-read-opening-words`): a drawn film whose best case reads
+under 83% of the film (12.5 of 15 s) lost its stayers at or before the card; a worst case of 90% or more means they
+watched it; between, told us nothing. No new film and no screenshot: `status` already prints it.
+
+**Not a leak on these counts:** stretches of up to 4 s with nothing new (9), the end of a short one-shot film (13).
+**Still to test, already rows in `carried-over.md`:** length (the drawn films are 15 s, against 6 to 13 s measured);
+"Link in bio" on the last card only. Each waits its turn behind the big levers (testing.md step 3).
+
+**Follow it down (testing.md step 8):** watching to the end has brought no sends, saves or comments on any of the 9
+films, B included, whose stayers watched it more than once. So between here and a sale, the next leak to open is
+layer 3.
+
+## Layer 3: moved (sends, saves, comments, follows)
 Not started.
