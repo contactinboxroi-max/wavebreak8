@@ -216,7 +216,7 @@ their share counts) and `../../../research/findings/2026-12-02-q-0196.md` (976 c
 | # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
 |---|---|---|---|---|---|
 | 14 | during | "That's my dog", or "that's Mom's dog." | the viewer has, or knows, a small old dog, and sees one doing a thing they know | the crowd: B 67% Iran, will-she-use 52.8% aged 13 to 17 (layer 1, leak 3); the dog: the AI terrier does not look old at a glance (layer 1, row 2); the moments (2 a.m., the failed jump, sleeping on the floor) are ones owners describe in `audience.md` | rests on leak 3 |
-| 15 | the end | "Aww", or a laugh. | the last beat pays the feeling off | 4 of the 6 read films end on worry or sadness with no relief (B, A, floor, back); climb-again ends on relief; the drawn films on a laugh ("His idea, obviously.") | open: the feeling test (still-jumps, stopped-asking against the pride films, read 2026-12-07) |
+| 15 | the end | "Aww", or a laugh. | the last beat pays the feeling off | the AI films end tender with the problem still there: she lifts him up (A, back), strokes him at the bedside (B), or he lies alone on the floor (floor); climb-again ends on him climbing up by himself; the drawn films on a laugh ("His idea, obviously."). Corrected 2026-12-04 after looking at A and back frame by frame | open: the feeling test (still-jumps, stopped-asking against the pride films, read 2026-12-07) |
 | 16 | after | "Someone should see this." | a person comes to mind, and sending it costs nothing socially | 3% of comments under the big posts tag someone (q-0196); a sent film says something about the sender | judged only |
 | 17 | after | "Sending this doesn't make me look like I'm forwarding an ad, or AI." | no sales card, nothing that reads as fake | 7 films carry Meta's AI label; will-she-use and all 8 queued films end on "Link in bio"; under the AI mask films strangers wrote "Straight AI slop" (`../old-man-winter/results.md`, 2026-11-26) | lead, not measured here |
 | 18 | after | "I'll need this later." (save) | something useful to come back to | only will-she-use (the 3 day plan) offers it: 0 saves of 106 reached | one film |
@@ -244,4 +244,50 @@ rests on layer 1's leak 3 (the right crowd); a viewer with no old dog has no one
 comment, so some viewers skip this layer and go straight to the profile. Layer 4 is next.
 
 ## Layer 4: curious (opens the profile)
+**Judged on:** profile visits for each 1,000 views. Meta gives profile visits for the account by day only, never for
+one Reel (`../../../docs/testing.md`), so a film cannot be judged on this alone.
+
+**Read for this walk (2026-12-04, about 11:30 UTC):** Meta's account numbers by day; the page's own count by source
+(`python gift_counts.py --up-again`); the captions in `product data/reel_schedule.json`. Already worked out, not again:
+how many views it takes to see a change in profile visits (`../../../research/findings/2026-11-23-q-0039.md`), and the
+mask brand's comment word (`carried-over.md`, section 1, corrected today).
+
+### What was measured
+| Meta's day | Views | Reached | Profile visits | Bio link taps |
+|---|---|---|---|---|
+| 2026-12-01 | 144 | 115 | 0 | 0 |
+| 2026-12-02 | 482 | 341 | 3 | 2 |
+| 2026-12-03 | 145 | 121 | 0 | 0 |
+| 2026-12-04 (so far) | 1 | 1 | 0 | 0 |
+
+- **3 visits for 772 views, 3.9 for each 1,000, all on one day.** Whether any were the owner's own other accounts on the
+  day the account was set up is not known. The mask brand had 5.4 for each 1,000 (55 on 10,177 views, 2026-11-16 to
+  11-23) and 2.1 (15 on 7,027, 11-23 to 11-25): at those rates 772 views bring about 2 to 4, so 3 is ordinary.
+- **Since the page began counting (2026-12-03), Instagram sent it 0 visits;** the 10 counted came from Facebook (8)
+  and elsewhere (2).
+- **Can a change be seen here? Computed in q-0039:** a doubling of profile visits needs about 4,300 views a side; at
+  today's 150 to 480 views a day that is 9 to 29 days a side. Only a large change shows, and slowly.
+
+### The viewer's small yeses, in order
+| # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
+|---|---|---|---|---|---|
+| 21 | the end | "Where do I get those?" | the steps are seen working, so there is a thing to look for | 4 of the 6 films read (B, A, floor, back) show no steps at all; climb-again shows them from 7.5 s, will-she-use from the first frame; all 8 queued films show them | lead, judged: the first films gave a viewer nothing to look for |
+| 22 | the end | "I need that, now." | a small old dog at home who cannot get up, in the US | layer 1, leak 3: most viewers so far were outside the US or under 25 | rests on leak 3 |
+| 23 | the end | "There's more where this came from." | a face, a dog or a series the viewer would want again | no recurring dog yet (`carried-over.md`, "Not carried over"); the drawn films share one dog from 2026-12-04 | open |
+| 24 | the end | "I know where to tap." | an ask that says where: "Link in bio", the account name | Instagram shows the name under every Reel; "Link in bio" only on will-she-use's last card and on all 8 queued; no caption says where to buy | open (the "Link in bio" row in `carried-over.md`) |
+
+### Leaks and fixes
+**No leak can be shown in this layer yet.** 3 visits on 772 views sits inside our past rates, and only a doubling
+could be seen, in weeks. Way: compute, done above.
+
+**A lead (21):** the first films showed no steps, so even a viewer who felt the problem had nothing to look for. From
+2026-12-04 every film shows the steps and ends on "Link in bio". That is many changes at once, so it is a lead, never a
+test: the weekly count (calendar `up-again-weekly-count`, 2026-12-10) compares profile visits for each 1,000 views
+against 2026-12-01 to 03 (3 on 772).
+
+**A path around this layer, already tried on the masks:** a comment word answered with the link by message skips the
+profile. It works on the key (`carried-over.md`, section 1, corrected today), but no stranger commented the word in
+its first two and a half days on the masks, and Up Again has no comments at all (layer 3). Not proposed.
+
+## Layer 5: taps the bio link
 Not started.

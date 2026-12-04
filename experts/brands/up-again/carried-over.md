@@ -27,9 +27,15 @@ is applied as settled, never tested again (root `CLAUDE.md`: never learn the sam
   taps, 35 tagged page visits, 3 buy taps and 0 payments. (`../old-man-winter/results.md` 2026-11-23 and 2026-11-26.)
   **Here:** a film is also judged on profile visits and link taps for each 1,000 views, then sales. The bio says
   "Check in 10 seconds below" but no link is set (`product.md`): fix before films post.
-- **A comment word cannot get the link by message on this key.** Tried twice, refused: "(#230) Requires
-  instagram_manage_messages permission". (`../old-man-winter/results.md` 2026-11-23.) **Here:** no "comment STEPS for
-  the link" until that permission exists.
+- **A comment word can get the link by message; strangers did not use it.** Corrected 2026-12-04: this line said the
+  key could not send one, from the first two tries of 2026-11-23 ("(#230) Requires instagram_manage_messages
+  permission"). The same day the owner added the permission and a second key: the third and fourth tries sent the
+  link, to the owner and to the owner's other account, and it arrived ("it arrived, switch it on"). The word then ran
+  on the mask films: in its first two and a half days, about 7,027 views, no stranger commented it (all 25 MASK
+  comments were the owner's own). (`../../../docs/owner-decisions.md` 2026-11-23 and 2026-11-25.) Not proven: a
+  message to a true stranger. **Here:** Up Again's key holds `instagram_manage_messages` (read 2026-12-04), but
+  `comment_reply.py` knows only the mask account; a comment word needs comments, and Up Again has none (`funnel.md`,
+  layer 3).
 - **There is a ceiling at the second audience.** 60 mask Reels: 49 at 42 to 887 views, 11 at 1,309 to 2,185, none
   above 2,185. The cause is not known. (`../old-man-winter/results.md` 2026-11-30.) **Here:** a film past about
   2,200 views would be the first sign of a third audience.
