@@ -577,3 +577,12 @@ they would go up by hand in the app. The useful part, the same film with differe
 already runs (lights-out-plan and lights-out-proud, scheduled 2026-12-05). Running its code here was refused by this
 session's safety check. Looking up the other three repositories was refused the same way (ig-audit, shown on screen;
 post-mortem and viral-radar, names guessed).
+
+### Sent in chat 2026-12-04, about 13:10 UTC (one link, no words)
+
+Read the same way as reel/DgBDtqvznz_ above: the public file from the embed page, logged out, heard in full with
+faster-whisper base.en, seen one frame every 2 seconds, file deleted after.
+
+| Link | Read | Pile | Verdict |
+|---|---|---|---|
+| reel/Dgf5ciHoV_q | `bymoussari` (68K followers, a coach who sells a 1:1 program), 61.1 s, 163 likes, 51 comments as shown logged out. Talk to camera with screen inserts, "Caption selling". In Claude's words: end the film on an open loop that only the caption closes; while the viewer reads, the film keeps replaying, which he says adds watch time and so reach. The caption then closes the loop with something of real value, adds 2 to 3 lines of proof that you know your work, and ends on a new open loop that only a comment closes (comment a word for a free guide, then a call or a message). His claims, not checked: one video of his at 920K views this way, another creator about 10,000 followers from her caption, 3 of his last 5 clients came from this video. | Reels, captions | **Already known, not learned again:** the comment-for-a-link ending cannot run here, Meta refused messages on this key twice ("(#230) Requires instagram_manage_messages permission", `experts/brands/up-again/carried-over.md`); and stores that sell a product keep the caption to the ask alone (measured first hand on 2026-11-23, `experts/brands/old-man-winter/results.md`), while his long caption is a coach's shape. **New, unmeasured:** a film that ends on a question its caption answers, read on replays and watch time. Up Again's will-she-use-teach already carries its answer in the caption (the 3-day plan). Kept as one variable to test after the bigger levers (who the film is for, the feeling, the format), per the owner's order of 2026-12-03; not added to any brief. |
