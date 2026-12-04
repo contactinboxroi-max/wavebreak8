@@ -99,6 +99,10 @@ competing listings; Amazon's price is proof of what buyers pay today, not a cap.
   angle, the cover and the base are no edge.
 - **Our edge, if any:** the height chosen for the bed and dog; grip for the dog's hind paws; a "uses them or your
   money back" promise. **Our weakness:** China, 7 to 13 days, three parcels, against their US shipping.
+- **2026-12-04, the teardown tool run from the laptop (`research/findings/2026-12-04-q-0198.md`):** Senior Snout's
+  first web certificate is dated 2026-09-30, so it is about two months old. All three rivals are Shopify stores; Senior
+  Snout and Urban Tail run Google Ads tags; Ramply and Urban Tail run Klaviyo email and Judge.me reviews. No price
+  history exists in the web archive, and their catalogs refused the tool (429).
 - **The kit delivered:** steps $32.68 to $34.98 + base pads $4.38 to $5.24 + paw pads $3.92 to $4.02 = about
   $40.98 to $44.24.
 

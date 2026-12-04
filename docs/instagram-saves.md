@@ -624,3 +624,31 @@ Target: Senior Snout (seniorsnout.com), the rival with nearly our offer (`resear
 reads by hand were blocked: seniorsnout.com, shopramply.com and urbantailco.com each answer a "Verifying your
 connection" robot check, and web.archive.org reset every connection (archive.org answered 502). Not worked around,
 by the skill's own rule and ours. What would run it: the owner's computer (home network, the script allowed there).
+
+**All five tools tried on the laptop, 2026-12-04 (owner "do it for all the reels i've sent because we might have
+missed something"; brief in `docs/continue-work.md`).** Each repository cloned into the session's scratch folder, its
+code read before running, run with no store keys in its environment; nothing posted, liked, followed or sent.
+1. **Marketing teardown** (`coreyhaines31/marketingskills` 68882ca): ran. New: Senior Snout started about 2026-09-30
+   (first certificate), two months before us; the three rivals' tools (Shopify, Google Ads tags, Klaviyo, Judge.me).
+   Empty: no web archive history of their prices or headlines; their catalogs answered 429; the timeline against
+   traffic needs a paid source we do not hold. `research/findings/2026-12-04-q-0198.md`.
+2. **Trial Reel Lab** (59ebda5): ran on still-jumps.mp4 (its ffprobe step answered by PyAV and faster-whisper skipped:
+   it crashes on this computer, and the film has no voice). Five files came out as described above: original; the
+   payoff ("No more jumping.", 9.0 to 12.0 s) moved to the front, 18.05 s, which gives the ending away first; zoomed
+   and faster (its rule for burned-in words); zoomed 5%; 5% faster. Captions written to scratch only. Nothing new:
+   the one useful version (a different opening) is already our own A/B, and posting stays closed (followers).
+3. **IG Audit** (eb465b3): read; public data only (logged-out browsing and yt-dlp, no cookies), so it may run. Its
+   rubric scores a personal creator (a face photo, a pinned post "introduces the person"), a poor fit for a product
+   brand; @upagaindogs read logged out (1 follower; name field, bio, offer and link already in place; no highlights
+   seen). The competitor half (about 40 reels downloaded and transcribed at a human pace) was not run: the transcriber
+   crashes here, and proven references for Up Again already come from vidIQ's outlier search
+   (`experts/brands/up-again/evidence.md`).
+4. **Post-mortem** (`corbinsylk/post-mortem` 38d2c9c, public after all): read. It needs a screenshot of a reel's
+   retention graph from the Instagram app's Insights, which only the owner's phone has (the API gives no per-second
+   curve). Can run the day the owner sends one screenshot. **Viral Radar:** not public (his 7 public repositories
+   listed 2026-12-04); it comes only by commenting "IG" on his reel, the owner's choice.
+5. **Last 30 Days** (`mvanhorn/last30days-skill` f9dadca): ran on "dog stairs for old dogs" with YouTube, Hacker News
+   and GitHub only, no keys, no browser cookies, its downloaded native core switched off (Reddit, X, TikTok,
+   Instagram excluded). 5 YouTube videos and 3 Hacker News stories, only 1 of 8 dated in the last 7 days; nothing
+   new for Up Again. One comment kept for the audience file's sense of who it is sent to, under a DIY ramp video
+   (127,253 views): "Our elderly dog needs one. I'll show this video to my husband".

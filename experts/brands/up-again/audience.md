@@ -72,6 +72,7 @@ mother's dog [S1], asking for a sister [S2], "my boys" [S9], "your handy dad bui
 Reasoning only: partner, grown children and parents. Gap: read the comments under the niche's largest posts.
 
 - 2026-12-02 (research/findings/2026-12-02-q-0196.md): 5 posts, 976 comments: under the failed-run clip 29% name a fix, under 4 general senior dog posts 0 to 4%; overall 7% name a fix, 8% state a problem, 3% tag someone, 82% feeling or their own dog. Stage calls by keyword rules; search interest sits at solution and product queries, not at the problem.
+- 2026-12-04 (docs/instagram-saves.md, Last 30 Days row): one comment names whom a film is shown to, under a DIY dog ramp video (youtube.com/watch?v=1d8pKy6371Y, 127,253 views, read 2026-12-04): "Our elderly dog needs one. I'll show this video to my husband". One case, not a measure.
 
 ## Their doubts
 - The dog won't use them: "No matter what we try, she just won't do it." [S2]; "he just eats them, backs down, and
