@@ -1395,6 +1395,27 @@
    "page_changes": [
     "2026-12-03, during the $69 arm, before any paid order: gallery arrows and zoom, sharp buy box photos, a two sets photo, the launch saving shown larger, a score block for the reviews (docs/owner-decisions.md, 2026-12-03). Prices and the offer's words unchanged. Any later change to the page before order 51 is added here with its date, so the $89 read can say what else moved."
    ]
+  },
+  {
+   "id": "up-again-caption-answer-2026-12",
+   "status": "WAITING: starts when the feeling test (experts/brands/up-again/pieces/still-jumps/1-idea.md, read from 2026-12-07, calendar up-again-read-feeling) has a winning feeling. Then make one pair inside that feeling (python pieces.py new up-again <name>; the piece's 1-idea.md copies this entry), show both cuts to the owner, post only on the owner's yes, set status REGISTERED and readAfter by the readRule.",
+   "surface": "Instagram @upagaindogs (the same films on the Facebook Page, not judged there)",
+   "registeredOn": "2026-12-04",
+   "readAfter": null,
+   "readRule": "72 hours after the second film of the pair posts (set readAfter then); python brand_post.py status --brand=up-again.",
+   "question": "Does an Up Again film that ends on a question its caption answers hold viewers longer than the same film ending as our films do now?",
+   "why": "Owner 2026-12-04: \"Yes\" to writing it down, after reel/Dgf5ciHoV_q (bymoussari, \"caption selling\": end on an open loop only the caption closes, so the film replays while the caption is read; his claim, not checked; docs/instagram-saves.md). Unmeasured here, so a variable to test, never a rule (owner 2026-12-03). A detail, so it waits for a big lever's winner (docs/testing.md step 3).",
+   "one_variable": "THE ENDING AND ITS CAPTION. Arm A: the film's last line before the last card asks the question the film raised, and the caption's first line answers it. Arm B: the same film ending as now, with a one line caption as now. Everything else the same: picture, opening words, music, length, last card, hashtags, posting hour.",
+   "arms": [
+    "A: ends on a question, the caption answers it",
+    "B: ends as now, caption as now"
+   ],
+   "primary_metric": "average watch seconds per view at 72 hours (ig_reels_avg_watch_time, shown by brand_post.py status): the claim is that the film replays while the caption is read",
+   "secondary_metrics": "skip rate, which should not move since the openings are the same; shares and saves per 100 reached; at account level, profile visits and bio link taps per 1,000 views in the days each film is newest (Meta gives no profile visits for one Reel), following the count toward money (docs/testing.md step 8)",
+   "win_rule": "A wins if its average watch time is at least 25% longer than B's and its skip rate is within 10 points of B's. 25% or more shorter is a loss; in between is no difference at this size. One pair is a lead: a second pair repeats it before it moves to Verified.",
+   "kill_condition": "Told us nothing if either film reaches under 50 accounts at 72 hours, if the two skip rates differ by 10 points or more (the arms differed before the ending), or if one film reaches far fewer people than the other (Instagram may have read it as a near copy).",
+   "caution": "Two posts on different days, about 100 viewers each. The 25% bar is set before any data, not from our own noise in watch time, which is not measured yet. The pair are near copies, and Instagram recommends only the original of identical posts (experts/04_platforms/METHOD.md), so reach is checked first.",
+   "honesty": "The caption's answer says only what experts/brands/up-again/product.md and the page already say: no new claim, number or result."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
