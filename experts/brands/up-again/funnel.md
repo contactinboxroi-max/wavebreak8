@@ -34,7 +34,7 @@ the sound is comes from each piece's `5-check.md`.
 ### The viewer's small yeses, in order
 | # | Moment | The thought (the tiny yes) | The condition it needs | What our films show | Status |
 |---|---|---|---|---|---|
-| 0a | before the viewer | Instagram: "is this new, and fit to show?" | an original film, not a near copy of one already posted (Instagram's own rule: of identical posts only the original is recommended, `../../04_platforms/METHOD.md`, Reuse) | 6 films reached 30 to 129 people. 3 reached 2 to 14: c-her-hand and e-he-waits (posted 30 minutes apart, each starting from the same still as an earlier film) and will-she-use-teach, the same film as will-she-use with only the words changed: 14 reached against 106 (13%) | **leak 1** |
+| 0a | before the viewer | Instagram: "is this new, and fit to show?" | an original film, not a near copy of one already posted (Instagram's own rule: of identical posts only the original is recommended, `../../04_platforms/METHOD.md`, Reuse) | 6 films reached 30 to 129 people. 3 reached 2 to 14: c-her-hand and e-he-waits (posted 30 minutes apart, each starting from the same still as an earlier film) and will-she-use-teach, the same film as will-she-use with only the words changed: 14 reached against 106 (13%) | **possible leak 1, one case; the cause is not known** |
 | 0b | before the viewer | Instagram: "who might want this?" | the people it is tried on include US owners of small old dogs, the only people who can buy | unknown: Meta returns no country, age or gender for this account's reached or engaged audience (asked 2026-12-04; empty for the mask account too) | **leak 3, unknown** |
 | 1 | 0 to 0.5 s | "Something moved. I heard something." | sound and motion from the first moment | the 3 films with almost no sound in their first 1.5 s (loudest moment -28.5 to -23.4 dB) skipped 58.6%, 62.3% and 58.9%; the 3 with a clear sound by 1.5 s (loudest -3.2, -2.8 and -1.1 dB) skipped 42.1%, 38.3% and 47.6% | **leak 2, closed for the queue** |
 | 2 | 0.3 to 1 s | "That's a dog like mine: small, and old." | a small dog that looks old at a glance | judged: the AI terrier has no grey muzzle and stands alert, so it reads as a dog, not an old dog; only the words give the age ("14 years", "He's 15") | lead, judged only |
@@ -55,18 +55,23 @@ the sound is comes from each piece's `5-check.md`.
   arm, about 3 films an arm at today's reach. The opening words test's win line (10 points, written before the data)
   sits inside that noise, so a gap of 10 to 12.6 points there is a lead, not a finding.
 - **B against climb-again** (38.3% against 42.1%) is within chance: whether B's picture (the problem shown) adds
-  anything beyond the sound cannot be told yet.
+  anything beyond the soun**Possible leak 1: near copies may reach almost no one (0a). Not known; corrected 2026-12-04 after the owner asked
+"How do you know?".** Way: measure, on the owner's date. What is measured: will-she-use-teach reached 14 people against
+its original's 106 (Meta, read about 10:10 UTC and again about 11:00 UTC, unchanged; 7 and 9 hours after posting),
+and it is the same film with only the opening words changed (frames compared). What is not known is why. Three
+explanations fit the one case: Instagram held it back as a copy; its own first viewers swiped away more (73.3% of 16
+views) and Instagram widens only a film its first viewers stay with, which is the very thing the words test measures;
+or posting two hours after another film (c-her-hand and e-he-waits reached 2 and 3 people without being copies, posted
+30 minutes apart). Instagram's published rule covers identical posts, and these differ in their words, so it does not
+settle it. The owner's rule (2026-12-04, calendar `up-again-read-opening-words`: "Ok. Leave as is", then check on
+2026-12-06 at 24 hours how many people the copies reached, "and if very few, stopping copies") is the right way to
+know: the queued copies (lights-out today 17:00 UTC, bed-fit-mine, lights-out-plan, lights-out-proud) add three more
+cases by then. lights-out against stubborn-dog: the same caption (checked word for word) and, to the eye, the same
+picture and words in the first 3 seconds (the drawn lines wobble differently, so not identical pixels), different
+from 3 s to 13 s, and the same last 2 seconds. An earlier version of this file proposed holding the four copies; that
+is withdrawn, since it would remove the cases that answer the question.
 
-### Leaks and fixes
-**Leak 1: near copies reach almost no one (0a).** Way: measure. The owner's rule (2026-12-04, calendar
-`up-again-read-opening-words`: "Ok. Leave as is", then check on 2026-12-06 how many people the copies reached, "and if
-very few, stopping copies"). The first copy already reads 14 reached against its original's 106 (read about 10:10 UTC,
-7 and 9 hours after posting). Queued copies, each with the same picture or the same first 3 seconds as an earlier
-film and only the words changed: lights-out (2026-12-04 17:00 UTC; the same first 3 seconds and the same caption as
-stubborn-dog at 15:00), bed-fit-mine (2026-12-05 03:00; bed-fit at 01:00), lights-out-plan and lights-out-proud
-(2026-12-05 15:00 and 17:00). If copies are starved, the tests they carry (the question chain, the opening words) are
-read on an arm Instagram barely showed, and they tell nothing. **Fix proposed to the owner:** hold the four copies and
-let the originals post; it changes the schedule, so it needs the owner's yes.
+he schedule, so it needs the owner's yes.
 
 **Leak 2: silent openings (1).** Way: measure, done above. Already closed: all 8 queued films carry sound from the
 start (mean -20.3 to -21.9 dB over the first 3 seconds; the loudest moment in the first half second -6.2 to -14.0 dB
