@@ -17,7 +17,7 @@ creases, and the body was as long as a dachshund's. Now the legs and neck hang b
 the eye, the body is shorter, and walk() moves the paws over any floor or steps."""
 import numpy as np
 
-from anim import ease, rot, two_bone
+from anim import Follow, ease, key, rot, two_bone
 from sketch import spline
 
 COAT = (205, 164, 112)
@@ -29,7 +29,8 @@ COLLAR = (164, 85, 31)             # the site's warm colour #A4551F
 TAG = (214, 178, 92)               # a brass name tag
 INK = (35, 42, 51)                 # the site's ink #232A33
 WHITE = (255, 255, 255)
-NOLINE = {"glint"}
+NOLINE = {"glint", "muzzle", "brow"}   # grey muzzle and white brows as fur, no line of their own: outlined, two cold
+                                     # readers saw "a cap", "a visor", "a stuck-on sock" (his-spot, 2026-12-04)
 
 L = 100.0                          # hip to chest (shoulder)
 STAND = 90.0                       # hips to floor, standing
@@ -173,7 +174,8 @@ def head(pv, angle, p):
             out.append(("ear", rot(e, root, -s * ear), EAR))          # positive: both ears lift away from the face
         out.append(("skull", ellipse(*Hd((0, -28))[0], 44, 42, deg=angle), COAT))
         puff = mouth == "puff"                   # a sigh: the cheeks blow out, so the muzzle widens
-        out.append(("muzzle", ellipse(*Hd((0, 6 if puff else 4))[0], 34 if puff else 28, 24 if puff else 22, deg=angle), MUZZLE))
+        out.append(("snout", ellipse(*Hd((0, 6 if puff else 4))[0], 34 if puff else 28, 24 if puff else 22, deg=angle), COAT))
+        out.append(("muzzle", ellipse(*Hd((0, 8 if puff else 6))[0], 29 if puff else 23, 19 if puff else 17, deg=angle), MUZZLE))
         for s in (-1, 1):
             out += _eye(Hd((s * 18, -32))[0], lid, look, -s * brow, angle, flip=s < 0)
         out.append(("nose", smooth(Hd((-11, -9), (11, -9), (6, 3), (-6, 3)), 5), INK))
@@ -181,15 +183,17 @@ def head(pv, angle, p):
         out.append(("mouth", spline(Hd(*lip), per=4), None))
         return _turning(out, pv, angle, p)
     out.append(("ear_far", smooth(Hd((-6, -58), (12, -66), (18, -52), (2, -50)), 4), EAR))
-    out.append(("skull", smooth(Hd((-30, -20), (-28, -50), (0, -68), (32, -60), (44, -36), (38, -6), (10, 6), (-18, 4))), COAT))
-    jowl = 6 if mouth == "puff" else 0
-    out.append(("muzzle", smooth(Hd((24, -46), (50, -42), (76, -34), (88, -22), (84, -6), (68, 2 + jowl), (42, 6 + jowl), (22, -2))), MUZZLE))
+    jowl = 6 if mouth == "puff" else 0         # skull and snout one shape, so the grey reads as his own fur
+    out.append(("skull", smooth(Hd((-30, -20), (-28, -50), (0, -68), (32, -60), (48, -44), (76, -35), (88, -22), (84, -6),
+                                   (68, 2 + jowl), (42, 6 + jowl), (10, 6), (-18, 4))), COAT))
+    out.append(("muzzle", smooth(Hd((50, -38), (75, -31), (83, -21), (80, -9), (67, -2 + jowl), (44, 1 + jowl), (35, -9),
+                                    (39, -27))), MUZZLE))
     out.append(("nose", smooth(Hd((78, -38), (92, -33), (92, -21), (80, -19)), 5), INK))
     lip = ((84, -10), (68, -3), (52, -5)) + (((45, -13),) if mouth == "smile" else ())
     out.append(("mouth", spline(Hd(*lip), per=6), None))
     out += _eye(Hd((26, -40))[0], lid, look, brow, angle)
-    root = Hd((-12, -56))[0]
-    e = smooth([root + P(x, y) for x, y in ((-6, -4), (10, -4), (16, 24), (12, 54), (0, 62), (-12, 46), (-14, 14))])
+    root = Hd((-16, -56))[0]
+    e = smooth([root + P(x, y) for x, y in ((-6, -4), (10, -4), (15, 24), (11, 52), (0, 60), (-11, 45), (-13, 14))])
     out.append(("ear", rot(e, root, ear), EAR))
     return _turning(out, pv, angle, p)
 
@@ -216,8 +220,8 @@ def _eye(c, lid, look, brow, angle, flip=False):
         cover[:, 1] = np.minimum(cover[:, 1], ey - 10 + 19 * min(lid, 1.0))
         out.append(("lid", cover, COAT))
     s = -1 if flip else 1
-    tuft = smooth([(ex - 16 * s, ey - 15), (ex - 4 * s, ey - 24), (ex + 10 * s, ey - 25), (ex + 22 * s, ey - 20),
-                   (ex + 10 * s, ey - 15)], 5)
+    tuft = smooth([(ex - 8 * s, ey - 15), (ex, ey - 21), (ex + 9 * s, ey - 22), (ex + 16 * s, ey - 19),
+                   (ex + 8 * s, ey - 15)], 5)
     out.append(("brow", rot(tuft, P(ex, ey - 18), angle * 0.3 + brow * 16), BROW))
     return out
 
@@ -255,8 +259,60 @@ def walk(x, ground, x0, stride=66.5, edges=(), lift=12.0):
     def height(a, b):                            # nearer the lower paw, so the leg on the lower step still reaches
         return 0.65 * max(sup[a], sup[b]) + 0.35 * min(sup[a], sup[b]) - STAND
     hip_y, chest_y = height("hind_far", "hind_near"), height("front_far", "front_near")
-    pitch = float(np.degrees(np.arcsin(np.clip((chest_y - hip_y) / L, -0.45, 0.45))))   # past 27 degrees he reads as rearing
+    for _ in range(4):                           # no leg longer than its bones: a stretched one reads as a stilt
+        pitch = float(np.degrees(np.arcsin(np.clip((chest_y - hip_y) / L, -0.45, 0.45))))   # past 27 degrees he reads as rearing
+        over = _overreach(dict(hip=P(x, hip_y), pitch=pitch, squash=1.0), paws)
+        hip_y, chest_y = hip_y + max(over["hind"], 0.0), chest_y + max(over["front"], 0.0)
+    pitch = float(np.degrees(np.arcsin(np.clip((chest_y - hip_y) / L, -0.45, 0.45))))
     return dict(hip=P(x, hip_y), pitch=pitch, paws=paws, head=-0.55 * pitch)   # he looks up the steps, not at the ceiling
+
+
+def _overreach(p, paws, slack=0.97):
+    """How far past its reach (pixels) the longest hind leg and the longest front leg are, the legs hung as parts()
+    hangs them."""
+    B = _body(p)
+    return {end: max(float(np.hypot(*(paws[f"{end}_{s}"] - B((k, TOP))[0] - (P(-5, -3) if s == "far" else 0))))
+                     for s in ("far", "near")) - slack * sum(bones)
+            for end, bones, k in (("hind", HIND, 0.0), ("front", FRONT, L))}
+
+
+def blink(t, at):
+    """0 to 1 to 0: a lid coming down quickly and lifting slower, starting at `at`."""
+    return key(t, [(at, 0.0), (at + 0.067, 1.0, "in"), (at + 0.1, 1.0), (at + 0.2, 0.0, "out")])
+
+
+def steps_between(a, b, u, lift=14.0):
+    """Paws from a to b by u (0 to 1), each a quick step (lifted, not slid), front first, one after another."""
+    out = {}
+    for i, nm in enumerate(("front_near", "front_far", "hind_near", "hind_far")):
+        w = float(np.clip((u - i * 0.15) / 0.55, 0, 1))
+        dist = float(np.hypot(*(b[nm] - a[nm])))
+        out[nm] = a[nm] + (b[nm] - a[nm]) * ease(w) - P(0.0, lift * np.sin(np.pi * w) * min(dist / 20, 1))
+    return out
+
+
+def performer(acting, seconds, cuts=(), swaps=()):
+    """pose_at(t): acting(t) (a pose) with the ears trailing the head and swinging past it (anim.Follow), and the
+    head drawn narrower for a frame or two at each swap between side and front (`swaps`, seconds). The ears start
+    afresh at each cut, so a new shot does not open on them swinging."""
+    fps = 30
+    bounds = [0.0, *sorted(cuts), seconds + 0.2]
+    segs = []
+    for s0, s1 in zip(bounds, bounds[1:]):
+        ts = np.arange(s0, s1, 1 / (4 * fps))
+        pv = np.array([[*pivot(a), a["pitch"] + a["head"]] for a in map(acting, ts)])
+        fol = [Follow(lambda u, k=k, ts=ts, pv=pv: np.interp(u + ts[0], ts, pv[:, k]), s1 - s0, f=1.5, zeta=0.22)
+               for k in range(3)]
+        segs.append((s0, s1, ts, pv, fol))
+
+    def pose_at(t):
+        p = acting(t)
+        s0, _, ts, pv, fol = next((s for s in segs if s[0] <= t < s[1]), segs[-1])
+        swing = sum(g * (np.interp(t, ts, pv[:, k]) - fol[k](t - s0)) for k, g in enumerate((0.55, 0.5, 0.6)))
+        p["ear"] = float(np.clip(swing, -40, 40)) + p.get("ear", 0.0)
+        p["turn"] = 1 - 0.24 * max(0.0, 1 - min([abs(t - s) for s in swaps] + [1.0]) / 0.07)
+        return p
+    return pose_at
 
 
 if __name__ == "__main__":
@@ -282,4 +338,12 @@ if __name__ == "__main__":
         w = walk(x, g, -150, edges=[k * T for k in range(5)])
         for nm, q in w["paws"].items():
             assert q[1] <= g(q[0] + 19) + 0.5, (x, nm, q)       # the paw spans x - 9 to x + 19
+    bed = lambda x: g(x) if x < 4 * T else -4 * R - 51.6       # and on up onto a bed above the top step
+    for x0 in (-150.0, -145.0, -230.0):
+        for x in np.arange(-84, 300, 1.0):
+            w = walk(x, bed, x0, edges=[k * T for k in range(5)])
+            assert max(_overreach(dict(hip=w["hip"], pitch=w["pitch"], squash=1.0), w["paws"], 1.0).values()) <= 0.5, (x0, x)
+    act = lambda t: pose(hip=(0, 0), head=0.0 if t < 1.0 else 40.0)
+    assert abs(performer(act, 2.0, cuts=[1.0])(1.0)["ear"]) < 1.0  # a new shot opens with the ears at rest
+    assert abs(performer(act, 2.0)(1.1)["ear"]) > 5.0                # in one shot, a sudden head move swings them
     print("dog ok")

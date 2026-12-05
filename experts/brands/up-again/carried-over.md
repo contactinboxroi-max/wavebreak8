@@ -49,7 +49,9 @@ is applied as settled, never tested again (root `CLAUDE.md`: never learn the sam
   (credit and rights checked; a download needs the owner's yes each time), else AI, said openly.
 - **No first person story over AI-made people** ("I bought", "my husband loves"); a POV, advice, or "her" and "him".
   (`../../../brand/reels/old-man-winter/HOOKS.md`, Forbidden Claims.)
-- **No dog in pain; nothing medical.** Up Again sells a tender moment.
+- **No dog in pain; nothing medical.** Up Again sells a tender moment. A jump, and a small fall, may be shown, from the
+  films after the books test's C1 to C4 (owner, 2026-12-04: "I allow jump, and fall. (small fall is ok. for next
+  films, not these ones)"; `../../../docs/owner-decisions.md`).
 
 ## 3. To test (each a guess; nothing here is a rule)
 A test is written before the film posts, in the piece's `1-idea.md`: the guess, the number it is judged on, and what

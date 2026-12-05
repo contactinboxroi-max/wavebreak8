@@ -46,8 +46,8 @@ win line below asks for a large one.
   as our current way, and get more sends and saves.
 - **The one change:** the method (owner, 2026-12-03: big levers first). Kept the same in both arms: one small old dog
   (up to 25 lb), the bed, the real steps as in the supplier's photos, drawn in code in one look, so no AI label (as
-  stubborn-dog; version 3 said AI-made in Gemini, wrong for these, said in chat 2026-12-04; the look is the owner's
-  pick from the style test, `brand/reels/up-again/gag.py`), 7 to 9 s, one line of words inside studio.SAFE, no voice, no ask to share or tag, "Link in bio" only on a last
+  stubborn-dog; version 3 said AI-made in Gemini, wrong for these, said in chat 2026-12-04): ink with the dog in
+  colour, the blanket coloured (owner's pick, 2026-12-04, `docs/owner-decisions.md`), 7 to 9 s, one line of words inside studio.SAFE, no voice, no ask to share or tag, "Link in bio" only on a last
   card, the same four posting times (01:00, 03:00, 15:00, 17:00 UTC), each arm's films in one day.
 - **Compared with:** the 4 current-way films (pain or effort at bedtime, then the steps), none a near copy of a posted
   film.

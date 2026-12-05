@@ -968,7 +968,9 @@ def draw(st):
 
 
 def end_card(tau):
-    """The real thing: a buyer's own photo of the same steps, taped onto the page, then the link."""
+    """The real thing: a buyer's own photo of the same steps, taped onto the page, then the link. The photo fills the
+    safe zone's width, its labels laid over its edges (at 640 px it read as "a small snapshot", "the dogs are specks",
+    with "half the frame empty": the C films' cold readers, 2026-12-04; stubborn-dog posted with the smaller one)."""
     from PIL import ImageDraw
     from studio import font
     from reel_bed_fit import NIGHT, BUYER, pill
@@ -977,14 +979,14 @@ def end_card(tau):
     im = Image.fromarray(page.astype(np.uint8)).convert("RGBA")
     z = 1.0 + 0.04 * min(tau / 2.3, 1.0)
     photo = BUYER.crop((0, 90, BUYER.width, BUYER.height - 60))                  # the dogs on the bed and the steps, whole
-    bw = int(640 * z)
+    bw = int(740 * z)
     bh = int(photo.height * bw / photo.width)
     card = Image.new("RGBA", (bw + 36, bh + 36), (255, 255, 255, 255))
     card.paste(photo.resize((bw, bh), Image.LANCZOS), (18, 18))
     drop = 1 - smooth(tau / 0.28)                                                  # laid onto the page
     card = card.rotate(-2.0 + 4 * drop, resample=Image.BICUBIC, expand=True)
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    cx, cy = W // 2, int(700 - 70 * drop)
+    cx, cy = W // 2, int(682 - 70 * drop)
     ImageDraw.Draw(sh).rectangle([cx - card.width // 2 + 10, cy - card.height // 2 + 16, cx + card.width // 2 + 10, cy + card.height // 2 + 16], fill=(60, 50, 40, 70))
     from PIL import ImageFilter
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))

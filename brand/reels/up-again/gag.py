@@ -11,8 +11,8 @@ gag's timing, and four looks to choose from:
     line-dog    the same, with the dog in his own colours too: he and his steps are the only colour in an ink world
 
 In both ink looks the bed is only lines and reads as a white box in the first frame. Adding "blanket" and "fold" to
-ACCENT colours the blanket and the bed reads (style-line-dog-blanket.jpg, left as now, right with it). Not applied:
-waits on the owner's pick.
+ACCENT colours the blanket and the bed reads (style-line-dog-blanket.jpg, left as shown, right with it). The
+owner picked 4 with that fix (2026-12-04); the look lives on in ink.py, and this file keeps the test as shown.
 
 The gag, 10.8 s in three shots: wide, he sits at the foot of the steps looking up at the bed; close, he turns to us,
 deadpan, and sighs; wide, he gets up, walks up the four steps, gives us a look from the bed and flops. A test to
@@ -36,100 +36,10 @@ from anim import Camera, Follow, ease, key, mix, on  # noqa: E402
 from sketch import Page, paper_grain  # noqa: E402
 from studio import FPS, H, W, Sound, caption, check, render  # noqa: E402
 
-# ---- the set, in the rig's world pixels (dog.py: 9.5 to the inch), y down, the floor at 0 ----
-S = 9.5
-T, R, N = 7 * S, 4.5 * S, 4                 # the product: 4 steps of 7 in by 4.5 in, 18 in high, 16 in wide
-D = np.array([-38.0, -22.0])                # the steps' 16 in width, drawn in a cartoon's shallow depth (receding up left)
-TOP = -21 * S                               # a 21 in mattress (the page: beds up to about 23 in)
-BL, LEN = -110.0, 76 * S                    # the bed's foot end (left) and its 76 in length; its head end, pillow, right
-DB = np.array([-96.0, -56.0])               # the bed's depth (60 in, drawn shallow)
-WALL_Y = -110                               # where the back wall meets the floor, behind the bed
-OFF_X = D[0] * 0.45                         # he walks the middle of the steps' width, so sits this far left of their front
-EDGES = [k * T for k in range(N + 1)]
+# ---- the set and the look's colours: ink.py, shared by every drawn film ----
+from ink import EDGES, OFF_X, backdrop, bed, dog_shapes, ground, steps  # noqa: E402
 
-WALL, FLOOR, SKIRT = (198, 207, 214), (226, 214, 196), (236, 232, 224)
-SKY, MOON, FRAME, PRINT = (46, 58, 84), (246, 238, 204), (138, 90, 59), (240, 234, 220)
-MATT, SHEET, BLANKET, WOOD, UNDER, PILLOW = (234, 230, 222), (242, 239, 232), (52, 66, 90), (138, 90, 59), (150, 140, 128), (250, 248, 243)
-G_SIDE, G_RISER, G_TREAD = (132, 134, 138), (152, 154, 158), (178, 180, 183)
-
-
-def ground(x):
-    """The surface under x as drawn (y on the page): the floor and the treads at the middle of the steps' width;
-    past the top step, the mattress behind them (the steps stand against the bed's side, as most owners place them)."""
-    if x >= N * T:
-        return TOP + 1.5 * D[1]
-    return -R * min(max(np.floor(x / T) + 1, 0), N) + 0.45 * D[1]
-
-
-def rect(x0, y0, x1, y1):
-    return np.array([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], float)
-
-
-def quad(a, b, d):
-    a, b = np.asarray(a, float), np.asarray(b, float)
-    return np.array([a, b, b + d, a + d], float)
-
-
-def room():
-    """The room back to front: (name, points, fill, depth, edge). fill None is a line; depth 1 is the dog's plane,
-    less is further back (it moves less when the camera does)."""
-    out = [("floor", rect(-3000, WALL_Y, 4000, 3000), FLOOR, 1.0, False),
-           ("wall", rect(-3000, -3000, 4000, WALL_Y), WALL, 0.85, False),
-           ("skirting", rect(-3000, WALL_Y - 16, 4000, WALL_Y), SKIRT, 0.85, True)]
-    wx0, wy0, wx1, wy1 = 230, -900, 450, -620                 # the window over the bed: night
-    out += [("window", rect(wx0 - 14, wy0 - 14, wx1 + 14, wy1 + 14), FRAME, 0.85, True),
-            ("sky", rect(wx0, wy0, wx1, wy1), SKY, 0.85, True),
-            ("moon", dog.ellipse(wx0 + 150, wy0 + 70, 24, 24), MOON, 0.85, True),
-            ("bar", rect((wx0 + wx1) / 2 - 5, wy0, (wx0 + wx1) / 2 + 5, wy1), FRAME, 0.85, True),
-            ("bar", rect(wx0, (wy0 + wy1) / 2 - 5, wx1, (wy0 + wy1) / 2 + 5), FRAME, 0.85, True)]
-    px0, py0, px1, py1 = 20, -640, 190, -510                  # a picture on the wall: him, young, mid-leap
-    out += [("picture", rect(px0, py0, px1, py1), FRAME, 0.85, True),
-            ("print", rect(px0 + 12, py0 + 12, px1 - 12, py1 - 12), PRINT, 0.85, True)]
-    leap = dog.pose(hip=(0, 0), pitch=-14, head=10, lid=0.0, ear=-30, tail=-40,
-                    paws={"hind_far": dog.P(-70, 40), "hind_near": dog.P(-60, 46),
-                          "front_far": dog.P(170, -10), "front_near": dog.P(178, 0)})
-    c = np.array([(px0 + px1) / 2 - 6, (py0 + py1) / 2 + 6])
-    for nm, pts, col in dog.parts(leap):
-        out.append(("young_" + nm, c + (pts - (60, -10)) * 0.34, col, 0.85, col is not None and nm not in dog.NOLINE))
-    # the bed, its near side against the back of the steps (one steps' width, D, behind their front)
-    BR = BL + LEN
-    out += [("under", rect(BL, -26, BR, 0) + D, UNDER, 1.0, False),
-            ("foot_base", quad((BL, -24), (BL, -114), DB) + D, WOOD, 1.0, True),
-            ("foot_mattress", quad((BL, -114), (BL, TOP), DB) + D, MATT, 1.0, True),
-            ("top", quad((BL, TOP), (BR, TOP), DB) + D, SHEET, 1.0, True),
-            ("mattress", rect(BL, TOP, BR, -114) + D, MATT, 1.0, True),
-            ("base", rect(BL, -114, BR, -24) + D, WOOD, 1.0, True),
-            ("leg", rect(BL + 8, -26, BL + 30, 0) + D, WOOD, 1.0, True)]
-    x0, x1 = BL + 30, BR - 150                                 # the blanket: over the top and down the side; pillow bare
-    out.append(("blanket", np.array([[x0 + DB[0], TOP + DB[1]], [x1 + DB[0], TOP + DB[1]], [x1, TOP], [x1 + 6, -150],
-                                     [x1 - 160, -146], [x1 - 330, -158], [x1 - 520, -147], [x0, -160], [x0 - 14, TOP + 4]]) + D,
-                BLANKET, 1.0, True))
-    out.append(("fold", np.array([[x1 - 4, TOP + 2], [x1 - 30 + DB[0] * 0.7, TOP + DB[1] * 0.7]]) + D, None, 1.0, True))
-    out += [("headboard", quad((BR, TOP - 150), (BR, -24), DB) + D, WOOD, 1.0, True),
-            ("headboard_edge", rect(BR, TOP - 150, BR + 16, -24) + D, WOOD, 1.0, True)]
-    out.append(("pillow", dog.smooth([(BR - 120, TOP + 2), (BR - 14, TOP + 2), (BR - 6 + DB[0] * 0.5, TOP - 30 + DB[1] * 0.5),
-                                      (BR - 40 + DB[0] * 0.8, TOP - 40 + DB[1] * 0.8), (BR - 140 + DB[0] * 0.8, TOP - 36 + DB[1] * 0.8),
-                                      (BR - 136, TOP - 22)], 6) + D, PILLOW, 1.0, True))
-    # the steps: risers and treads (receding faces) first, then the near side and its ribs; true grey, as sold
-    for k in range(N):
-        x, y0, y1 = k * T, -k * R, -(k + 1) * R
-        out.append(("riser", quad((x, y0), (x, y1), D), G_RISER, 1.0, True))
-        for j in range(1, 5):
-            a = np.array([x, y0 + (y1 - y0) * j / 5])
-            out.append(("rib", np.array([a + D * 0.06, a + D * 0.94]), None, 1.0, True))
-        out.append(("tread", quad((x, y1), (x + T, y1), D), G_TREAD, 1.0, True))
-    prof = [(0, 0)] + [p for k in range(N) for p in ((k * T, -(k + 1) * R), ((k + 1) * T, -(k + 1) * R))] + [(N * T, 0)]
-    out.append(("side", np.array(prof, float), G_SIDE, 1.0, True))
-    for j in range(1, 2 * N):                                 # corduroy ribs along the side
-        y = -j * R / 2 + R / 4
-        out.append(("rib", np.array([[np.floor(-y / R) * T + 8, y], [N * T - 8, y]]), None, 1.0, True))
-    out.append(("seam", np.array([[2 * T, -2 * R], [N * T, -2 * R]]), None, 1.0, True))
-    c = np.array([0.0, -R / 2]) + D * 0.5                     # the small brown tag on the bottom step
-    out.append(("tag", np.array([c + (-4, -10), c + (4, -10), c + (4, 10), c + (-4, 10)]), WOOD, 1.0, True))
-    return out
-
-
-ROOM = room()
+ROOM = backdrop() + bed() + steps()
 
 # ---- the gag's timing ----
 XS, X0, XB = -185.0, -145.0, 285.0          # where he sits; his hips once up (the walk starts); his hips on the bed
@@ -140,8 +50,7 @@ END = 10.8
 CUTS = [T1, T2]
 
 
-def blink(t, at):
-    return key(t, [(at, 0.0), (at + 0.067, 1.0, "in"), (at + 0.1, 1.0), (at + 0.2, 0.0, "out")])
+blink, steps_between = dog.blink, dog.steps_between
 
 
 def hx(t):
@@ -219,21 +128,9 @@ def acting(t):
     return p
 
 
-# the ears trail the head (anim.Follow): where the head goes fast, they swing; the drive is sampled once, finely
-_ts = np.arange(0, END + 0.2, 1 / (4 * FPS))
-_pv = np.array([[*dog.pivot(a), a["pitch"] + a["head"]] for a in map(acting, _ts)])
-_fol = [Follow(lambda t, k=k: np.interp(t, _ts, _pv[:, k]), END + 0.1, f=1.5, zeta=0.22) for k in range(3)]
-
-
 SWAPS = [1.965, 3.535, T_LOOK - 0.01, T_FLOP + 0.04]      # the moments the face swaps between side and front
-
-
-def pose_at(t):
-    p = acting(t)
-    swing = sum(g * (np.interp(t, _ts, _pv[:, k]) - _fol[k](t)) for k, g in enumerate((0.55, 0.5, 0.6)))
-    p["ear"] = float(np.clip(swing, -40, 40))
-    p["turn"] = 1 - 0.24 * max(0.0, 1 - min(abs(t - s) for s in SWAPS) / 0.07)
-    return p
+pose_at = dog.performer(acting, END, swaps=SWAPS)       # the ears trail the head; a turn narrows it
+_ts = np.arange(0, END + 0.2, 1 / (4 * FPS))
 
 
 # ---- the camera: on ones (every frame), while the drawing changes on twos ----
@@ -271,10 +168,7 @@ CAM = Camera(W, H, cam_x, cam_y, zoom)
 
 def shapes(t):
     """Everything in the picture at t, back to front, in world pixels: the room, then him."""
-    out = list(ROOM)
-    for nm, pts, col in dog.parts(pose_at(t)):
-        out.append(("dog_" + nm, pts + (OFF_X, 0), col, 1.0, col is not None and nm not in dog.NOLINE))
-    return out
+    return ROOM + dog_shapes(pose_at(t))
 
 
 # ---- the looks: each turns the shapes into a frame ----

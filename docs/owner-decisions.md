@@ -6612,3 +6612,25 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
 - **Checked:** `bash cloudflare/upagain/deploy.sh main` (pay and count tests passed); the live page's bytes match the
   repo; at 390 px with real PayPal (visit tagged src=test): GET THEM lands with choices at 14 px and the pay buttons
   ending at 515 of 844, the bar steps aside, PayPal and card buttons load, no console errors.
+
+## 2026-12-04: Up Again drawn films, the look (owner: "My pick: 4, ink with the dog in colour, plus one fix.")
+- **How it came:** owner, the same day: "Get better at code animation first. scan for useful design, editing,
+  production, whatever useful film-making skills and repos out there, and create a unique style." A motion kit and
+  one dog puppet were built and one 10.8 s test gag was drawn four ways (`brand/reels/up-again/gag.py`, all four in
+  `style-side-by-side.mp4`): 1 Storybook, 2 Paper, 3 Ink, 4 Ink with the dog in colour. Claude's pick was 4 plus one
+  fix: as drawn, the bed was only lines and read as a white box, so the blanket is coloured and the bed reads in the
+  first frame (`style-line-dog-blanket.jpg`). The owner answered with Claude's pick line, word for word, then "*";
+  taken as the owner's pick, said in chat.
+- **What it changes:** drawn films from now are look 4 with the blanket coloured: ink on paper, colour only on the
+  dog, the steps, the blanket and the night. First the eight films of the books test
+  (`experts/brands/up-again/briefs/2026-12-04-books-test.md`). Films already made in the storybook look stay as they are.
+
+## 2026-12-04, about 19:00 UTC: Up Again films may show a jump and a small fall (owner: "I allow jump, and fall. (small fall is ok. for next films, not these ones)")
+- **How it came:** sending C3 and C4 of the books test, Claude reported that cold readers of all four C films ask why
+  the dog needs the steps, since nothing shows him fail, and that the brief keeps "no jump, no fall". The owner
+  answered with the line above.
+- **What it changes:** films made after C1 to C4 may show the dog jump, and a small fall. C1 to C4 stay as written,
+  with no jump and no fall. Where the rule lives: `experts/brands/up-again/carried-over.md`, section 2.
+- **Open:** whether B1 to B4 (the books arm of the same test, made after stubborn-dog's first read) count as next
+  films. Claude's default: they keep "no jump, no fall" as the brief has it, so the two arms differ only in the joke,
+  until the owner says otherwise.
