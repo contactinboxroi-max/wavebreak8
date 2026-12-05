@@ -28,4 +28,4 @@ body under the covers, and the end pulls back to the whole bed, both asleep, the
   first; the end card holds still about 2.4 s.
 
 ## Owner's look
-Not yet.
+Owner, 2026-12-05: "Yes on each." (see `6-yes.md`).

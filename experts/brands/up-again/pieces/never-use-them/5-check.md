@@ -30,4 +30,4 @@ her asleep, him by her feet, the moon in the window.
 - Weak points, said first: her head with no body at 7.0 s; the bed not read as a bed early; the bone leaves unseen.
 
 ## Owner's look
-Not yet.
+Owner, 2026-12-05: "Yes on each." (see `6-yes.md`).

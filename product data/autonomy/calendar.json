@@ -3473,6 +3473,16 @@
    "done": false
   },
   {
+   "id": "up-again-books-c-posted",
+   "due": "2026-12-07",
+   "goal": "up-again",
+   "what": "Check the books test's four current-way films went out on time from the cloud runner: his-spot 01:00, her-back 03:00, never-use-them 15:00, floor-bed 17:00 UTC (python reel_schedule.py list; git log on product data/brand_posts.json gives the real post time). The runner missed about a day before (bed-fit, due 2026-12-05 01:00 UTC, went out at 20:07 UTC). If one is late by more than an hour, write its real time beside it in experts/brands/up-again/results.md so the read is fair, and tell the owner.",
+   "why": "Owner, 2026-12-05: 'Yes on each.' to C1 to C4; the test compares the arms by time slot, so a late post changes the read.",
+   "then": "If the runner is down: read its run log and fix it; nothing posts from the owner's PC.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "up-again-books-test-read",
    "due": "2026-12-09",
    "goal": "up-again",

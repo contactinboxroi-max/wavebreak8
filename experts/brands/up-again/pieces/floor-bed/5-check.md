@@ -30,4 +30,4 @@ end pulls back to the whole bed, both asleep, the moon in the window.
   the foot of the bed, not by her.
 
 ## Owner's look
-Not yet.
+Owner, 2026-12-05: "Yes on each." (see `6-yes.md`).

@@ -26,4 +26,4 @@ shoulders drawn under her head at the end, and the last shot pans on to both of 
 - Weak points, said first: the arms at the start, the small wince, the steps that just appear, the still end card.
 
 ## Owner's look
-Not yet.
+Owner, 2026-12-05: "Yes on each." (see `6-yes.md`).
