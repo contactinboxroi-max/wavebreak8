@@ -3483,6 +3483,16 @@
    "done": false
   },
   {
+   "id": "up-again-books-b1-b3-yes",
+   "due": "2026-12-07",
+   "goal": "up-again",
+   "what": "B1 things-she-tried and B3 bed-days (books arm) still need the owner's yes before their slots: B1 2026-12-08 01:00 UTC, B3 2026-12-08 15:00 UTC. B2 his-system and B4 his-chew are scheduled (owner 'Yes B2, B4', 2026-12-06). Finish B1 v10 (no leap at the top step, plain wince) and B3 v7 (one caption style, end in the same side view, bed read from frame 0), read every frame, run a cold reader, show the owner faults first, then on a yes write 5-check.md and 6-yes.md and add the reel_schedule rows with --not-ai.",
+   "why": "Owner, 2026-12-06: 'Go' to the books films B1 to B4 for Dec 8, no jump and no fall.",
+   "then": "If either is not ready with a yes by its slot: tell the owner and ask whether to move it a day or swap it; the books test read (up-again-books-test-read) moves with the last film.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "up-again-books-test-read",
    "due": "2026-12-09",
    "goal": "up-again",
