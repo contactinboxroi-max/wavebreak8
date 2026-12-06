@@ -23,11 +23,20 @@
   .card b { color: var(--deep); }
   ul { padding-left: 20px; margin: 0; } li { margin-bottom: 6px; }
   .fine { font-size: 14px; color: var(--soft); }
+  /* pulse to confirm (2026-12-06, the reel's tips): the order is in, so a check draws itself and the circle pops once */
+  .ok { display: block; width: 56px; height: 56px; margin: 22px 0 0; }
+  .ok circle { fill: var(--deep); transform-origin: center; animation: pop 420ms cubic-bezier(0.23,1,0.32,1) both; }
+  .ok path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 32; stroke-dashoffset: 32; animation: draw 320ms 200ms cubic-bezier(0.23,1,0.32,1) forwards; }
+  @keyframes pop { 0% { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .ok + h1 { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { .ok circle, .ok path { animation: none; stroke-dashoffset: 0; } }
 </style>
 </head>
 <body>
 <a class="mast" href="./">Up Again</a>
 <main class="wrap">
+  <svg class="ok" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><path d="M15 27l7 7 15-15"/></svg>
   <h1>Thank you. Your steps are on the way.</h1>
   <p id="what">Your order is in. PayPal has sent you a receipt by email.</p>
 
