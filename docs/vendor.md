@@ -276,6 +276,29 @@ Predictor, Gemini video input, LMM-EVQA, VideoScore2, vidIQ). Two were tried on 
   Reels passing about 100, when a judge could be tested again on the same blind ranking. The scripts were scratch work
   and are not kept.
 
+### `h4ckf0r0day/obscura`, a headless browser for AI agents (tried and declined 2026-12-06)
+
+The owner sent a Reel ("Claude 40 times faster at browser tasks with this free browser on GitHub") and said "Yes, run
+obscura". Apache-2.0, Rust, 39,082 stars; Cloudflare's Kitesurf blog post links to it. Tried: release v0.2.8, plain
+Windows build (`obscura-x86_64-windows.zip`, 72.7 MB, sha256 matched the release's SHA256SUMS). Its "stealth" build
+was not tried: getting past a site's bot checks is off limits (CLAUDE.md rules; eBay, Instagram, AliExpress terms).
+- **Speed, 20 public pages from our Up Again research** (our page, 5 dog stair shops, 4 forums, 10 articles), Chromium
+  145 through Playwright against Obscura: one page at a time 136.6 s Chrome, 251.1 s Obscura (Obscura started a new
+  process per page; Chrome kept one open); 10 at once 71.3 s Chrome, 38.7 s Obscura. Newsweek pages took 4.3 to 8.8 s
+  in Chrome and 20.1 to 28.0 s in Obscura. The Reel's "40 times" is not in the project's own table (about 10 times on
+  test pages) and did not show on real pages.
+- **Same text as Chrome on 11 of 20** (one a near-empty page in both). Obscura failed 7 that Chrome read: the Senior
+  Snout, Ramply and Urban Tail Co. product pages answered "Verify your browser"; two Discourse forums (mst3k,
+  straightdope) gave 120 characters against Chrome's 212,577 and 3,001; one iHeartDogs article timed out at 30 s;
+  Yahoo gave about half the text. Both failed the same 2 (Mumsnet, ArcaMax: 30 s timeouts). Chrome was blocked on none.
+- **Phone picture of upagaindogs.pages.dev at 375 px** (over its CDP server): sections, prices and the sticky bar
+  were right, but it drew the page in its own fallback fonts, so lines wrap differently and the page came out 5,270 px
+  tall against Chrome's 5,491. Not a stand-in for what a buyer's phone shows.
+- **Verdict:** declined. Slower or emptier than the Playwright Chromium already in use on the pages we read, and it
+  cannot open the signed-in sites (Instagram, Ad Library). Not installed, not added as an MCP server.
+- **Revisit:** a job that reads hundreds of plain public pages at once, where its 10-at-once speed would count. The
+  test scripts were scratch work and are not kept.
+
 ## Adding a new vendored set
 
 1. Prefer a set that is markdown only. If it ships runtime code, hooks or a plugin manifest, vendor
