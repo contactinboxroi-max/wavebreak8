@@ -6715,3 +6715,12 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   errors, no sideways scroll; the back link came back to the same place (back navigation).
 - **The freeze:** from paid order 51 until the price test is read, the page stays as it is, fixes to faults excepted
   (`product data/brand_ab.json`, `up-again-price-89-2026-12`, `page_freeze`; pointer in `docs/upagain-orders.md`).
+
+## 2026-12-06, about 17:45 UTC: Up Again page, GET THEM no longer writes #buy into the address (owner: "Yes")
+- **How it came:** the owner asked why the page opened on the buy section; it was their own address ending in #buy,
+  which the sticky GET THEM link writes. Fresh opens of the bio address and the new address start at the top
+  (checked at 375 px).
+- **Changed, live the same day:** GET THEM scrolls to the choices by script and leaves the address as it was, so a
+  reopened or shared link starts at the top; without script the plain #buy link still works. Checked draft then live
+  at 375 px: lands on the choices, address unchanged, PayPal loads, no script errors. Before paid order 51, so
+  inside the page freeze's allowance (`product data/brand_ab.json`, `page_freeze`).

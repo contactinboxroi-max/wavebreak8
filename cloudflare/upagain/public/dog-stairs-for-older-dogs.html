@@ -457,6 +457,12 @@ addEventListener('touchstart', () => {}, { passive: true }); // lets iPhones sho
 if ('IntersectionObserver' in window) { const bar = document.querySelector('.stick'), seen = new Set();
   const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); bar.classList.toggle('away', seen.size > 0); });
   ['buy', 'pay'].forEach(id => io.observe(document.getElementById(id))); }
+// GET THEM scrolls to the choices without writing #buy into the address, so a reopened or shared link starts at the
+// top (owner "Yes", 2026-12-06). Without script the plain #buy link still works.
+document.querySelector('.stick .get').addEventListener('click', e => {
+  e.preventDefault();
+  document.getElementById('buy').scrollIntoView({ behavior: CALM.matches ? 'auto' : 'smooth', block: 'start' });
+});
 
 // THE VISIT COUNT (owner "Yes", 2026-12-03, for the price test; functions/count.js): one plain daily total, sorted
 // only by a ?src= tag on our own links (ig, fb, tt; "test" for our checks) or by the in-app browser it opened in.
