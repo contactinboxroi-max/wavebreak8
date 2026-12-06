@@ -3540,6 +3540,15 @@
    "why": "Owner 2026-12-04: \"yes 4, now\" to one Story a day from films we already have.",
    "then": "Add 7 more story lines and commit; check brand_stories.json shows the week posted.",
    "repeat_days": 7
+  },
+  {
+   "id": "up-again-chatgpt-merchant-reply",
+   "due": "2027-01-06",
+   "goal": "up-again",
+   "what": "Up Again's application to ChatGPT shopping (chatgpt.com/merchants, sent by the owner 2026-12-06): look for a reply from OpenAI in the owner's Gmail, and whether the merchants page now offers the self-serve sign-up it promised for later in 2026.",
+   "why": "Owner submitted the form 2026-12-06 after a reel on ChatGPT as a free way to be found. OpenAI's thank-you page says it reaches out only if a merchant is selected, so silence is the normal case.",
+   "then": "If OpenAI replied yes: build the product feed to its spec (developers.openai.com/commerce) from the Up Again page and docs/upagain-*.md, show it to the owner, send on a yes. If self-serve is open: tell the owner, the sign-up accepts terms so it is theirs. If nothing: say so in one line and close this item.",
+   "repeat_days": null
   }
  ]
 }

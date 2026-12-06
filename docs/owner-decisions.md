@@ -6634,3 +6634,18 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
 - **Open:** whether B1 to B4 (the books arm of the same test, made after stubborn-dog's first read) count as next
   films. Claude's default: they keep "no jump, no fall" as the brief has it, so the two arms differ only in the joke,
   until the owner says otherwise.
+
+## 2026-12-06, about 15:30 UTC: Up Again applied to ChatGPT shopping (the owner sent the form)
+- **How it came:** the owner shared a reel (instagram.com/reel/Dd-QUM2PypU, edward.builds, 2026-10-02) saying ChatGPT
+  now suggests plugins mid-conversation, and asked how it could help Up Again. Claude's answer: a plugin is a weak fit
+  for one physical product (OpenAI calls brand apps optional, suited to larger merchants); the fitting route is
+  ChatGPT shopping, where a store sends its product list and ChatGPT shows it to US shoppers.
+- **What the owner did:** filled and sent the form at chatgpt.com/merchants from the phone: company Wavebreak8,
+  headquarters Israel, website upagaindogs.pages.dev, category Pet Care, interested in showing products in ChatGPT
+  search, product feed not ticked as ready, smallest feed size, and a note naming the brand Up Again, US buyers only,
+  and that a feed follows on approval. OpenAI's reply page: it reaches out only if selected; shopping is live for US
+  ChatGPT users; a self-serve merchant platform is planned "later this year".
+- **Open:** whether a seller based in Israel is accepted (unknown). The same page says Shopify and Etsy stores are in
+  ChatGPT with no application; not taken up. The page-wording change Claude offered (title and description in
+  buyers' words, a product data block) waits for the owner's yes. Follow-up: calendar item
+  `up-again-chatgpt-merchant-reply`, due 2027-01-06.
