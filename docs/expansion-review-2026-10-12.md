@@ -144,7 +144,9 @@ Nothing outside eBay held up. A skeptic tested 11 ideas. Two survived, both only
   - Walmart does not take sellers based in Israel.
   - Shopify costs $39 a month, and Shopify Payments and Shop Pay are not offered to a seller based in Israel.
   - Meta ended checkout inside Facebook and Instagram in June to August 2025.
-  - Google free listings need a claimed domain.
+  - Google free listings need a claimed domain. (Corrected 2026-12-06: on 2026-11-27 Merchant Center took
+    https://wavebreak8.pages.dev as the site and three mask products went into review; whether Google approved them
+    was never read, the masks stopped 2026-12-02. Record: experts/brands/old-man-winter/briefs/2026-11-27-mask-push.md.)
   - ChatGPT's merchant program is US only and 100 products.
 - **eBay in other countries** (docs/international.md):
   - UK: no for now, because 5 of 11 singles net under $1.00 there.
