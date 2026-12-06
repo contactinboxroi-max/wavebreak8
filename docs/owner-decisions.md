@@ -6675,3 +6675,24 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Done:** value kept at 8; its note rewritten for Up Again; review moved to 2027-03-06.
 - **Read the same day:** Up Again's 8 films from 2026-12-04 to early 2026-12-06, 2,347 Facebook plays against 990
   Instagram views (different measures).
+
+## 2026-12-06, about 16:30 UTC: the Up Again page made findable by search (owner: "Yes")
+- **How it came:** the owner asked Claude to study more of edward.builds' reels ("He teaches SEO"). Claude read 16 in
+  full (research/findings/2026-12-06-q-0199.md), checked the live page against his list, and proposed four changes.
+  The owner answered "Yes".
+- **What changed, live the same day:** (1) title "Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again";
+  (2) the heading opens with "Dog stairs for older dogs", set small above the heading's own line, which stays as it
+  was; (3) the page moved to https://upagaindogs.pages.dev/dog-stairs-for-older-dogs (file
+  `cloudflare/upagain/public/dog-stairs-for-older-dogs.html`); the bare address, and any link to it with ?src=,
+  forwards there with the tag kept (`public/_redirects`); (4) a canonical tag, sharing tags (picture, title,
+  description), a product data block with the one-set price and free US shipping, and real robots.txt and
+  sitemap.xml (before, both returned the page itself). Back links on the thank you and policies pages point at the
+  new address. No rating in the product data: the page's 994 ratings are Amazon's.
+- **Guards:** `tests/pay.test.mjs` now stops a deploy when the product data price differs from pay.js's one-set
+  price, or when a rating is added. The order runbook's price step names the block (`docs/upagain-orders.md`).
+- **Checked:** draft first, then live: the bare address and ?src=ig forward with 301, the page answers 200, unknown
+  addresses now answer 404, the PayPal buttons load at 375 px with no script errors, the Search Console file answers
+  at its exact address (a function, as on the other two sites).
+- **Open:** adding the site to Google Search Console is the owner's (calendar `up-again-search-console-owner`); the
+  first read of Google's numbers is `up-again-seo-first-read`, 2027-01-06. Visitors from Google count in the page
+  counter as untagged, inside the price test's visits (`up-again-price-89-2026-12`); few are expected for weeks.

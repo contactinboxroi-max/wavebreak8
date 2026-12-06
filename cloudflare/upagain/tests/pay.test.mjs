@@ -24,6 +24,18 @@ assert.equal(priceOf("1"), "69.00");
 assert.equal(priceOf("2"), "119.00");
 assert.equal(priceOf("3"), null);
 
+// The page's product data block (what Google and ChatGPT read) shows the same one-set price as checkout, and no rating
+// (the page's 994 ratings are Amazon's, not ours). Owner "Yes" to the SEO changes, 2026-12-06.
+{
+  const { readFileSync } = await import("node:fs");
+  const page = readFileSync(new URL("../public/dog-stairs-for-older-dogs.html", import.meta.url), "utf8");
+  const block = page.match(/<script type="application\/ld\+json" id="product-data">([\s\S]*?)<\/script>/);
+  assert.ok(block, "the page has its product data block");
+  const data = JSON.parse(block[1]);
+  assert.equal(data.offers.price, priceOf("1"), "product data price must equal pay.js one-set price");
+  assert.ok(!("aggregateRating" in data) && !("review" in data), "no rating or review in the product data");
+}
+
 // Not set up: no client id, nothing sent to PayPal.
 paypal({});
 assert.deepEqual(await (await onRequestGet({ env: {} })).json(), { client: "" });

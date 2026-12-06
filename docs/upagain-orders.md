@@ -11,7 +11,8 @@ payment emails at least once a day.** Keep buyers' names, addresses and emails i
    Check the colour and address before you send it: Petfairs allows cancelling only within 1 hour.
 3. **Buyer:** when Petfairs gives tracking, email the number (the thank you page promises it).
 4. **Count:** the page says $69 is for the first 50 families, then $89. Count paid orders in PayPal. Before order 51,
-   the price on the page and in `cloudflare/upagain/functions/pay.js` goes to $89.
+   the price on the page and in `cloudflare/upagain/functions/pay.js` goes to $89, and so does the page's product data
+   block (`"price"` near the top of the page file; `tests/pay.test.mjs` stops the deploy if the two differ).
    That move is the first price test: `up-again-price-89-2026-12` in `product data/brand_ab.json` (how it is judged
    and read; the rules: `docs/testing.md`). When it happens, set that test to REGISTERED.
 

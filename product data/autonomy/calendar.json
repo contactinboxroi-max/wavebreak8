@@ -3551,6 +3551,24 @@
    "why": "Owner submitted the form 2026-12-06 after a reel on ChatGPT as a free way to be found. OpenAI's thank-you page says it reaches out only if a merchant is selected, so silence is the normal case.",
    "then": "If OpenAI replied yes: build the product feed to its spec (developers.openai.com/commerce) from the Up Again page and docs/upagain-*.md, show it to the owner, send on a yes. If self-serve is open: tell the owner, the sign-up accepts terms so it is theirs. If nothing: say so in one line and close this item.",
    "repeat_days": null
+  },
+  {
+   "id": "up-again-search-console-owner",
+   "due": "2026-12-07",
+   "goal": "up-again",
+   "what": "OWNER: add https://upagaindogs.pages.dev/ to Google Search Console (the store Google account), submit its sitemap, and ask Google to index the page.",
+   "why": "Owner 2026-12-06 \"Yes\" to the SEO changes (research/findings/2026-12-06-q-0199.md); the site was in no Search Console property, so nobody can see which searches find it. Only the owner's Google account can add a property.",
+   "then": "Search Console, Add property, URL prefix, https://upagaindogs.pages.dev/, verify by HTML file: the file is already served there (cloudflare/upagain/functions/google79cc187e8c1026ef.html.js, the same as the other two sites). Sitemaps: sitemap.xml. URL inspection: https://upagaindogs.pages.dev/dog-stairs-for-older-dogs, Request indexing. Users and permissions: add the reader as Restricted, as on the other sites. Then Claude adds the property to gsc.py's reads.",
+   "repeat_days": null
+  },
+  {
+   "id": "up-again-seo-first-read",
+   "due": "2027-01-06",
+   "goal": "up-again",
+   "what": "First read of the Up Again page in Google after the SEO changes of 2026-12-06: is /dog-stairs-for-older-dogs indexed, did Google keep our canonical, which searches showed it and how often, any clicks.",
+   "why": "Owner 2026-12-06 \"Yes\" to the changes; Edward Sturm's method says the page should rank for its search words, and a new site can take weeks. Read, not assumed.",
+   "then": "python gsc.py for the property (needs up-again-search-console-owner done); Pages under Indexing for 'Google chose different canonical'. Visits from Google land in the page counter's untagged source, so say how they move the price test's visit counts (up-again-price-89-2026-12). Write the numbers in research/findings as a follow-up to q-0199.",
+   "repeat_days": null
   }
  ]
 }

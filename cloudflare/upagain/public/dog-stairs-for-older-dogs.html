@@ -11,12 +11,55 @@
      2026-12-04 (owner "1, 2"): design fixes from three Claude design skills, every word kept
      (docs/owner-decisions.md 2026-12-04), and the maker's size picture taken out of the gallery.
      2026-12-06 (owner: "Apply to the upagain lander", a reel of ten UI tips, instagram.com/reel/DgOXXIOtR2O): motion
-     and touch only, every word kept, one line added ("Placing your order. One moment."). Marked "the reel's tips" below. -->
+     and touch only, every word kept, one line added ("Placing your order. One moment."). Marked "the reel's tips" below.
+     2026-12-06 (owner "Yes" to the SEO changes, research/findings/2026-12-06-q-0199.md): the page moved from / to
+     /dog-stairs-for-older-dogs (this file's name is the address; public/_redirects sends / here), the title and the
+     heading start with the search words, and a canonical tag, sharing tags and a product data block were added. The
+     block's price must equal pay.js's one-set price: tests/pay.test.mjs fails the deploy otherwise. No rating goes in
+     the block: the 994 ratings are Amazon's, not ours. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-<title>Back on the Bed Steps | Up Again</title>
+<title>Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again</title>
 <meta name="description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
+<link rel="canonical" href="https://upagaindogs.pages.dev/dog-stairs-for-older-dogs">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Up Again">
+<meta property="og:url" content="https://upagaindogs.pages.dev/dog-stairs-for-older-dogs">
+<meta property="og:title" content="Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again">
+<meta property="og:description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
+<meta property="og:image" content="https://upagaindogs.pages.dev/img/hero-bedtime.jpg">
+<meta property="og:image:width" content="904">
+<meta property="og:image:height" content="1128">
+<meta property="og:image:alt" content="An old grey-muzzled terrier climbing grey four step foam stairs onto a bed">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="product-data">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Up Again Bed Steps for Older Dogs, 4 step foam dog stairs",
+  "description": "Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches, for small dogs up to 25 lb.",
+  "image": [
+    "https://upagaindogs.pages.dev/img/steps-grey.webp",
+    "https://upagaindogs.pages.dev/img/hero-bedtime.jpg",
+    "https://upagaindogs.pages.dev/img/buyer-bed-dogs.jpg"
+  ],
+  "brand": { "@type": "Brand", "name": "Up Again" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://upagaindogs.pages.dev/dog-stairs-for-older-dogs",
+    "price": "69.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US" }
+    }
+  }
+}
+</script>
 <style>
   :root { --paper:#F7F4EE; --card:#FFFFFF; --deep:#2E3A4A; --warm:#A4551F; --ink:#232A33; --soft:#666B73; --line:#E4DED3; }
   * { box-sizing: border-box; }
@@ -55,6 +98,8 @@
   .ph { flex: 0 0 88%; aspect-ratio: 4 / 5; scroll-snap-align: center; border-radius: 14px; background: #DCD6CB; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #5E5A52; font-size: 14px; font-weight: 600; line-height: 1.45; }
 
   h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: var(--deep); font-size: clamp(28px, 7.6vw, 36px); line-height: 1.12; margin: 22px 0 8px; text-wrap: balance; }
+  /* the search words open the heading (owner "Yes", 2026-12-06), set small above the heading's own line */
+  h1 .kw { display: block; font-family: "Work Sans", system-ui, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--warm); margin-bottom: 8px; }
   h2 { font-size: 21px; font-weight: 800; line-height: 1.25; color: var(--deep); margin: 0 0 12px; }
   .lede { font-size: 17px; margin: 0 0 10px; }
   .spec { font-size: 15.5px; color: var(--soft); margin: 0 0 4px; }
@@ -222,7 +267,7 @@
 
 <main class="wrap">
   <section style="padding:0">
-    <h1>Your old dog, back on the bed. On its own.</h1>
+    <h1><span class="kw">Dog stairs for older dogs</span> Your old dog, back on the bed. On its own.</h1>
     <p class="lede">Soft foam steps for the dog who has started waiting by the bed for you to lift it up.</p>
     <p class="meta"><span class="st part" role="img" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.6 from 994 buyer ratings</p>
     <details class="about"><summary>About the ratings</summary><p class="fine">They are the ratings of the same steps on Amazon, sold there under the name ZOMISIA (read December 1, 2026). We matched them by their build: four steps in two pieces that zip together, the same cover and tag. Up Again is new, so we have no ratings of our own yet.</p></details>

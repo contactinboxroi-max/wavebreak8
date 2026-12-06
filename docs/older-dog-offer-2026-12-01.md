@@ -149,7 +149,8 @@ Every fact's source is listed at the bottom of the file.
   3 to 8 days" replaces "from a US warehouse".
 
 ## Checkout and what is left before it can take money (2026-12-01, owner: "Yes, PayPal")
-The site is its own folder, `cloudflare/upagain/`: `public/index.html` (the page), `public/thanks.html` (thank you and
+The site is its own folder, `cloudflare/upagain/`: `public/index.html` (the page; since 2026-12-06
+`public/dog-stairs-for-older-dogs.html`, at that address), `public/thanks.html` (thank you and
 the first three days plan the page promises), `functions/pay.js` (PayPal checkout, as on the mask page: the price is
 set on the server, $69 one set and $119 two sets, colour grey, beige or brown), `tests/pay.test.mjs` (passes: node
 cloudflare/upagain/tests/pay.test.mjs). Until PayPal keys are set, the page shows "Checkout opens soon".
