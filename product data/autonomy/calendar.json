@@ -1765,10 +1765,10 @@
    "due": "2026-12-06",
    "goal": "orders-arrive",
    "what": "Plan step 11: the Christmas order-by date (Dec 5 since 2026-11-07, owner \"Change to Dec 5\") passes; stop any ad or post that says Christmas or Order by",
-   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD).",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). 2026-12-06 operator: all 7 Meta campaigns on record (120252338503830383, 120252279170980383, 120252237795100383, 120252146124420383, 120252181065820383, 120252255240240383, 120252098000960383) read PAUSED by meta_ad.py status, and December ad spend reads $0.00, so no ad promises a Christmas date; nothing to pause.",
    "then": "Pause any running ad that names Christmas or an order-by date (dial META_AD allows pausing) and say so; no ad may promise a date we cannot keep. Mark done.",
    "repeat_days": null,
-   "done": false
+   "done": true
   },
   {
    "id": "white-necklace-post-removal",
