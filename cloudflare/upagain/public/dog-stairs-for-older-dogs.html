@@ -130,6 +130,11 @@
   .colors label.on, .colors label:has(input:checked) { border-color: var(--deep); box-shadow: inset 0 0 0 1px var(--deep); }
   .colors input { position: absolute; opacity: 0; }
   .colors i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,.15); }
+  /* selected = border plus a check mark, not colour alone (theecommguy's tip 6, owner 2026-12-06) */
+  .opt.on::after, .opt:has(input:checked)::after { content: "\2713"; position: absolute; top: 6px; right: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--deep); color: #fff; font: 800 12px/20px "Work Sans", Arial, sans-serif; text-align: center; }
+  .colors label.on::after, .colors label:has(input:checked)::after { content: "\2713"; font-weight: 800; color: var(--deep); margin-left: -2px; }
+  /* a buyer's words right under the pay buttons (jssiehcktt's tier list: reviews beside the buy button, owner 2026-12-06) */
+  .said.bybuy { margin-top: 14px; font-size: 15px; }
   .total { text-align: center; font-size: 16.5px; font-weight: 800; color: var(--deep); margin: 0 0 10px; scroll-margin-top: 14px; }
   #pay { min-height: 152px; } /* the live PayPal stack at 390 px, measured 2026-12-04 */
   .payerr { color: var(--warm); font-weight: 600; }
@@ -248,7 +253,7 @@
 </head>
 <body>
 
-<p class="shipbar">Free US shipping &middot; Ships from the USA &middot; 3 to 8 days</p>
+<p class="shipbar">Free US shipping &middot; Ships from the USA &middot; 3 to 8 days &middot; Money-back promise</p>
 <a class="mast" href="#">Up Again<small>For dogs who have been with you a long time</small></a>
 
 <div class="galwrap">
@@ -293,6 +298,7 @@
     <p class="fine" id="soon" hidden><b>Checkout opens soon.</b></p>
     <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a>.</p>
     <p class="fine payerr" id="notus" hidden>We ship to US addresses only. You have not been charged.</p>
+    <p class="said bybuy"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>A buyer of these same steps, sold elsewhere under another name</small></p>
 
     <ul class="assure">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Free shipping.</b> Arrives in 3 to 8 days.</span></li>

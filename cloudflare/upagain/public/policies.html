@@ -65,5 +65,13 @@
 <h2>Contact</h2>
 <p>Up Again is a small shop run by one person. Email <a href="mailto:hugi.liron@gmail.com">hugi.liron@gmail.com</a>.</p>
 </main>
+<script>
+// Back to where the reader was on the page, not its top (theecommguy's tip 4, owner 2026-12-06). A reader who came
+// from elsewhere still gets the plain link.
+const home = document.querySelector('a.home');
+if (home && document.referrer.startsWith(location.origin + '/dog-stairs-for-older-dogs') && history.length > 1) {
+  home.addEventListener('click', e => { e.preventDefault(); history.back(); });
+}
+</script>
 </body>
 </html>
