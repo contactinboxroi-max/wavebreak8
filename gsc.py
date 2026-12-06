@@ -14,6 +14,7 @@ account's Restricted permission could not change anything even if asked.
     python gsc.py --days 7
     python gsc.py --selftest
     python gsc.py --brand      # the same for https://oldmanwinterco.pages.dev/ (the mask page)
+    python gsc.py --up-again   # the same for https://upagaindogs.pages.dev/ (works once the owner adds the property)
 
 Exit codes as goals.py: 0 read, 1 could not read.
 """
@@ -30,6 +31,8 @@ import requests
 SITE = "https://wavebreak8.pages.dev/"
 if "--brand" in sys.argv:          # the mask page's own address (property added by the owner, 2026-11-29)
     SITE = "https://oldmanwinterco.pages.dev/"
+elif "--up-again" in sys.argv:     # the Up Again page (calendar up-again-search-console-owner, 2026-12-06)
+    SITE = "https://upagaindogs.pages.dev/"
 SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 API = "https://www.googleapis.com/webmasters/v3/sites/" + urllib.parse.quote(SITE, safe="")
 
