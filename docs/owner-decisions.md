@@ -6649,3 +6649,21 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   ChatGPT with no application; not taken up. The page-wording change Claude offered (title and description in
   buyers' words, a product data block) waits for the owner's yes. Follow-up: calendar item
   `up-again-chatgpt-merchant-reply`, due 2027-01-06.
+
+## 2026-12-06, about 15:40 UTC: Up Again page, the reel's ten UI tips applied (owner: "Apply to the upagain lander", then "Publish")
+- **How it came:** the owner sent theecommguy's reel "10 design tips for better UI/UX"
+  (https://www.instagram.com/reel/DgOXXIOtR2O/). Watched by frames in the built-in browser and through vidIQ's
+  short-form watch (10 credits) for the spoken words and each before and after card.
+- **Published (motion and touch only, every word kept, one line added):** the total pulses when the choice changes;
+  the thank you page draws a check; a photo grows from its place into the full view and shrinks back; FAQ answers
+  grow open and the plus folds into a minus; the colour photo crossfades with a blur; in the full view the photo is
+  dragged down to close or sideways for the next, with resistance and a spring back; gallery dots are 24 px targets;
+  the 2 SETS tag wipes in; "Placing your order. One moment." shows the moment PayPal approves, while /pay captures.
+  Every move is under 260 ms and none runs for reduced motion; browsers without View Transitions open photos at once.
+- **Not changed:** stage the focus (the full view already dims the page to 94%); Hick's law (one set in grey is
+  preselected, so a buyer pays with no decision; cutting two sets or a colour is the owner's offer call).
+- **Checked:** draft at 390 px in the built-in browser and headless Chrome (slowed frames and a real-speed video
+  sent to the owner); `bash cloudflare/upagain/deploy.sh main` (pay and count tests passed); the live page's bytes
+  match the repo; live at 390 px (src=test): PayPal and card buttons load, pay box ends at 515 of 844 as on
+  2026-12-04, no console errors. The placing line was shown by hand on the live page, not through a real payment.
+- **Price test:** unaffected; `up-again-price-89-2026-12` starts at paid order 51.
