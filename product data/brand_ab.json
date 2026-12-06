@@ -1394,7 +1394,8 @@
    "honesty": "The page's own words hold: $69 for the first 50 families, then $89 (owner, 2026-12-01). The price moves at paid order 51, never earlier for the sake of the test.",
    "page_changes": [
     "2026-12-03, during the $69 arm, before any paid order: gallery arrows and zoom, sharp buy box photos, a two sets photo, the launch saving shown larger, a score block for the reviews (docs/owner-decisions.md, 2026-12-03). Prices and the offer's words unchanged. Any later change to the page before order 51 is added here with its date, so the $89 read can say what else moved."
-   ]
+   ],
+   "page_freeze": "From paid order 51 until this test is read, the page's words, layout and offer stay as they are (owner \"Yes\", 2026-12-06, after docs/testing.md step 5 was read to the owner): a page change inside the $89 arm would be measured as part of the price. A fix to a fault (a broken button, a wrong fact) is allowed and written here with its date. The $69 arm already spans page versions: the search changes and five reel changes went live 2026-12-06, after 18 real visits (2026-12-03 to 12-06, python gift_counts.py --up-again, our checks left out)."
   },
   {
    "id": "up-again-caption-answer-2026-12",

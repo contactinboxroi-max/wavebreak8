@@ -6696,3 +6696,22 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Open:** adding the site to Google Search Console is the owner's (calendar `up-again-search-console-owner`); the
   first read of Google's numbers is `up-again-seo-first-read`, 2027-01-06. Visitors from Google count in the page
   counter as untagged, inside the price test's visits (`up-again-price-89-2026-12`); few are expected for weeks.
+
+## 2026-12-06, about 17:20 UTC: Up Again page, five changes from three reels, and the page frozen from paid order 51 (owner: "Yes")
+- **How it came:** the owner sent three reels ("Before we publish, Check these and iterate accordingly", then "This
+  one too"): jssiehcktt's conversion tier list (DdAWsWBlHMl) and edward.builds' plain words test (DdfKNgwvRKO), both
+  read before on 2026-11-22 and not read again, and theecommguy's ten UI tips part 2 (DgWIRkYtR2T), read new. Each
+  reel's reading and what was taken: `docs/instagram-saves.md`, the table sent in chat 2026-12-06 about 16:45 UTC.
+  Asked what `docs/testing.md` says, Claude read it to the owner: none of the five can be tested at 18 real visits in four
+  days, so they are judgment calls, written down with why; publish before paid order 51, then freeze the page. The
+  owner answered "Yes".
+- **Live the same day:** (1) the big heading is the plain "Dog stairs for older dogs", with "Your old dog, back on the
+  bed. On its own." smaller under it; (2) a check mark on the chosen set and colour; (3) under the pay buttons, a
+  buyer's words from the reviews section ("Nice steps for my aging Pug Mix...") with the same label as there, a buyer
+  of these same steps sold elsewhere under another name; (4) the top strip reads "Free US shipping, Ships from the
+  USA, 3 to 8 days, Money-back promise" (dots between); (5) the policies page's back link returns the reader to the
+  same place on the page.
+- **Checked:** draft at 375 px, then live: the bare address forwards, PayPal and card buttons load, no script
+  errors, no sideways scroll; the back link came back to the same place (back navigation).
+- **The freeze:** from paid order 51 until the price test is read, the page stays as it is, fixes to faults excepted
+  (`product data/brand_ab.json`, `up-again-price-89-2026-12`, `page_freeze`; pointer in `docs/upagain-orders.md`).
