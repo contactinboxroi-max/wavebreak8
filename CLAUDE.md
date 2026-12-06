@@ -38,6 +38,11 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
 - Check the date with `curl -sSI https://api.ebay.com | grep -i ^date` before stamping one.
 - A follow-up goes in `product data/autonomy/calendar.json` (`due.py` shows it), a timed post in Metricool or
   the posting routine. Never a chat-session reminder (`send_later`): 9 of 9 died with their session (2026-10).
+- Work from the calendar, one lead per job (owner "Let's do this" to kem_glitch's reel, 2026-12-06; the form is
+  Claude's): `python due.py claim <id> --by <task>` before starting an item, and leave one shown TAKEN. Split a job
+  too big for one session into calendar items first. An item closes only with `python due.py done <id>`, which
+  runs its `check` (a command that exits 0) or needs `--note` saying how it was checked. Give a new item a
+  `check` whenever a computer can verify it.
 - Quote prices and margins from `verify.py` and `listings.json`, never from prose.
 - Before making or showing any film, answer in one honest line each: the joke, the hook (first frame, silent), the
   one payoff on the product, and the proven viral hook moved into our audience's world

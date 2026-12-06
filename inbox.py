@@ -122,7 +122,8 @@ def coming_due(today, full=False):
         due = dt.date.fromisoformat(ob["due"])
         if due <= today + dt.timedelta(days=SOON_DAYS):
             when = "overdue" if due < today else ("today" if due == today else f"on {due}")
-            out.append(f"Due {when}: {ob['what'] if full else ob['what'][:110]}"
+            out.append(f"Due {when}: " + (f"[TAKEN {D.taken(ob)}] " if D.taken(ob) else "")
+                       + f"{ob['what'] if full else ob['what'][:110]}"
                        + (f"\n      next: {ob.get('then', '')[:160]}" if due < today else ""))
     return out
 

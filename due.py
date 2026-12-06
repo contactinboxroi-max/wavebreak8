@@ -18,21 +18,35 @@ single line and autopilot.py died in preflight. An agent whose only "what now" t
 a working token is blind precisely when something is wrong. This reads two local JSON
 files and nothing else, so it answers on a broken environment, offline, or from a phone.
 
-It reports and never acts. Every obligation names its own next step; run that.
+A plain run reports and never acts. Every obligation names its own next step; run that.
+
+THE DIARY IS ALSO THE ONE SHARED PLAN (owner "Let's do this", 2026-12-06, to kem_glitch's reel
+on one lead agent: align, plan, implement, verify; the form below is Claude's). Several sessions
+work in this folder at once and had no way to see what another had taken, and an item was
+"done" when someone edited a flag. So, two writes and nothing more:
+  claim  marks an item taken by one session; another session sees it and picks something else.
+         A claim lapses after CLAIM_HOURS, because a session can die without letting go.
+  done   closes an item only when its `check` (a command) exits 0. With no check, the closer
+         must say how it was checked (--note). A repeating item moves on by repeat_days.
 
     python due.py            # what is overdue or close
     python due.py --all      # every obligation, including the ones already paid
+    python due.py claim <id> --by <task>     # take an item before starting it
+    python due.py free <id>                  # give it back unfinished
+    python due.py done <id> [--note "how it was checked"] [--result "Above Standard"]
     python due.py --selftest
 """
 import argparse
 import datetime as dt
 import json
+import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
 CALENDAR = HERE / "product data" / "autonomy" / "calendar.json"
 EXPERIMENTS = HERE / "product data" / "brand_ab.json"
 SOON_DAYS = 30          # inside this, an obligation is worth seeing before it lands
+CLAIM_HOURS = 12        # a claim older than this is free again
 
 
 def today():
@@ -54,6 +68,107 @@ def obligations():
     if not CALENDAR.exists():
         return []
     return json.loads(CALENDAR.read_text(encoding="utf-8")).get("obligations", [])
+
+
+def _load():
+    return json.loads(CALENDAR.read_text(encoding="utf-8"))
+
+
+def _save(cal):
+    CALENDAR.write_text(json.dumps(cal, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _item(cal, oid):
+    for o in cal.get("obligations", []):
+        if o.get("id") == oid:
+            return o
+    raise SystemExit(f"no diary item {oid!r} (python due.py --all lists them)")
+
+
+def _utcnow():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def taken(o, now=None):
+    """'by NAME, Nh ago' while another session holds the item, else None. The time is the
+    container's: a claim only has to outlive one working session, it is not a dated record."""
+    c = o.get("claimed") or {}
+    try:
+        hours = ((now or _utcnow()) - dt.datetime.fromisoformat(c["at"])).total_seconds() / 3600
+    except (KeyError, TypeError, ValueError):
+        return None
+    return f"by {c.get('by', '?')}, {hours:.0f}h ago" if hours < CLAIM_HOURS else None
+
+
+def claim(oid, by, now=None):
+    cal = _load()
+    o = _item(cal, oid)
+    if o.get("done"):
+        print(f"{oid} is already done.")
+        return 1
+    held = taken(o, now)
+    if held and o["claimed"].get("by") != by:
+        print(f"{oid} is taken {held}. Pick another item; it frees itself after {CLAIM_HOURS}h.")
+        return 1
+    o["claimed"] = {"by": by, "at": (now or _utcnow()).isoformat(timespec="seconds")}
+    _save(cal)
+    print(f"{oid} taken by {by}. Close it with: python due.py done {oid}")
+    return 0
+
+
+def free(oid):
+    cal = _load()
+    _item(cal, oid).pop("claimed", None)
+    _save(cal)
+    print(f"{oid} is free.")
+    return 0
+
+
+def finish(oid, note=None, result=None, day=None, run=subprocess.run):
+    """Close an item, or move a repeating one on. Its `check` must exit 0 first; with no check
+    the closer says how it was checked. The date stamped is an outside clock's (CLAUDE.md)."""
+    cal = _load()
+    o = _item(cal, oid)
+    if o.get("done"):
+        print(f"{oid} is already done.")
+        return 0
+    if day is None:
+        day, source = today()
+        if source != "external":
+            print(f"NOT DONE: the date is from the {source}; a date is stamped only from an outside "
+                  f"clock. Run it again when online.")
+            return 1
+    proof = []
+    if o.get("check"):
+        r = run(o["check"], shell=True, cwd=HERE, capture_output=True, text=True,
+                encoding="utf-8", errors="replace", timeout=900)
+        tail = ((r.stdout or "") + (r.stderr or "")).strip().splitlines()[-8:]
+        if tail:
+            print("\n".join(tail))
+        if r.returncode != 0:
+            print(f"NOT DONE: its check exited {r.returncode}: {o['check']}")
+            return 1
+        proof.append("check passed" + (f" ({tail[-1].strip()[:160]})" if tail else ""))
+    elif not note:
+        print(f'NOT DONE: {oid} has no check a computer can run, so say how it was checked: '
+              f'--note "..."')
+        return 1
+    if note:
+        proof.append(note)
+    o.pop("claimed", None)
+    o["last_read"] = day.isoformat()
+    if result:
+        o["last_result"] = result
+    if o.get("repeat_days"):
+        o["due"] = (day + dt.timedelta(days=int(o["repeat_days"]))).isoformat()
+        o["outcome"] = f"{day}: " + "; ".join(proof)
+        print(f"{oid} paid for {day}; next due {o['due']}.")
+    else:
+        o["done"] = True
+        o["done_note"] = f"Closed {day}: " + "; ".join(proof)
+        print(f"{oid} done.")
+    _save(cal)
+    return 0
 
 
 def reads_owed(now=None):
@@ -140,18 +255,73 @@ def selftest():
             and bool(e["holds"].get("plain")) and bool(_test_keys(e))
             for e in experiments() if e.get("holds")), True),
     ]
+    cases += _plan_cases()
     for n, got, want in cases:
         print(f"  {n} {'OK' if got == want else f'FAIL got {got!r} want {want!r}'}")
     return all(got == want for _, got, want in cases)
+
+
+def _plan_cases():
+    """claim and done against a scratch copy of the diary, never the real one."""
+    import contextlib
+    import io
+    import tempfile
+    from types import SimpleNamespace as NS
+    global CALENDAR
+    real = CALENDAR
+    checks_ok = all(isinstance(o.get("check", ""), str) for o in obligations())
+    ran = lambda code: (lambda *a, **k: NS(returncode=code, stdout="4 of 4 posted\n", stderr=""))
+    day, t0 = dt.date(2026, 12, 6), dt.datetime(2026, 12, 6, 9, tzinfo=dt.timezone.utc)
+    with tempfile.TemporaryDirectory() as tmp:
+        CALENDAR = Path(tmp) / "calendar.json"
+        _save({"obligations": [{"id": "one", "due": "2026-12-06", "check": "x"},
+                               {"id": "plain", "due": "2026-12-06"},
+                               {"id": "weekly", "due": "2026-12-06", "repeat_days": 7}]})
+        get = lambda oid: _item(_load(), oid)
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                c = [("a free item can be taken", claim("one", "a", t0), 0),
+                     ("a second session is refused while the claim is live",
+                      claim("one", "b", t0 + dt.timedelta(hours=3)), 1),
+                     ("the same session may take it again", claim("one", "a", t0), 0),
+                     ("a claim lapses after CLAIM_HOURS",
+                      claim("one", "b", t0 + dt.timedelta(hours=CLAIM_HOURS + 1)), 0),
+                     ("a failing check does not close it", finish("one", day=day, run=ran(1)), 1),
+                     ("so it stays open", bool(get("one").get("done")), False),
+                     ("a passing check closes it", finish("one", day=day, run=ran(0)), 0),
+                     ("closed, with the check's words", get("one").get("done_note"),
+                      "Closed 2026-12-06: check passed (4 of 4 posted)"),
+                     ("closing lets go of the claim", "claimed" in get("one"), False),
+                     ("no check and no note is refused", finish("plain", day=day), 1),
+                     ("no check, with a note, closes", finish("plain", note="read by eye", day=day), 0),
+                     ("a repeating item moves on", (finish("weekly", note="ok", day=day),
+                                                    get("weekly")["due"], bool(get("weekly").get("done"))),
+                      (0, "2026-12-13", False))]
+        finally:
+            CALENDAR = real
+    return c + [("every check in the real diary is a command string", checks_ok, True)]
 
 
 def main():
     ap = argparse.ArgumentParser(description="What does the store owe today")
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--all", action="store_true", help="include obligations already paid")
+    ap.add_argument("action", nargs="?", choices=["claim", "free", "done"])
+    ap.add_argument("id", nargs="?")
+    ap.add_argument("--by", help="claim: who takes it (the session's task, in a few words)")
+    ap.add_argument("--note", help="done: how it was checked")
+    ap.add_argument("--result", help="done: the reading a goal compares, e.g. 'Above Standard'")
     a = ap.parse_args()
     if a.selftest:
         return 0 if selftest() else 1
+    if a.action:
+        if not a.id:
+            ap.error(f"{a.action} needs an item id")
+        if a.action == "claim":
+            if not a.by:
+                ap.error("claim needs --by")
+            return claim(a.id, a.by)
+        return free(a.id) if a.action == "free" else finish(a.id, a.note, a.result)
     now, source = today()
 
     rows = []
@@ -174,14 +344,16 @@ def main():
         print(f"OVERDUE ({len(overdue)}). These are owed now.")
         for n, o, d in overdue:
             print(f"  [{-n:>3}d late] {o['id']}  ({d})"
-                  + (f"  needs {o['ebay_reads']} eBay reads" if o.get("ebay_reads") else ""))
+                  + (f"  needs {o['ebay_reads']} eBay reads" if o.get("ebay_reads") else "")
+                  + (f"  TAKEN {taken(o)}" if taken(o) else ""))
             print(f"              {o.get('what','')}")
             print(f"        NEXT: {o.get('then','(no next step recorded)')}")
         print()
     if soon:
         print(f"WITHIN {SOON_DAYS} DAYS ({len(soon)}).")
         for n, o, d in soon:
-            print(f"  [in {n:>3}d] {o['id']}  ({d})  {o.get('what','')}")
+            print(f"  [in {n:>3}d] {o['id']}  ({d})" + (f"  TAKEN {taken(o)}" if taken(o) else "")
+                  + f"  {o.get('what','')}")
         print()
     owed = reads_owed(now)
     if owed:

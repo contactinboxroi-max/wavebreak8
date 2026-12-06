@@ -1,5 +1,5 @@
 {
- "_note": "DATED OBLIGATIONS. Things that come due on a DATE rather than in response to a number moving. autopilot reads this every run and raises anything due as a candidate. WHY IT EXISTS: the rest of the system is reactive, driven by traffic and orders, so a commitment like 'read the A/B at 30 days' is invisible to it. That obligation lived only in CLAUDE.md prose and in whoever remembered it. Prose does not fire. An unattended agent needs its diary in a file it actually reads. Each entry: due (YYYY-MM-DD), what, why, then (the concrete next step), and repeat_days for recurring ones (null = one-shot). A fired one-shot should be marked done rather than deleted, so the record of what was owed survives. ADDED 2026-09-24: 'goal' names the charter goal an obligation serves (charter.json); an open obligation with no goal is flagged by goals.py. 'last_result' records what a manual read found, written by whoever pays the obligation, and read by goals.py for the standing goal.",
+ "_note": "DATED OBLIGATIONS. Things that come due on a DATE rather than in response to a number moving. autopilot reads this every run and raises anything due as a candidate. WHY IT EXISTS: the rest of the system is reactive, driven by traffic and orders, so a commitment like 'read the A/B at 30 days' is invisible to it. That obligation lived only in CLAUDE.md prose and in whoever remembered it. Prose does not fire. An unattended agent needs its diary in a file it actually reads. Each entry: due (YYYY-MM-DD), what, why, then (the concrete next step), and repeat_days for recurring ones (null = one-shot). A fired one-shot should be marked done rather than deleted, so the record of what was owed survives. ADDED 2026-09-24: 'goal' names the charter goal an obligation serves (charter.json); an open obligation with no goal is flagged by goals.py. 'last_result' records what a manual read found, written by whoever pays the obligation, and read by goals.py for the standing goal. ADDED 2026-12-06 (owner \"Let's do this\" to kem_glitch's reel on one lead agent: align, plan, implement, verify): 'check' is a command that must exit 0 before `python due.py done <id>` closes the item (with no check, done needs --note saying how it was checked); 'claimed' is written by `python due.py claim <id> --by <task>` so two sessions do not take the same item, and lapses after 12 hours.",
  "obligations": [
   {
    "id": "promoted-ab-readout",
@@ -3480,7 +3480,8 @@
    "why": "Owner, 2026-12-05: 'Yes on each.' to C1 to C4; the test compares the arms by time slot, so a late post changes the read.",
    "then": "If the runner is down: read its run log and fix it; nothing posts from the owner's PC.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "check": "python -c \"import json;p={x['film'] for x in json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again']};m=sorted({'his-spot','her-back','never-use-them','floor-bed'}-p);print('not posted yet:',', '.join(m) if m else 'none, all 4 posted');raise SystemExit(1 if m else 0)\""
   },
   {
    "id": "up-again-books-b1-b3-yes",
@@ -3539,7 +3540,8 @@
    "what": "Up Again's daily Story: the scheduled week (story-* lines in product data/reel_schedule.json) ends 2026-12-10. Add the next week from films already posted with no AI footage (reel_schedule.py add ... --not-ai --story).",
    "why": "Owner 2026-12-04: \"yes 4, now\" to one Story a day from films we already have.",
    "then": "Add 7 more story lines and commit; check brand_stories.json shows the week posted.",
-   "repeat_days": 7
+   "repeat_days": 7,
+   "check": "python -c \"import json,datetime as d;e=json.load(open('product data/reel_schedule.json',encoding='utf-8'))['entries'];l=max(x['at'][:10] for x in e if x.get('brand')=='up-again' and x.get('kind')=='story');print('last Up Again story scheduled for',l);raise SystemExit(0 if d.date.fromisoformat(l)>=d.date.today()+d.timedelta(6) else 1)\""
   },
   {
    "id": "up-again-chatgpt-merchant-reply",
