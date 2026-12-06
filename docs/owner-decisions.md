@@ -6667,3 +6667,11 @@ offer. Done the same day, about 17:30 to 17:50 UTC, in the in-app browser acting
   match the repo; live at 390 px (src=test): PayPal and card buttons load, pay box ends at 515 of 844 as on
   2026-12-04, no console errors. The placing line was shown by hand on the live page, not through a real payment.
 - **Price test:** unaffected; `up-again-price-89-2026-12` starts at paid order 51.
+
+## 2026-12-06: the Facebook Reels limit stays at 8, nothing more to decide
+The daily message asked for a review of charter `facebook_reels_per_day` (8), set for the mask Page's 14 day test
+that ended with the mask work on 2026-12-02. Owner: "But only 4 go up daily either way, no?" Right: Facebook only
+gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, so the cap never binds.
+- **Done:** value kept at 8; its note rewritten for Up Again; review moved to 2027-03-06.
+- **Read the same day:** Up Again's 8 films from 2026-12-04 to early 2026-12-06, 2,347 Facebook plays against 990
+  Instagram views (different measures).
