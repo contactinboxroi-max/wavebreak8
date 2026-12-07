@@ -18,3 +18,13 @@ fi
 node tests/pay.test.mjs
 node tests/count.test.mjs
 npx wrangler pages deploy public --project-name "${PROJECT:-upagaindogs}" --branch "$BRANCH" --commit-dirty=true 2>&1 | grep -v "Notice to agents" | tail -3
+# IndexNow (owner "Yes 1 to 10", 2026-12-07, item 5): after a live publish, tell Bing and the other IndexNow engines
+# (Yandex, Seznam, Naver, Yep; not Google) that the sitemap's addresses changed. The key is public by design: IndexNow
+# reads public/<key>.txt on upagaindogs.com to check the ping is ours. 200 or 202 means received, not indexed.
+INDEXNOW_KEY=53b443dc1e9a634d38496d01c6970bc3
+if [ "$BRANCH" = main ] && [ -z "$PROJECT" ]; then
+  URLS=$(grep -o '<loc>[^<]*' public/sitemap.xml | sed 's/<loc>//; s/.*/"&"/' | paste -sd, -)
+  curl -s -o /dev/null -w "IndexNow ping: %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" \
+    -d "{\"host\":\"upagaindogs.com\",\"key\":\"$INDEXNOW_KEY\",\"keyLocation\":\"https://upagaindogs.com/$INDEXNOW_KEY.txt\",\"urlList\":[$URLS]}" \
+    https://api.indexnow.org/indexnow || echo "IndexNow ping: failed (the publish itself is done)"
+fi

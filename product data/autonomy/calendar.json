@@ -3605,9 +3605,75 @@
    "what": "After the owner buys upagaindogs.com in Cloudflare (walked through in chat 2026-12-07): connect it to the Pages project upagaindogs, then the owner turns on Search for Agents (domain Overview, Quick Actions).",
    "why": "Owner \"Do this\" to edward.builds' reel DgVOxoLIBdi, then \"Yes walk me through it\" 2026-12-07. The switch needs a domain on the Cloudflare account; pages.dev cannot have it (docs/instagram-saves.md, 2026-12-07 row). Cost about $11.17 a year for the domain (trackers, not Cloudflare's page); the switch is $0 at our size.",
    "then": "Read the zone with the store's key (it may lack zone rights: then the owner adds the domain under Workers and Pages, upagaindogs, Custom domains). Add upagaindogs.com as a custom domain of the Pages project; check it serves the page. Leave upagaindogs.pages.dev, the canonical tag and the Google Merchant Center link as they are until Google's review passes (calendar up-again-merchant-center). Then the owner flips Search for Agents and the check below reads 200.",
-   "check": "test \"$(curl -s -o /dev/null -w '%{http_code}' 'https://upagaindogs.com/.well-known/search?q=dog+stairs')\" = 200",
+   "check": "python -c \"import requests;r=requests.get('https://upagaindogs.com/.well-known/search?q=dog+stairs',timeout=30);print(r.status_code);raise SystemExit(0 if r.status_code==200 else 1)\"",
    "repeat_days": null,
-   "status": "2026-12-07 about 13:45 UTC: the owner bought upagaindogs.com (Cloudflare Registrar, 1 year, Personal, auto-renew on); zone active on the store's account. About 13:50 UTC Claude added it as a custom domain of Pages project upagaindogs (API, success); status pending, 'CNAME record not set'. The store's key cannot read or write DNS (code 10000 Authentication error). Left: CNAME @ to upagaindogs.pages.dev, proxied, then the owner turns on Search for Agents. Handed to a local session on the owner's laptop."
+   "status": "2026-12-07 about 13:45 UTC: the owner bought upagaindogs.com (Cloudflare Registrar, 1 year, Personal, auto-renew on); zone active on the store's account. About 13:50 UTC Claude added it as a custom domain of Pages project upagaindogs (API, success); status pending, 'CNAME record not set'. The store's key cannot read or write DNS (code 10000 Authentication error). Left: CNAME @ to upagaindogs.pages.dev, proxied, then the owner turns on Search for Agents. Handed to a local session on the owner's laptop. 2026-12-07 about 14:40 UTC (laptop session): Claude added the DNS record in the owner's Chrome (CNAME @ to upagaindogs.pages.dev, proxied; the owner's 'Do this'); the Pages domain read active within 2 minutes. Checked: / and /?src=test give 301 to /dog-stairs-for-older-dogs (tag kept), which gives 200; /policies, robots.txt, sitemap.xml and the Search Console file 200; unknown address 404; at 375 px the PayPal and card buttons load, no console errors; the ?src=test visit was counted (gift_counts.py, 2026-12-07 from test 1). AI Crawl Control on the zone: no crawler blocked (GPTBot, OAI-SearchBot, BingBot, Googlebot all allowed). Search for Agents switch: domain Overview, Quick Actions; free on all plans in beta; Markdown for Agents beside it is Pro plan only. Left: the owner flips the switch and confirms the pricing notice.",
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: check passed (200)"
+  },
+  {
+   "id": "up-again-domain-address-move",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Part 4 of the domain job: make upagaindogs.com the Up Again page's one address. Canonical, og:url, product data, sitemap and robots name it; every upagaindogs.pages.dev address forwards to it with 301, path and query kept (draft.upagaindogs.pages.dev left alone); the Instagram bio link and the Merchant Center links move to it.",
+   "why": "Brief: owner at the laptop 2026-12-07, 'do the domain setup and Search for Agents, also do the chatgpt thing we tried before and failed and also the google thing that keeps failing', and 'if there's more things that are now made possible due to this domain for gaining more traffic than I want it too'. Google reads a sitemap only on its own property and indexes the canonical address, so Search Console (up-again-search-console-domain) and Bing need the page to have one address.",
+   "then": "Read Google's Merchant Center help on changing the website mid-review first (account 5918500434, Misrepresentation review requested 2026-12-07, calendar up-again-merchant-center). Propose one order to the owner with one yes; the page's words do not change (page_freeze in product data/brand_ab.json). Deploy draft, check, then main on the yes. Keep tests/pay.test.mjs and the count.js TAGS working on the new host.",
+   "check": "python -c \"import requests;H='https://upagaindogs.com/dog-stairs-for-older-dogs';a=requests.get('https://upagaindogs.pages.dev/dog-stairs-for-older-dogs?src=test',allow_redirects=False,timeout=30);b=requests.get(H,timeout=30).text;print(a.status_code,a.headers.get('location'));raise SystemExit(0 if a.status_code==301 and a.headers.get('location')==H+'?src=test' and '<link rel=\\\"canonical\\\" href=\\\"'+H+'\\\">' in b else 1)\"",
+   "repeat_days": null,
+   "status": "2026-12-07: Google Merchant Center landing page rules (support.google.com/merchants/answer/4752265): \"Don't redirect people to another website outside of the domain you claimed\"; mismatched domains also refuse listings (answer/12158934). No Google page on changing the site mid-review. So the forward from pages.dev waits for the review answer, then the Merchant Center site, the three links and the forward move in the same hour. Forward method: Cloudflare Bulk Redirects (developers.cloudflare.com/pages/how-to/redirect-to-custom-domain/; free plan 15 rules), Include subdomains OFF so draft.upagaindogs.pages.dev stays; not a root _middleware.js, which runs on every file and counts toward the free 100,000 Functions requests a day. The tags (canonical, og:url, og:image, product data, sitemap, robots) are changed in cloudflare/upagain/public and guarded in tests/pay.test.mjs, not deployed: waits for the owner's yes. Paid orders on 2026-12-07: 0 (page_freeze not in play). 2026-12-07 about 14:20 UTC, owner 'Yes 1 to 10': the tags went live (item 1). Left (item 10): after Google's Merchant Center review passes, in the same hour, Merchant Center's site and its three links (?src=gs) move to upagaindogs.com and the Bulk Redirect from upagaindogs.pages.dev starts; if Google refuses, back to the owner first.",
+   "claimed": {
+    "by": "domain job, laptop session cranky-lichterman",
+    "at": "2026-12-07T14:16:26+00:00"
+   }
+  },
+  {
+   "id": "up-again-search-console-domain",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Part 2 of the domain job, the Google thing that keeps failing: add upagaindogs.com to Search Console as a Domain property, submit its sitemap, Request indexing, add the reader as Restricted, point gsc.py --up-again at it, and say plainly whether the new address fixed 'Couldn't fetch' and 'Quota exceeded'.",
+   "why": "Brief: owner at the laptop 2026-12-07, 'do the domain setup and Search for Agents, also do the chatgpt thing we tried before and failed and also the google thing that keeps failing', and 'if there's more things that are now made possible due to this domain for gaining more traffic than I want it too'. On all three *.pages.dev sites since 2026-11-01 Request indexing answered 'Quota exceeded' and no sitemap was ever read (calendar up-again-search-console-owner; docs/owner-decisions.md 2026-11-02, 2026-11-29, 2026-12-06 to 2026-12-07). Suspected cause: the shared pages.dev address (not confirmed by Google).",
+   "then": "Verify by DNS TXT (dashboard) or by the file google79cc187e8c1026ef.html, which answers on every host of the project. Needs the address move first (up-again-domain-address-move). The check passes once Google has read the sitemap.",
+   "check": "python -c \"import gsc,requests,urllib.parse as u;s=u.quote('sc-domain:upagaindogs.com',safe='');r=requests.get('https://www.googleapis.com/webmasters/v3/sites/'+s+'/sitemaps',headers={'Authorization':'Bearer '+gsc.token()},timeout=30).json();m=r.get('sitemap',[]);[print(x.get('path'),'read',x.get('lastDownloaded'),'errors',x.get('errors')) for x in m];raise SystemExit(0 if any(x.get('lastDownloaded') for x in m) else 1)\"",
+   "repeat_days": null,
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: check passed (https://upagaindogs.com/sitemap.xml read 2026-12-07T14:32:37.966Z errors 0)"
+  },
+  {
+   "id": "up-again-chatgpt-domain",
+   "due": "2026-12-08",
+   "goal": "up-again",
+   "what": "Part 3 of the domain job, the ChatGPT thing: look at chatgpt.com/merchants for the self-serve sign-up; if open, the owner signs up with upagaindogs.com, else update or resend the 2026-12-06 application with the real domain. Make sure ChatGPT search can find the page (it draws on Bing's index: Part 5's Bing item).",
+   "why": "Brief: owner at the laptop 2026-12-07, 'do the domain setup and Search for Agents, also do the chatgpt thing we tried before and failed and also the google thing that keeps failing', and 'if there's more things that are now made possible due to this domain for gaining more traffic than I want it too'. The owner applied 2026-12-06 with upagaindogs.pages.dev; no reply from OpenAI in Gmail on 2026-12-07 (only a sign-in notice). Record: docs/owner-decisions.md 2026-12-06 about 15:30 UTC, calendar up-again-chatgpt-merchant-reply.",
+   "then": "The product feed only when OpenAI accepts (up-again-chatgpt-merchant-reply's then). No computer check: close with --note saying what the merchants page showed and what was sent.",
+   "repeat_days": null,
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: 2026-12-07 about 14:55 UTC: chatgpt.com/merchants still has no self-serve sign-up, only 'Apply to share your product feed' (Sign up opens the same form; 'If you've already applied, you're on the waitlist'). The owner resent the form in Chrome with the website https://upagaindogs.com (read from the sent form: website field https://upagaindogs.com, company Wavebreak8); OpenAI's page answered 'Thanks for your application!' and says it reaches out only if selected. The product feed waits for OpenAI's acceptance (calendar up-again-chatgpt-merchant-reply). ChatGPT search draws on Bing: Bing Webmaster Tools import is the owner's sign-in (traffic extras)."
+  },
+  {
+   "id": "up-again-domain-traffic-extras",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "Part 5 of the domain job: what the domain now allows for more traffic. Starting list: Bing Webmaster Tools (import from Search Console, sitemap), Cloudflare Crawler Hints, Markdown for Agents, Meta domain verification, upagaindogs.com in the bios and captions, email at the domain (trust, not traffic). Each confirmed from the provider's own pages; one recommended set shown to the owner, done on a yes.",
+   "why": "Brief: owner at the laptop 2026-12-07, 'do the domain setup and Search for Agents, also do the chatgpt thing we tried before and failed and also the google thing that keeps failing', and 'if there's more things that are now made possible due to this domain for gaining more traffic than I want it too'. Left out: anything paid, Pinterest (stopped 2026-11-10), cold email (dial never).",
+   "then": "After the owner's yes, write this item's check for the chosen set (DNS records read over DNS-over-HTTPS, the page's tags, Bing's verification).",
+   "repeat_days": null,
+   "check": "python -c \"import requests as q;K='53b443dc1e9a634d38496d01c6970bc3';mx=q.get('https://cloudflare-dns.com/dns-query',params={'name':'upagaindogs.com','type':'MX'},headers={'accept':'application/dns-json'},timeout=30).json().get('Answer',[]);w=q.get('https://www.upagaindogs.com/?src=test',allow_redirects=False,timeout=30);k=q.get('https://upagaindogs.com/'+K+'.txt',timeout=30);ok=any('route1.mx.cloudflare.net' in a['data'] for a in mx) and w.status_code==301 and w.headers.get('location','').startswith('https://upagaindogs.com/') and k.status_code==200 and K in k.text;print('mail',len(mx),'www',w.status_code,'indexnow key',k.status_code);raise SystemExit(0 if ok else 1)\"",
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: check passed (mail 3 www 301 indexnow key 200); Check passed 2026-12-07 (mail MX, www forward, IndexNow key). Done on the owner's 'Yes 1 to 10': www forwards to upagaindogs.com (301, path and tag kept); IndexNow key file live, ping in deploy.sh, ping 200 on 2026-12-07; hello@upagaindogs.com forwards to the owner's Gmail (Cloudflare Email Routing, rule Active, MX route1-3.mx.cloudflare.net, SPF); Bing Webmaster Tools: site upagaindogs.com added by the owner's Google sign-in (import from Search Console), sitemap https://upagaindogs.com/sitemap.xml submitted, 'Processing'; Facebook Page Learn more button and Page website now https://upagaindogs.com/?src=fb (read back from Meta). Left: Instagram bio (owner, calendar up-again-ig-bio-domain); Meta domain verification not done: Up Again has no business portfolio (the owner's are oldmanwinterco, Klyra ai, a Shopify one, Sofia Mercer) and making one is the owner's; it matters only once Up Again runs Meta ads. Film captions name upagaindogs.com from the next batch, a yes per film."
+  },
+  {
+   "id": "up-again-ig-bio-domain",
+   "due": "2026-12-08",
+   "goal": "up-again",
+   "what": "Owner only: change the @upagaindogs Instagram bio link from https://upagaindogs.pages.dev to https://upagaindogs.com/?src=ig (Instagram app on the phone: Edit profile, Links). Claude cannot do it: the owner's Chrome holds oldmanwinterco, wavebreak8, eveningstitchco and signedlovedad, not upagaindogs, and adding it needs its password.",
+   "why": "Owner 'Yes 1 to 10', 2026-12-07, item 7 (bio links to upagaindogs.com). The Facebook side is done (button and Page website read back from Meta 2026-12-07).",
+   "then": "The check reads the bio link from Meta's API; it passes once it names upagaindogs.com.",
+   "check": "python -c \"import brand_post,requests;t=brand_post.token('up-again');w=requests.get('https://graph.facebook.com/v21.0/17841470527645488',params={'fields':'website','access_token':t},timeout=30).json().get('website');print(w);raise SystemExit(0 if w and 'upagaindogs.com' in w and 'pages.dev' not in w else 1)\"",
+   "repeat_days": null
   }
  ]
 }

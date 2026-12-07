@@ -34,6 +34,16 @@ assert.equal(priceOf("3"), null);
   const data = JSON.parse(block[1]);
   assert.equal(data.offers.price, priceOf("1"), "product data price must equal pay.js one-set price");
   assert.ok(!("aggregateRating" in data) && !("review" in data), "no rating or review in the product data");
+  // One address for search engines: upagaindogs.com (the domain job, 2026-12-07). The canonical, the sharing address and
+  // the product data name it, and nothing on the page, the sitemap or robots.txt names upagaindogs.pages.dev.
+  const HOME = "https://upagaindogs.com/dog-stairs-for-older-dogs";
+  assert.ok(page.includes(`<link rel="canonical" href="${HOME}">`), "canonical names upagaindogs.com");
+  assert.ok(page.includes(`<meta property="og:url" content="${HOME}">`), "og:url names upagaindogs.com");
+  assert.equal(data.offers.url, HOME, "product data url names upagaindogs.com");
+  for (const f of ["dog-stairs-for-older-dogs.html", "sitemap.xml", "robots.txt"]) {
+    const text = readFileSync(new URL("../public/" + f, import.meta.url), "utf8");
+    assert.ok(!text.includes("upagaindogs.pages.dev"), f + " must not name upagaindogs.pages.dev");
+  }
 }
 
 // Not set up: no client id, nothing sent to PayPal.

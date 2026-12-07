@@ -6746,3 +6746,47 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   3 reviews; a refusal means waiting a few days. The listings read Not approved until the review passes and the
   photos finish processing (Google: up to 3 days).
 - **Record:** calendar `up-again-merchant-center`.
+
+## 2026-12-07, about 14:00 to 15:05 UTC: the domain job, upagaindogs.com (owner: "Do this", then "Yes 1 to 10", "pause", "enable remote control, then go on")
+- **How it came:** the owner bought upagaindogs.com in Cloudflare (about 13:45 UTC) and asked a laptop session to "do
+  the domain setup and Search for Agents, also do the chatgpt thing we tried before and failed and also the google
+  thing that keeps failing", and "if there's more things that are now made possible due to this domain for gaining
+  more traffic than I want it too". Dashboard steps were done in the owner's Chrome with the owner watching; the
+  store's Cloudflare key cannot write DNS (code 10000).
+- **The domain:** CNAME @ to upagaindogs.pages.dev, proxied; the Pages domain read active within 2 minutes. AI Crawl
+  Control: no crawler blocked. The owner turned on Search for Agents; /.well-known/search answers 200 (15:00 UTC), but
+  its first index still names upagaindogs.pages.dev addresses, built before the tags moved.
+- **The ten, as the owner said yes to them, and what happened:**
+  1. The page's tags name upagaindogs.com (canonical, og:url, og:image, product data, sitemap.xml, robots.txt), live;
+     every word on the page unchanged; guarded in `cloudflare/upagain/tests/pay.test.mjs`. upagaindogs.pages.dev
+     still serves the page and does not forward yet (item 10).
+  2. www.upagaindogs.com forwards to upagaindogs.com (Redirect Rule, 301, path and tag kept; www CNAME proxied).
+  3. Search Console Domain property sc-domain:upagaindogs.com, verified by DNS TXT; the reader added as Restricted;
+     `gsc.py --up-again` now reads it (`--up-again-old` the pages.dev one). **The Google thing is fixed on the new
+     address:** the sitemap was read on the first try (2026-12-07 14:32:37 UTC, 0 errors) and Request indexing answered
+     "URL was added to a priority crawl queue", no "Quota exceeded". The page is not in Google's index yet.
+  4. Bing Webmaster Tools: the owner signed in with the store Google account and imported from Search Console; site
+     upagaindogs.com added, sitemap https://upagaindogs.com/sitemap.xml submitted, "Processing". Bing feeds ChatGPT
+     search.
+  5. IndexNow: key file on the site, and `cloudflare/upagain/deploy.sh main` pings IndexNow (Bing, Yandex and others,
+     not Google) after each live publish; ping answered 200 on 2026-12-07.
+  6. ChatGPT merchants: still no self-serve sign-up, only the application. The owner resent it with the website
+     https://upagaindogs.com; OpenAI answered "Thanks for your application!" and reaches out only if selected. The
+     product feed waits for acceptance (calendar `up-again-chatgpt-merchant-reply`).
+  7. Facebook: the Page's Learn more button and its website field now read https://upagaindogs.com/?src=fb (read back
+     from Meta). Instagram bio: **owner only**, the owner's Chrome does not hold @upagaindogs and adding it needs its
+     password (calendar `up-again-ig-bio-domain`, checked by Meta's API). Film captions name upagaindogs.com from the
+     next batch, a yes per film.
+  8. hello@upagaindogs.com forwards to the owner's Gmail (Cloudflare Email Routing, rule Active; MX and SPF read over
+     DNS). The Gmail was already verified as the Cloudflare account's own email.
+  9. Meta domain verification: **not done.** It needs a business portfolio that holds the Up Again Page, and there is
+     none (the owner's portfolios: oldmanwinterco, Klyra ai, a Shopify one, Sofia Mercer). Making one is the owner's;
+     it matters only once Up Again runs Meta ads.
+  10. Waits for Google's Merchant Center review (due 2026-12-10): then in the same hour Merchant Center's site and its
+      three links move to upagaindogs.com and upagaindogs.pages.dev starts forwarding (Bulk Redirect, Include
+      subdomains off so draft.upagaindogs.pages.dev stays). Google's rule: "Don't redirect people to another website
+      outside of the domain you claimed" (support.google.com/merchants/answer/4752265). If Google refuses, back to
+      the owner first. Calendar `up-again-domain-address-move`.
+- **Records:** calendar items `up-again-domain-search-for-agents`, `up-again-search-console-domain`,
+  `up-again-chatgpt-domain` and `up-again-domain-traffic-extras` closed with their checks or notes; two `test` checks
+  were rewritten in Python, because `due.py` runs checks through Windows cmd, which has no `test`.

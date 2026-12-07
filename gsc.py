@@ -14,7 +14,8 @@ account's Restricted permission could not change anything even if asked.
     python gsc.py --days 7
     python gsc.py --selftest
     python gsc.py --brand      # the same for https://oldmanwinterco.pages.dev/ (the mask page)
-    python gsc.py --up-again   # the same for https://upagaindogs.pages.dev/ (works once the owner adds the property)
+    python gsc.py --up-again   # the same for upagaindogs.com, a Domain property (sc-domain:, added 2026-12-07)
+    python gsc.py --up-again-old  # the old address https://upagaindogs.pages.dev/ (2026-12-06 to 2026-12-07)
 
 Exit codes as goals.py: 0 read, 1 could not read.
 """
@@ -31,8 +32,10 @@ import requests
 SITE = "https://wavebreak8.pages.dev/"
 if "--brand" in sys.argv:          # the mask page's own address (property added by the owner, 2026-11-29)
     SITE = "https://oldmanwinterco.pages.dev/"
-elif "--up-again" in sys.argv:     # the Up Again page (calendar up-again-search-console-owner, 2026-12-06)
+elif "--up-again-old" in sys.argv:  # the Up Again page's first address (calendar up-again-search-console-owner, 2026-12-06)
     SITE = "https://upagaindogs.pages.dev/"
+elif "--up-again" in sys.argv:     # the page's own domain since 2026-12-07 (calendar up-again-search-console-domain): a Domain
+    SITE = "sc-domain:upagaindogs.com"  # property covers upagaindogs.com, www and any subdomain
 SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 API = "https://www.googleapis.com/webmasters/v3/sites/" + urllib.parse.quote(SITE, safe="")
 
