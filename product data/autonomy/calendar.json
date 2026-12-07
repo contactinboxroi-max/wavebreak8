@@ -3673,7 +3673,10 @@
    "why": "Owner 'Yes 1 to 10', 2026-12-07, item 7 (bio links to upagaindogs.com). The Facebook side is done (button and Page website read back from Meta 2026-12-07).",
    "then": "The check reads the bio link from Meta's API; it passes once it names upagaindogs.com.",
    "check": "python -c \"import brand_post,requests;t=brand_post.token('up-again');w=requests.get('https://graph.facebook.com/v21.0/17841470527645488',params={'fields':'website','access_token':t},timeout=30).json().get('website');print(w);raise SystemExit(0 if w and 'upagaindogs.com' in w and 'pages.dev' not in w else 1)\"",
-   "repeat_days": null
+   "repeat_days": null,
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: check passed (https://upagaindogs.com/?src=ig)"
   }
  ]
 }
