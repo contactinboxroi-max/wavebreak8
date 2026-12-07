@@ -14,6 +14,7 @@ const visit = (env, src, ua = "", e = "visit") =>
 
 // Where a visit came from: our own tag first, else the in-app browser, else nothing.
 assert.equal(source("ig", ""), "ig");
+assert.equal(source("gs", ""), "gs");   // Google Shopping listings link with ?src=gs
 assert.equal(source("TEST", ""), "test");
 assert.equal(source("", IG), "ig");
 assert.equal(source("", FB), "fb");

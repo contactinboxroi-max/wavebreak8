@@ -6724,3 +6724,25 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   reopened or shared link starts at the top; without script the plain #buy link still works. Checked draft then live
   at 375 px: lands on the choices, address unchanged, PayPal loads, no script errors. Before paid order 51, so
   inside the page freeze's allowance (`product data/brand_ab.json`, `page_freeze`).
+
+## 2026-12-06 to 2026-12-07: Google free Shopping listings for Up Again (owner: "let's do it", "Fix it", "1", "Yes 123 and confirm the policy", then "1")
+- **How it came:** Search Console for the Up Again page was added (sitemap still "Couldn't fetch", Request indexing
+  "Quota exceeded" on all three pages.dev sites since 2026-11-01; a domain of our own: owner "ok so later"). The owner
+  then said "let's do it" to Google free listings. Google refused to make the mask account (5918500434) an advanced
+  account: the whole account was stopped for Misrepresentation (automated check). A new account to get around that
+  counts as circumventing Google's systems, so the same account was turned into Up Again (owner: "Fix it").
+- **The ratings line:** asked whether the page's "4.6 from 994 buyer ratings" (Amazon ratings of the same steps sold
+  under another name) should stay, the owner answered "1": keep it. Asked again before the review, with the risk that
+  a Misrepresentation reviewer may read it as ratings that are not ours, the owner chose "1": send the review with it kept.
+- **"Yes 123 and confirm the policy":** (1) the three mask products archived, not deleted; (2) three listings added
+  exactly as shown in chat: ua-steps-1-grey, -beige, -brown, $69.00, title "Up Again Dog Stairs for Bed, 4 Step Foam
+  Steps for Small Older Dogs up to 25 lb, <Colour>", the colour photo plus img/maker-sizes.webp, brand Up Again, no
+  barcode, new, in stock, US, free listings, item group ua-steps-1, link ...dog-stairs-for-older-dogs?src=gs;
+  (3) the policies page says "run by one person from Israel. The steps ship from a warehouse in the US" (live, deploy
+  15214f11); the return policy confirmed in Merchant Center: 14 days, label shown as customer responsibility (the page
+  says the buyer keeps the steps, nothing to send back). The page counter takes the tag gs.
+- **Account now:** name Up Again, shop upagaindogs.pages.dev (Verified, Claimed), delivery free 3 to 8 days. The owner
+  verified identity on 2026-12-07; one review requested the same day ("Review requested on 7 Dec 2026"). Google allows
+  3 reviews; a refusal means waiting a few days. The listings read Not approved until the review passes and the
+  photos finish processing (Google: up to 3 days).
+- **Record:** calendar `up-again-merchant-center`.

@@ -16,6 +16,8 @@ payment emails at least once a day.** Keep buyers' names, addresses and emails i
    That move is the first price test: `up-again-price-89-2026-12` in `product data/brand_ab.json` (how it is judged
    and read; the rules: `docs/testing.md`). When it happens, set that test to REGISTERED. From then the page stays
    as it is until the read (the test's `page_freeze`, owner 2026-12-06).
+   The three Google listings (Merchant Center 5918500434: ua-steps-1-grey, -beige, -brown) carry the price too:
+   change all three to the page price the same day (Products, each listing, Edit product, Price).
 
 ## If the buyer writes
 - **Arrived damaged:** ask for a photo within 7 days of delivery. Replace or refund. Send the photo to Petfairs
