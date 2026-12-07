@@ -44,6 +44,15 @@ assert.equal(priceOf("3"), null);
     const text = readFileSync(new URL("../public/" + f, import.meta.url), "utf8");
     assert.ok(!text.includes("upagaindogs.pages.dev"), f + " must not name upagaindogs.pages.dev");
   }
+  // The ChatGPT product feed (Business Hub, q-0201): one row per colour checkout sells, at checkout's one-set price,
+  // linking only to upagaindogs.com, and no rating or review columns (the Amazon ratings are not ours).
+  const feed = readFileSync(new URL("../public/chatgpt-products.csv", import.meta.url), "utf8").trim().split(/\r?\n/);
+  assert.ok(!/rating|review/i.test(feed[0]), "no rating or review column in the feed");
+  assert.equal(feed.length - 1, 3, "one feed row per colour: grey, beige, brown");
+  for (const row of feed.slice(1)) {
+    assert.ok(row.includes(`,${priceOf("1")} USD,`), "feed price must equal pay.js one-set price");
+    assert.ok(row.includes(`,${HOME},`), "feed links to upagaindogs.com");
+  }
 }
 
 // Not set up: no client id, nothing sent to PayPal.

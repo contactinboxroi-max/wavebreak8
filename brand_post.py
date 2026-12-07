@@ -973,7 +973,20 @@ def tiktok_plan(brand, n=6, t=None, rows=None):
 # out on Instagram, in QUEUE order, uploaded by Claude in YouTube Studio in the owner's Chrome. Like TikTok, this tool
 # only says what goes next and under which words; it posts nothing. product data/youtube_posts.json is the record.
 YOUTUBE_RECORD = HERE / "product data" / "youtube_posts.json"
-YT_LINK = "https://oldmanwinterco.pages.dev/masks/?src=yt"   # counted apart as "yt" (owner "Yes 1-8", 2026-11-29)
+# Each brand's channel, link and words. A link's ?src=yt is counted apart (owner "Yes 1-8", 2026-11-29). Up Again
+# (q-0201, owner "Yes" to start on YouTube Shorts with buyer words, 2026-12-07): the title opens with what buyers type,
+# the description says what the steps are in their words; facts from the page, no rating, no health claim. Its own
+# channel and key (env names end in _UP_AGAIN): the mask channel's key must never post a dog film.
+YT = {"old-man-winter": dict(channel="@OldManWinterCo", key="", category="22", link="https://oldmanwinterco.pages.dev/masks/?src=yt",
+                             title="{line}", about="Grumpy old man ski masks. One for you, two for your crew.",
+                             terms="Free US shipping, 30 day refund.", tags="#shorts #skimask #skiing #giftsforhim"),
+      "up-again": dict(channel="Up Again", key="_UP_AGAIN", category="15", link="https://upagaindogs.com/?src=yt",
+                       title="Dog stairs for older dogs: {hook}",
+                       about=("Bed steps for small old dogs (up to 25 lb) who can't jump onto the bed anymore. Four wide foam "
+                              "steps, 18 inches to the top, for beds up to about 23 inches. The cover zips off and goes in "
+                              "the wash, and the non slip bottom stays put on wood and tile."),
+                       terms="Free US shipping. Your dog uses them within 14 days, or your money back. Keep the steps.",
+                       tags="#shorts #seniordog #dogstairs #olddog")}
 
 
 def youtube_file(brand, name):
@@ -988,13 +1001,29 @@ def youtube_file(brand, name):
 def youtube_words(brand, name):
     """(title, description) for a Short: the film's own line + #shorts; the line, the shop link, shipping and refund,
     the film's AI line, four tags."""
-    raw = with_voice(name, json.loads(captions_path(brand).read_text(encoding="utf-8")).get(name)) or ""
+    y = YT[brand]
+    if captions_path(brand).exists():          # films made by machine.py
+        raw = with_voice(name, json.loads(captions_path(brand).read_text(encoding="utf-8")).get(name)) or ""
+    else:                                      # films made by hand (Up Again): the caption they went out with
+        rows = json.loads((HERE / "product data" / "reel_schedule.json").read_text(encoding="utf-8"))["entries"]
+        raw = next((r["caption"] for r in rows if r["brand"] == brand and r["film"] == name), "")
+    if not raw.strip():
+        return "", ""                          # no caption on file: youtube_upload refuses it
     paras = [p.strip() for p in raw.split("\n\n") if p.strip()]
-    line = paras[0].split("\n")[0] if paras else name
+    line = paras[0].split("\n")[0]
+    # the film's own line without Up Again's photo note, an AI note or tags (the description keeps them all)
+    hook = re.sub(r"\s*The last photo is .*$|\s*\(AI-made[^)]*\)|\s*#\S+", "", line).strip()
     ai = next((p for p in paras if p.startswith(("AI-made", "Nothing here is AI-made"))), "")
-    title = (line[:88] + " #shorts").strip()
-    desc = "\n\n".join(x for x in [line, "Grumpy old man ski masks. One for you, two for your crew.\nShop: the link on our channel page, " + YT_LINK,
-                                   "Free US shipping, 30 day refund.", ai, "#shorts #skimask #skiing #giftsforhim"] if x)
+    title = y["title"].format(line=line, hook=hook)
+    if y["title"] == "{line}":                 # the mask channel's titles as they were (cut at 88 characters)
+        title = title[:88]
+    elif len(title) > 88:                      # end on a whole sentence if one fits, else a whole word
+        cut = title[:89]
+        end = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+        title = cut[:end + 1] if end > 40 else cut.rsplit(" ", 1)[0].rstrip(",:;")
+    title = (title + " #shorts").strip()
+    desc = "\n\n".join(x for x in [line, y["about"] + "\nShop: the link on our channel page, " + y["link"],
+                                   y["terms"], ai, y["tags"]] if x)
     return title, desc
 
 
@@ -1025,7 +1054,8 @@ def youtube_plan(brand, n=10, t=None, rows=None):
         rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
     done = {r["film"] for r in rows if not r.get("failed")}
     taken = {r.get("scheduled_for") for r in rows if not r.get("failed")}
-    films = [f for f in owed(brand, "youtube", done) if f in QUEUE[brand]]   # best first (the brief of 2026-11-27, move 9)
+    films = [f for f in owed(brand, "youtube", done)                         # best first (the brief of 2026-11-27, move 9)
+             if f in QUEUE[brand] or not QUEUE[brand]]      # Up Again has no queue: its films are made and posted by hand
     files = {name: youtube_file(brand, name) for name in films}
     ready = [f for f in films if files[f]][:n]      # a film with no YouTube cut takes no release time
     when = dict(zip(ready, youtube_times(t or now(), taken, len(ready))))
@@ -1036,10 +1066,16 @@ def youtube_plan(brand, n=10, t=None, rows=None):
 YT_SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
 
 
-def youtube_save_token(client_json):
-    """One time, on the laptop (owner "Now", 2026-11-29): read the client file Google gave the owner (Desktop app), open
-    Google's permission page in the browser, catch the answer on this computer, and write YOUTUBE_CLIENT_ID,
-    YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN into .env. Prints nothing secret."""
+def yt_env(brand):
+    """The .env names of a brand's YouTube keys: YOUTUBE_CLIENT_ID, _CLIENT_SECRET, _REFRESH_TOKEN, each ending in the
+    brand's YT key (nothing for the mask channel, _UP_AGAIN for Up Again). A Google key belongs to one channel."""
+    return [f"YOUTUBE_{k}{YT[brand]['key']}" for k in ("CLIENT_ID", "CLIENT_SECRET", "REFRESH_TOKEN")]
+
+
+def youtube_save_token(client_json, brand=BRAND_DEFAULT):
+    """One time per channel, on the laptop (owner "Now", 2026-11-29): read the client file Google gave the owner
+    (Desktop app), open Google's permission page in the browser, catch the answer on this computer, and write the
+    brand's three YouTube keys (yt_env) into .env. Prints nothing secret."""
     import http.server
     import requests
     import webbrowser
@@ -1062,7 +1098,7 @@ def youtube_save_token(client_json):
     webbrowser.open("https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
         "client_id": c["client_id"], "redirect_uri": back, "response_type": "code", "scope": YT_SCOPES,
         "access_type": "offline", "prompt": "consent"}))
-    print("Google's permission page is open in the browser: choose the Old Man Winter Co. channel and allow.")
+    print(f"Google's permission page is open in the browser: choose the {YT[brand]['channel']} channel and allow.")
     while "code" not in got and "error" not in got:
         srv.handle_request()
     if "code" not in got:
@@ -1073,23 +1109,22 @@ def youtube_save_token(client_json):
     if "refresh_token" not in tok:
         raise SystemExit(f"Google gave no lasting key: {tok.get('error_description') or tok.get('error') or 'no refresh_token'}")
     env = HERE / ".env"
-    keep = [l for l in env.read_text(encoding="utf-8").splitlines()
-            if not l.startswith(("YOUTUBE_CLIENT_ID=", "YOUTUBE_CLIENT_SECRET=", "YOUTUBE_REFRESH_TOKEN="))]
-    keep += [f"YOUTUBE_CLIENT_ID={c['client_id']}", f"YOUTUBE_CLIENT_SECRET={c['client_secret']}",
-             f"YOUTUBE_REFRESH_TOKEN={tok['refresh_token']}"]
+    names = yt_env(brand)
+    keep = [l for l in env.read_text(encoding="utf-8").splitlines() if not l.startswith(tuple(n + "=" for n in names))]
+    keep += [f"{n}={v}" for n, v in zip(names, (c["client_id"], c["client_secret"], tok["refresh_token"]))]
     env.write_text("\n".join(keep) + "\n", encoding="utf-8")
-    print("YouTube keys saved in .env. Now delete the downloaded client file.")
+    print(f"YouTube keys for {YT[brand]['channel']} saved in .env. Now delete the downloaded client file.")
 
 
-def youtube_key():
-    """A short-lived access key from the stored one (YOUTUBE_* in .env or the environment)."""
+def youtube_key(brand):
+    """A short-lived access key for the brand's channel from its stored one (yt_env, in .env or the environment)."""
     import requests
+    cid, sec, ref = (os.environ[n] for n in yt_env(brand))
     tok = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": os.environ["YOUTUBE_CLIENT_ID"], "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
-        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30).json()
+        "client_id": cid, "client_secret": sec, "refresh_token": ref, "grant_type": "refresh_token"}, timeout=30).json()
     if "access_token" not in tok:      # in Google's "Testing" mode the stored key ends after about 7 days
         raise Stop(f"YouTube refused the stored key ({tok.get('error')}): the owner runs python brand_post.py "
-                   "youtube-auth <client file> again")
+                   f"youtube-auth <client file> --brand={brand} again")
     return {"Authorization": "Bearer " + tok["access_token"]}
 
 
@@ -1098,7 +1133,7 @@ def youtube_read(brand):
     import requests
     d = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8"))
     rows = {r["url"].rstrip("/").rsplit("/", 1)[-1]: r for r in d.get(brand, []) if r.get("url") and not r.get("failed")}
-    ids, key, n = list(rows), youtube_key(), 0
+    ids, key, n = list(rows), youtube_key(brand), 0
     for i in range(0, len(ids), 50):
         got = requests.get("https://www.googleapis.com/youtube/v3/videos", headers=key, timeout=30,
                            params={"part": "statistics", "id": ",".join(ids[i:i + 50])}).json()
@@ -1140,14 +1175,16 @@ def youtube_upload(brand, name, when=None):
     if not f:
         raise Stop(f"{name} has no YouTube cut here or on the films site")
     title, desc = youtube_words(brand, name)
+    if not title:
+        raise Stop(f"{name} has no caption on file, so no YouTube words")
     ai = "AI-made" in desc
     status = {"privacyStatus": "private" if when else "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": ai}
     if when:
         status["publishAt"] = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    key = youtube_key()
+    key = youtube_key(brand)
     start = requests.post("https://www.googleapis.com/upload/youtube/v3/videos", headers=key, timeout=60,
                           params={"uploadType": "resumable", "part": "snippet,status"},
-                          json={"snippet": {"title": title, "description": desc, "categoryId": "22"}, "status": status})
+                          json={"snippet": {"title": title, "description": desc, "categoryId": YT[brand]["category"]}, "status": status})
     if "Location" not in start.headers:
         raise Stop(f"YouTube did not open an upload for {name}: {start.text[:300]}")
     done = requests.put(start.headers["Location"], headers={**key, "Content-Type": "video/mp4"}, data=f.read_bytes(),
@@ -1161,7 +1198,7 @@ def youtube_upload(brand, name, when=None):
         row["scheduled_for"] = when.isoformat()
     d.setdefault(brand, []).append(row)
     YOUTUBE_RECORD.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"uploaded Short {name} on @OldManWinterCo: {row['url']}"
+    journal.record("SOCIAL_POST", BRANDS[brand]["key"], f"uploaded Short {name} on {YT[brand]['channel']}: {row['url']}"
                    + (f", released {status['publishAt']}" if when else ""),
                    "owner 'Yes. Start working', 2026-11-28 (charter youtube_shorts_per_day); by itself: owner 'Now', 2026-11-29",
                    f"delete it in YouTube Studio: {row['url']}", metric="views", window_days=3)
@@ -1171,7 +1208,7 @@ def youtube_upload(brand, name, when=None):
 def youtube_due(brand):
     """The routine's YouTube step: at most one Short a run, under the charter's number for its release day, never a stop
     for the Instagram run. Does nothing where the keys are not in the environment."""
-    if not os.environ.get("YOUTUBE_REFRESH_TOKEN"):
+    if not all(os.environ.get(n) for n in yt_env(brand)):
         return
     try:
         rows = json.loads(YOUTUBE_RECORD.read_text(encoding="utf-8")).get(brand, []) if YOUTUBE_RECORD.exists() else []
@@ -2015,6 +2052,12 @@ def selftest():
     want("youtube hours: the charter's number a day, spread over the Reel hours; ten a day is every Reel hour",
          youtube_hours(4) == [8, 13, 17, 22] and youtube_hours(10) == list(SLOTS_ET) and len(youtube_hours()) == min(
              int(charter.limit("youtube_shorts_per_day")), len(SLOTS_ET)))
+    ut, ud = youtube_words("up-again", "her-back")
+    want("youtube words: Up Again's title opens with buyer words and its own line, its words carry its own link and no "
+         "mask word, and its key is not the mask channel's",
+         ut == "Dog stairs for older dogs: She's lifted him every night for two years. #shorts"
+         and "https://upagaindogs.com/?src=yt" in ud and not re.search(r"mask|\bski|oldmanwinter", (ut + ud).lower())
+         and not set(yt_env("up-again")) & set(yt_env(brand)) and youtube_words("up-again", "no-such-film") == ("", ""))
     planned = [n for d in PLAN[brand].values() for n in d]
     want("plan: every planned Reel is in the queue, once, never a still or a shelved film; no shelved film is queued",
          len(planned) == len(set(planned)) and all(n in QUEUE[brand] and not is_still(brand, n) for n in planned)
@@ -2130,7 +2173,7 @@ def main():
             print(f"THREADS out: {threads_publish(brand, name)}")
         return 0
     if cmd == "youtube-auth":     # youtube-auth <client file from Google>: the one-time permission, keys into .env
-        youtube_save_token(sys.argv[2])
+        youtube_save_token(sys.argv[2], brand)
         return 0
     if cmd == "youtube-read":     # each Short's exact views from YouTube into the record
         print(f"{youtube_read(brand)} Shorts read into {YOUTUBE_RECORD.name}")

@@ -6790,3 +6790,26 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Records:** calendar items `up-again-domain-search-for-agents`, `up-again-search-console-domain`,
   `up-again-chatgpt-domain` and `up-again-domain-traffic-extras` closed with their checks or notes; two `test` checks
   were rewritten in Python, because `due.py` runs checks through Windows cmd, which has no `test`.
+
+## 2026-12-07, about 16:50 to 17:50 UTC: ChatGPT Business Hub and Up Again on YouTube (owner: "Yes" to "Shall I start on 1 and 2?", then "Yes" to the profile text and the product list)
+- **Asked:** after research q-0201 (edward.builds' reels), start on 1, claiming Up Again in ChatGPT Business Hub, and 2,
+  YouTube Shorts for Up Again with buyer word titles. Owner: "Yes".
+- **Business Hub:** the owner accepted OpenAI's Businesses in ChatGPT Terms (searching the hub accepts them; terms are
+  the owner's) and entered the business: name Up Again, website https://upagaindogs.com. Claude added the TXT record
+  openai-business-profile on upagaindogs.com in Cloudflare (owner's Chrome; read back from Cloudflare's and Google's DNS)
+  and pressed Verify domain: verified. Category: Pet store (the list has nothing closer).
+- **Product list:** cloudflare/upagain/public/chatgpt-products.csv, OpenAI's product feed fields
+  (developers.openai.com/commerce/specs/feed): three rows, Grey, Beige, Brown, one group; $69.00 USD, free US shipping,
+  in stock, new; each color's own product photo; link upagaindogs.com/dog-stairs-for-older-dogs; return policy linked
+  but accepts_returns left out (refunds without a return); search on, checkout off; no rating or review fields (the
+  page's 994 ratings are Amazon's). `pay.test.mjs` fails if its price leaves checkout's one-set price. Owner "Yes" to
+  publishing it on the site and giving ChatGPT its address: published 2026-12-07 with `deploy.sh main` (the live
+  pages matched the files apart from Cloudflare's own edge additions, so the publish added only this file).
+- **Profile text:** the owner said yes to a 470 character text; the box takes 300 and cut it. A 294 character version
+  with the same facts (the washable cover left out) was put to the owner.
+- **YouTube:** `brand_post.py` wrote the mask brand's words, link, tags and key for every brand. Now per brand (`YT`):
+  Up Again's titles open "Dog stairs for older dogs:" and the film's own line, the description says what the steps are
+  in buyers' words with the upagaindogs.com link, Pets and Animals category, and its own keys (YOUTUBE_*_UP_AGAIN).
+  Mask titles and words are unchanged (compared before and after for all 121 films). Nothing is posted: Up Again has
+  no YouTube channel (the owner's to open), and its films end on "Link in bio", so YouTube cuts come first
+  (calendar `up-again-youtube-channel`).
