@@ -6813,3 +6813,8 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   Mask titles and words are unchanged (compared before and after for all 121 films). Nothing is posted: Up Again has
   no YouTube channel (the owner's to open), and its films end on "Link in bio", so YouTube cuts come first
   (calendar `up-again-youtube-channel`).
+- **Profile text, final (owner "Don't mention Israel. What's the bottom line", 2026-12-07):** entered, 295 characters:
+  "Soft foam bed steps for small old dogs (up to 25 lb) who can no longer jump onto the bed. 18 inches to the top, for
+  beds up to about 23 inches. The cover zips off for washing. Free US shipping, US addresses only. If your dog isn't
+  going up on its own within 14 days: full refund, keep the steps." Contact on the profile: hello@upagaindogs.com
+  (forwards to the owner's Gmail), no phone. ChatGPT sent a code to that address: the code is the owner's to enter.
