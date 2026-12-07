@@ -6837,3 +6837,18 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   reviews received.
 - **Not done, on purpose:** the promise was not added to the Google listing or the page's product data (fix 1, not
   chosen); no price cut toward Amazon; the Amazon ratings stay out of every listing and feed.
+
+## 2026-12-07, about 19:55 UTC: ChatGPT Business Hub, Up Again's return setting is Free returns, 14 days (owner: "yes.")
+- **How it came:** the owner's business check passed (read 19:45 UTC: the Verify box is gone). ChatGPT's return choices
+  are Returns not accepted, Returns accepted with fees, and Free returns ("No return shipping or other return fees").
+  Claude first leaned to Returns not accepted because the buyer keeps the steps and sends nothing back. Owner: "we have
+  free returns though". Claude agreed: the buyer pays nothing and ships nothing, and "Returns not accepted" reads as
+  no refunds. The one gap: the refund is for a dog not going up on its own within 14 days, or a damaged or wrong item,
+  not a change of mind; the profile text already says the 14 day condition. Owner: "yes."
+- **Done:** Free returns, return window 14 days from delivery, saved and read back after a reload.
+- **Waiting on the owner:** adding the product list (Products, Add products, then Next) accepts OpenAI's Merchant Feed
+  Terms of Service and Commerce Policies, so that click is the owner's; the page is open in the owner's Chrome.
+- **Found:** ChatGPT drafted an "Up Again agent" that answers shoppers inside ChatGPT and goes live by itself on
+  2026-12-10 at 21:40 GMT+2 unless Cancel launch is pressed. Its text was read whole and matches the page and policies.
+  Claude's advice: let it go live, and connect the product list to it once the list is in. Calendar
+  `up-again-chatgpt-business-hub`.
