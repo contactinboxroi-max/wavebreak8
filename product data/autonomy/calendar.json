@@ -3491,7 +3491,9 @@
    "why": "Owner, 2026-12-06: 'Go' to the books films B1 to B4 for Dec 8, no jump and no fall.",
    "then": "If either is not ready with a yes by its slot: tell the owner and ask whether to move it a day or swap it; the books test read (up-again-books-test-read) moves with the last film.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-07",
+   "done_note": "Closed 2026-12-07: Checked with reel_schedule.py list on 2026-12-07: B1 things-she-tried 2026-12-08 01:00 UTC (owner 'Yes B1', 2026-12-06) and B3 bed-days v12 2026-12-08 15:00 UTC (owner 'yes', 2026-12-07) are both scheduled with --not-ai, beside B2 and B4; 5-check.md and 6-yes.md written for both."
   },
   {
    "id": "up-again-books-test-read",
