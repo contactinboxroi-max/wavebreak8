@@ -3687,10 +3687,9 @@
    "then": "If ChatGPT refused rows: fix the file in cloudflare/upagain/public/chatgpt-products.csv (pay.test.mjs keeps it at checkout's price), publish, and tell the owner. If it took all three: close with a note saying what Business Hub shows. When the price moves to $89 the file moves with it (the test fails until it does).",
    "check": "python -c \"import requests,re;f=requests.get('https://upagaindogs.com/chatgpt-products.csv',timeout=30).text;p=requests.get('https://upagaindogs.com/dog-stairs-for-older-dogs',timeout=30).text;m=re.search(r'\\\"price\\\": \\\"([0-9.]+)\\\"',p);print(m and m.group(1),f.count(' USD,'));raise SystemExit(0 if m and f.count(m.group(1)+' USD,')==3 and 'rating' not in f.lower() else 1)\"",
    "repeat_days": null,
-   "claimed": {
-    "by": "business-hub-step2-2026-12-07",
-    "at": "2026-12-07T19:41:43+00:00"
-   }
+   "last_read": "2026-12-07",
+   "done": true,
+   "done_note": "Closed 2026-12-07: check passed (69.00 6). About 20:05 UTC, after the owner accepted the Merchant Feed Terms (pressed Next): feed 'Up Again bed steps', hosted URL https://upagaindogs.com/chatgpt-products.csv, country United States, currency USD, read daily; Upload history: Processed, 3 products; Issues: none. The Up Again agent's Product feed is set to that feed and saved (read back after a reload: '1 product feed selected'); launch still scheduled 2026-12-10 21:40 GMT+2."
   },
   {
    "id": "up-again-youtube-channel",
@@ -3700,6 +3699,15 @@
    "why": "Owner 'Yes' 2026-12-07 to starting on YouTube Shorts with buyer word titles. brand_post.py youtube_words, keys and category are per brand since 2026-12-07; Up Again had 0 films on YouTube and no channel.",
    "then": "After the first Short is out, the routine's youtube_due posts the rest at the charter's number a day where the keys are.",
    "check": "python -c \"import brand_post,os;from pathlib import Path;e=Path('.env').read_text(encoding='utf-8') if Path('.env').exists() else '';n=brand_post.yt_env('up-again');print([x for x in n if x+'=' not in e]);raise SystemExit(0 if all(x+'=' in e for x in n) else 1)\"",
+   "repeat_days": null
+  },
+  {
+   "id": "up-again-chatgpt-agent-live",
+   "due": "2026-12-11",
+   "goal": "up-again",
+   "what": "The Up Again agent in ChatGPT Business Hub was scheduled to go live by itself 2026-12-10 21:40 GMT+2. Open chatgpt.com/business-hub, Up Again, Agent builder: is it live? Press Test in ChatGPT and ask its three starters (dog weight and bed height; setup; shipping and refunds). Every answer must match dog-stairs-for-older-dogs.html and policies.html: $69, 18 in top, beds to about 23 in, 25 lb, 14 day refund keep the steps, no Amazon ratings, no medical claims.",
+   "why": "Owner 2026-12-07: pressed Next on the product list after Claude advised letting the auto-made agent go live and connecting the list to it (docs/owner-decisions.md 2026-12-07 about 19:55 UTC).",
+   "then": "A wrong answer: show the owner the answer and the fix to the agent's Instructions or Business info, change on a yes. All right: close with a note quoting what it said.",
    "repeat_days": null
   }
  ]
