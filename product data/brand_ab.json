@@ -1420,10 +1420,10 @@
   },
   {
    "id": "up-again-search-answers-2026-12",
-   "status": "DRAFT on draft.upagaindogs.pages.dev, waiting for the owner's yes to publish. On publish: set publishedOn and keep readAfter.",
+   "status": "MEASURING: published 2026-12-07 on the owner's \"Yes.\" (main deploy, IndexNow pinged). Read on readAfter with calendar up-again-seo-first-read.",
    "surface": "Up Again's page, https://upagaindogs.com/dog-stairs-for-older-dogs, in Google (Search Console Domain property upagaindogs.com, read with gsc.py --up-again) and Bing Webmaster Tools. Google counts AI Overviews and AI Mode in the same Performance report; the generative AI report (AI impressions per page, used by SearchPilot) is read too if the property shows it.",
    "registeredOn": "2026-12-07",
-   "publishedOn": null,
+   "publishedOn": "2026-12-07",
    "readAfter": "2027-01-06",
    "readRule": "Read with calendar up-again-seo-first-read on 2027-01-06: 28 days of Search Console data at least, for the whole page and by query.",
    "kind": "measure, not a split test (docs/testing.md step 2): one page, Google sees one version, and SearchPilot dropped every test under 100 AI impressions a day; this page has none yet.",
