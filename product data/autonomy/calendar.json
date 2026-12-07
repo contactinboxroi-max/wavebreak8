@@ -1755,10 +1755,10 @@
    "due": "2026-12-03",
    "goal": "orders-arrive",
    "what": "Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
-   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift. 2026-11-19: eBay shows a US buyer Expedited, 2026-12-03 to 2026-12-07 (18 days to the latest date); meta_post.order_by for Christmas reads 2026-12-04, one day earlier than the Dec 5 in use since 2026-11-07. Told the owner in the daily message; no ad or post changed (each change needs its own card). 2026-11-28: Browse (US, zip 10001) shows Expedited Shipping from outside US, free, 2026-12-11 to 2026-12-15 (17 days to the latest date). meta_post.py claims reads 'Order by December 5' for Christmas, the same date in use; no ad or post needs a change.",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift. 2026-11-19: eBay shows a US buyer Expedited, 2026-12-03 to 2026-12-07 (18 days to the latest date); meta_post.order_by for Christmas reads 2026-12-04, one day earlier than the Dec 5 in use since 2026-11-07. Told the owner in the daily message; no ad or post changed (each change needs its own card). 2026-11-28: Browse (US, zip 10001) shows Expedited Shipping from outside US, free, 2026-12-11 to 2026-12-15 (17 days to the latest date). meta_post.py claims reads 'Order by December 5' for Christmas, the same date in use; no ad or post needs a change. 2026-12-07: closed, not re-read. The Christmas order-by date (Dec 4 or 5) has passed, Meta ads spent $0.00 this month and posting stopped 2026-11-18, so no live ad or post names an order-by date that could drift.",
    "then": "Read the date a US buyer sees; if it moved, correct any ad or post that names an order-by date (each change on its own card). Move due on 7 days; mark done after the 2026-12-04 read.",
    "repeat_days": 7,
-   "done": false
+   "done": true
   },
   {
    "id": "black-card-christmas-stop",
@@ -1783,10 +1783,10 @@
   },
   {
    "id": "black-card-faster-shipping",
-   "due": "2026-12-03",
+   "due": "2026-12-14",
    "goal": "orders-arrive",
    "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-26). Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
-   "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14.",
+   "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14. 2026-12-07: 0 black card orders on record (order_actuals.jsonl and order_links.json name none; all 6 bought orders are other listings), so not 3 on-time deliveries yet. Moved due 7 days.",
    "then": "Count black card orders delivered (order_prep / delivery check) and whether each arrived by eBay's latest date. If at least 3 arrived on time and freight.query still reads a 12-day maximum or less, propose the switch to the owner as a card (supplierMaxDays 12 picks Expedited). Not before 3 on-time deliveries; if none yet, move due 7 days and say so. Mark done when the owner has decided.",
    "repeat_days": null,
    "done": false
