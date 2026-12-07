@@ -37,3 +37,12 @@ Method: `../../04_platforms/METHOD.md`.
     known; a guess, not a finding: two posts 30 minutes apart, or Instagram held them back.
   - Which shape led: B, the pain at night (skip 38.3%), then climb-again, the problem to a fix (42.1%, longest watch).
     Seven films, 653 views, nobody has sent or saved one yet.
+- 2026-12-07 read of the opening words test (python brand_post.py status --brand=up-again, 08:28 UTC). Nobody read it at
+  24 hours, so these are 1.5 to 3.3 days after posting. Win line: the buyer's own doubt skips at least 10 points less.
+  - will-she-use (the buyer's doubt): skip 48.6%, reach 108; will-she-use-teach (our instruction): skip 75%, reach 23.
+    The doubt is 26.4 points lower, but the twin was shown to 23 people, too few to read: told us nothing.
+  - bed-fit-mine (the buyer's doubt): skip 52.9%, reach 121; bed-fit (our instruction): skip 51.5%, reach 101. 1.4
+    points apart: no difference.
+  - The two pairs do not agree: the test told us nothing. Near copies: 1 of 3 twins was barely shown (will-she-use-teach
+    23 against 108); bed-fit-mine (121 against 101) and lights-out-plan and lights-out-proud (111 and 130 against 112)
+    were not. One case, so no rule against near copies from this.
