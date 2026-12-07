@@ -1755,10 +1755,10 @@
    "due": "2026-12-03",
    "goal": "orders-arrive",
    "what": "Plan step 10: re-read the delivery date eBay shows a buyer on the black card listing, weekly, last on 2026-12-04",
-   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift. 2026-11-19: eBay shows a US buyer Expedited, 2026-12-03 to 2026-12-07 (18 days to the latest date); meta_post.order_by for Christmas reads 2026-12-04, one day earlier than the Dec 5 in use since 2026-11-07. Told the owner in the daily message; no ad or post changed (each change needs its own card). 2026-11-28: Browse (US, zip 10001) shows Expedited Shipping from outside US, free, 2026-12-11 to 2026-12-15 (17 days to the latest date). meta_post.py claims reads 'Order by December 5' for Christmas, the same date in use; no ad or post needs a change.",
+   "why": "Owner \"Yes, start it\" 2026-11-06 to docs/meta-one-necklace-plan.md (docs/owner-decisions.md). Each live step needs its own yes; only the owner switches on and pays (dial META_AD). eBay counts business days, so the order-by date in the ad can drift. 2026-11-19: eBay shows a US buyer Expedited, 2026-12-03 to 2026-12-07 (18 days to the latest date); meta_post.order_by for Christmas reads 2026-12-04, one day earlier than the Dec 5 in use since 2026-11-07. Told the owner in the daily message; no ad or post changed (each change needs its own card). 2026-11-28: Browse (US, zip 10001) shows Expedited Shipping from outside US, free, 2026-12-11 to 2026-12-15 (17 days to the latest date). meta_post.py claims reads 'Order by December 5' for Christmas, the same date in use; no ad or post needs a change. 2026-12-07: closed, not re-read. The Christmas order-by date (Dec 4 or 5) has passed, Meta ads spent $0.00 this month and posting stopped 2026-11-18, so no live ad or post names an order-by date that could drift.",
    "then": "Read the date a US buyer sees; if it moved, correct any ad or post that names an order-by date (each change on its own card). Move due on 7 days; mark done after the 2026-12-04 read.",
    "repeat_days": 7,
-   "done": false
+   "done": true
   },
   {
    "id": "black-card-christmas-stop",
@@ -1783,10 +1783,10 @@
   },
   {
    "id": "black-card-faster-shipping",
-   "due": "2026-12-03",
+   "due": "2026-12-14",
    "goal": "orders-arrive",
    "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-26). Black card necklace: propose moving from Expedited 5d (about 17 days shown) to Expedited (about 15) once its first orders arrived on time",
-   "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14.",
+   "why": "Owner \"Start at 17 days\", 2026-11-07: Aoyou quoted 7 to 12 days on 2026-11-07 but 9 to 14 the day before, and on another supplier 17.2% of parcels arrived after its quoted maximum (shipping_policy_apply MARGIN note), so the listing starts at supplierMaxDays 14. 2026-12-07: 0 black card orders on record (order_actuals.jsonl and order_links.json name none; all 6 bought orders are other listings), so not 3 on-time deliveries yet. Moved due 7 days.",
    "then": "Count black card orders delivered (order_prep / delivery check) and whether each arrived by eBay's latest date. If at least 3 arrived on time and freight.query still reads a 12-day maximum or less, propose the switch to the owner as a card (supplierMaxDays 12 picks Expedited). Not before 3 on-time deliveries; if none yet, move due 7 days and say so. Mark done when the owner has decided.",
    "repeat_days": null,
    "done": false
@@ -3493,7 +3493,9 @@
    "why": "Owner, 2026-12-06: 'Go' to the books films B1 to B4 for Dec 8, no jump and no fall.",
    "then": "If either is not ready with a yes by its slot: tell the owner and ask whether to move it a day or swap it; the books test read (up-again-books-test-read) moves with the last film.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-07",
+   "done_note": "Closed 2026-12-07: Checked with reel_schedule.py list on 2026-12-07: B1 things-she-tried 2026-12-08 01:00 UTC (owner 'Yes B1', 2026-12-06) and B3 bed-days v12 2026-12-08 15:00 UTC (owner 'yes', 2026-12-07) are both scheduled with --not-ai, beside B2 and B4; 5-check.md and 6-yes.md written for both."
   },
   {
    "id": "up-again-books-test-read",
@@ -3577,9 +3579,9 @@
    "id": "up-again-merchant-center",
    "due": "2026-12-10",
    "goal": "up-again",
-   "what": "Google free Shopping listings for Up Again: when Google confirms the advanced account (email to the store Google account), make the Up Again sub-account and add the three listings.",
+   "what": "Google free Shopping listings for Up Again: wait for Google's Misrepresentation review on account 5918500434 (requested 2026-12-07), then check the three listings are Approved.",
    "why": "Owner \"let's do it\" 2026-12-06 to free listings for Up Again (the mask account, wavebreak8 5918500434, is tied to wavebreak8.pages.dev). The owner asked Google to convert that account to an advanced account the same evening (\"done\", about 22:00 UTC); Google says a few days and an email. Chosen over a second separate account (one seller reports Google flagging that) and over switching the mask account (would end the mask listings).",
-   "then": "Sub-account: name Up Again, website https://upagaindogs.pages.dev (verified in Search Console 2026-12-06), US, free shipping, handling 0 to 1 day, transit 3 to 7 days, returns 14 days free, new only, policy https://upagaindogs.pages.dev/policies; terms are the owner's. Listings, only after the owner's yes to them as shown in chat 2026-12-06: ua-steps-1-grey, -beige, -brown, $69.00 each, title 'Up Again Dog Stairs for Bed, 4 Step Foam Steps for Small Older Dogs up to 25 lb, <Colour>', main photo img/steps-<colour>.webp, extra photo img/maker-sizes.webp, brand Up Again, no barcode, link ...?src=gs. Before the links go live, add gs to TAGS in cloudflare/upagain/functions/count.js (live deploy on the same yes). Then add to docs/upagain-orders.md step 4: the three Google prices change with the page price at paid order 51. If no email by the due date, the owner looks at Settings, General, Account setup. 2026-12-07 (Israel, just after midnight): Google refused the conversion ('existing account-level issues'). Read in the owner's Chrome: the whole account is stopped for Misrepresentation (automated check, all products, US); its site is wavebreak8.pages.dev and its business name wavebreak8. A review needs the owner's identity verification first. Google's guidance and seller reports: fix and appeal this account; a new account to get around it counts as circumventing systems. Proposed to the owner: turn this account into Up Again (name, site, products), then one review.",
+   "then": "Sub-account: name Up Again, website https://upagaindogs.pages.dev (verified in Search Console 2026-12-06), US, free shipping, handling 0 to 1 day, transit 3 to 7 days, returns 14 days free, new only, policy https://upagaindogs.pages.dev/policies; terms are the owner's. Listings, only after the owner's yes to them as shown in chat 2026-12-06: ua-steps-1-grey, -beige, -brown, $69.00 each, title 'Up Again Dog Stairs for Bed, 4 Step Foam Steps for Small Older Dogs up to 25 lb, <Colour>', main photo img/steps-<colour>.webp, extra photo img/maker-sizes.webp, brand Up Again, no barcode, link ...?src=gs. Before the links go live, add gs to TAGS in cloudflare/upagain/functions/count.js (live deploy on the same yes). Then add to docs/upagain-orders.md step 4: the three Google prices change with the page price at paid order 51. If no email by the due date, the owner looks at Settings, General, Account setup. 2026-12-07 (Israel, just after midnight): Google refused the conversion ('existing account-level issues'). Read in the owner's Chrome: the whole account is stopped for Misrepresentation (automated check, all products, US); its site is wavebreak8.pages.dev and its business name wavebreak8. A review needs the owner's identity verification first. Google's guidance and seller reports: fix and appeal this account; a new account to get around it counts as circumventing systems. Proposed to the owner: turn this account into Up Again (name, site, products), then one review. 2026-12-07: owner verified identity; one review requested ('Review requested on 7 Dec 2026'); the account is now Up Again, shop upagaindogs.pages.dev Verified and Claimed; masks archived; three listings in, $69.00, Not approved until the review passes and the photos finish (Google: up to 3 days). If refused: read Google's reason, tell the owner, fix before a second review (3 allowed, cooldown after each). Ratings line kept on the owner's '1'. Record: docs/owner-decisions.md 2026-12-06 to 2026-12-07.",
    "repeat_days": null
   }
  ]

@@ -14,7 +14,7 @@
 
 const EVENTS = new Set(["visit", "buy", "paid", "notus"]);
 const PACKS = new Set(["", "1", "2"]);
-const TAGS = new Set(["ig", "fb", "tt", "test"]);   // a ?src= tag we put on a link; "test" marks our own checks
+const TAGS = new Set(["ig", "fb", "tt", "gs", "test"]);   // a ?src= tag we put on a link; gs = Google Shopping free listings (owner "Yes 123", 2026-12-06); "test" marks our own checks
 
 export function source(tag, agent) {
   const t = String(tag || "").toLowerCase();
