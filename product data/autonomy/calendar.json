@@ -3508,6 +3508,17 @@
    "done": false
   },
   {
+   "id": "up-again-who-test",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "After the books test is read (up-again-books-test-read), start the who test: one film made twice, changing only who it speaks to. Version 1 speaks to the owner of the old dog; version 2 to the grown child whose mom or dad lifts the dog every night (moms-dog persona, audience.md Recipient). Same pictures, same length, same last card. Before any film: add the row to experts/brands/up-again/carried-over.md section 3 and write the piece's 1-idea.md with the guess, the one change, the number that judges it (skip rate at 24 hours), the win line (at least 10 points lower at about 100 reached) and what would mean it told us nothing (docs/testing.md step 4). Show the owner both cuts; nothing posts without a yes.",
+   "why": "Owner 2026-12-07: 'Put the who test on the calendar', after it was checked as the next biggest untested film lever: docs/testing.md step 3 ranks who a film is for above the feeling; two of the largest niche references are told by a grown child (evidence.md E5 16.2M views, E8 8.3M); our one breakout so far, her-back (2026-12-07, 1,059 reached, skip 25.3%), is about the person who lifts, one post. Records: research/findings/2026-12-07-q-0200.md is the Vsauce study that started the question.",
+   "then": "If the books test or the feeling test has a winner, make both versions inside the winner, so the who test changes one thing. Read 24 hours after each version posts; write the read in experts/brands/up-again/results.md.",
+   "check": "grep -qi 'who the film is for' experts/brands/up-again/carried-over.md",
+   "repeat_days": null,
+   "done": false
+  },
+  {
    "id": "up-again-read-feeling",
    "due": "2026-12-07",
    "goal": "up-again",
