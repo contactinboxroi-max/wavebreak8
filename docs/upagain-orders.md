@@ -19,6 +19,29 @@ payment emails at least once a day.** Keep buyers' names, addresses and emails i
    The three Google listings (Merchant Center 5918500434: ua-steps-1-grey, -beige, -brown) carry the price too:
    change all three to the page price the same day (Products, each listing, Edit product, Price).
 
+5. **Review, 10 days after delivery** (owner "Then yes", 2026-12-07): send every buyer the email below, the same
+   words to each, happy or not. Never pay, discount or reward for a review, and never ask only the buyers you expect
+   to be happy. Day 10 leaves the 14 day promise still open.
+
+   > Subject: How are the steps going?
+   >
+   > Hi,
+   >
+   > Your Up Again steps arrived about 10 days ago. Is your dog going up on its own yet?
+   >
+   > Either way, would you write a few honest lines about how it went? A photo of your dog on the steps helps other
+   > owners most. Just reply to this email.
+   >
+   > We show every review on our page as it was written, good or bad, and use your first name only if you say it's OK.
+   >
+   > If your dog still isn't going up on its own by day 14, reply and we'll refund you in full. You keep the steps.
+   >
+   > Thank you,
+   > Up Again
+
+   Keep each reply (and its photo) in Gmail, never in this repo. Putting reviews on the page is its own page change
+   with its own yes; when it happens, every review goes up as written, good and bad, each with the buyer's OK.
+
 ## If the buyer writes
 - **Arrived damaged:** ask for a photo within 7 days of delivery. Replace or refund. Send the photo to Petfairs
   inside the same 7 days: after that it does not cover defects.
@@ -38,7 +61,8 @@ Orders, refunds and delivery are measured, never tested: they are the buyer's pr
 change here is decided, then watched in these counts. Each week (calendar `up-again-weekly-count`) adds one dated
 line: bio link taps and profile visits (Meta); page visits, PayPal orders opened and orders refused for a non-US
 address (counted on the page since 2026-12-03, `python gift_counts.py --up-again`; rows "from test" are our own checks);
-paid orders by price, refunds and why (PayPal); and days from order to delivery. Numbers only: never a buyer's name,
+paid orders by price, refunds and why (PayPal); days from order to delivery; and review emails sent,
+reviews received and how many came with a photo. Numbers only: never a buyer's name,
 address or email.
 
 None yet. The first count is due 2026-12-10.

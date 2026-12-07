@@ -6824,3 +6824,16 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   none of ChatGPT's three choices fits a refund where the buyer keeps the steps; ChatGPT filed it as "Returns not
   accepted". The profile is a DRAFT: ChatGPT asks for the owner's government ID check before any edit, product upload
   or publishing. Calendar `up-again-chatgpt-business-hub`.
+
+## 2026-12-07, about 20:00 UTC: Up Again, ask every buyer for a review; no chasing AI over Amazon (owner: "Then yes")
+- **How it came:** the owner asked whether AI will recommend Up Again over Amazon. Answer: not for "best dog stairs":
+  the same steps sell on Amazon as ZOMISIA for $36.99 with 4.6 from 994 ratings (`docs/older-dog-offer-2026-12-01.md`),
+  ours are $69 with no reviews of our own. Two fixes were offered; asked "What problem does that solve?", Claude said
+  neither wins that comparison, the promise in the listing only helps the rare "what if my dog won't use them" ask,
+  and our own reviews help everywhere. The owner chose: "Then yes".
+- **Decided:** every buyer gets one plain review email 10 days after delivery, the same words to each, never paid or
+  rewarded (`docs/upagain-orders.md`, step 5, sent by the owner by hand). Reviews go on the page as written, good and
+  bad, with the buyer's OK, as a separate page change with its own yes. The weekly count adds review emails sent and
+  reviews received.
+- **Not done, on purpose:** the promise was not added to the Google listing or the page's product data (fix 1, not
+  chosen); no price cut toward Amazon; the Amazon ratings stay out of every listing and feed.

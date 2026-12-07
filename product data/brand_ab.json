@@ -1417,6 +1417,32 @@
    "kill_condition": "Told us nothing if either film reaches under 50 accounts at 72 hours, if the two skip rates differ by 10 points or more (the arms differed before the ending), or if one film reaches far fewer people than the other (Instagram may have read it as a near copy).",
    "caution": "Two posts on different days, about 100 viewers each. The 25% bar is set before any data, not from our own noise in watch time, which is not measured yet. The pair are near copies, and Instagram recommends only the original of identical posts (experts/04_platforms/METHOD.md), so reach is checked first.",
    "honesty": "The caption's answer says only what experts/brands/up-again/product.md and the page already say: no new claim, number or result."
+  },
+  {
+   "id": "up-again-search-answers-2026-12",
+   "status": "MEASURING: published 2026-12-07 on the owner's \"Yes.\" (main deploy, IndexNow pinged). Read on readAfter with calendar up-again-seo-first-read.",
+   "surface": "Up Again's page, https://upagaindogs.com/dog-stairs-for-older-dogs, in Google (Search Console Domain property upagaindogs.com, read with gsc.py --up-again) and Bing Webmaster Tools. Google counts AI Overviews and AI Mode in the same Performance report; the generative AI report (AI impressions per page, used by SearchPilot) is read too if the property shows it.",
+   "registeredOn": "2026-12-07",
+   "publishedOn": "2026-12-07",
+   "readAfter": "2027-01-06",
+   "readRule": "Read with calendar up-again-seo-first-read on 2027-01-06: 28 days of Search Console data at least, for the whole page and by query.",
+   "kind": "measure, not a split test (docs/testing.md step 2): one page, Google sees one version, and SearchPilot dropped every test under 100 AI impressions a day; this page has none yet.",
+   "question": "Once the page answers the questions buyers search, does Google (and its AI answers) show the page for those questions, and do those searches bring clicks?",
+   "why": "Owner \"Yes\" 2026-12-07 after the evidence in docs/shop.md (2026-12-07 line): Google says no special optimization, useful content; SearchPilot's 115 controlled tests, 7 of 12 AI impression wins added or surfaced content; KDD 2024 lab test, cited sources and quotations raised visibility up to 40%. Neil Patel's reel (docs/instagram-saves.md) started it.",
+   "one_variable": "The Questions section: four questions buyers type (Google suggestions read 2026-12-07: dog stairs or ramp, are stairs bad for dog joints, are dog stairs bad for dachshunds, do dog stairs work) answered from two named PetMD vet articles, a fifth renamed to buyers' words (how to train an older dog to use stairs), and every answer shown open instead of folded. Nothing else on the page changes with it.",
+   "arms": [
+    "Comparison inside the page: impressions for queries holding the answered questions' words (ramp, joint, hip, back, dachshund, train, use, work) against the page's other queries",
+    "Before: the same page before publishedOn (indexing began 2026-12-07, so this arm is days, not weeks)"
+   ],
+   "primary_metric": "Google impressions of the page for the answered questions' queries (Search Console, by query), and their share of all the page's impressions.",
+   "secondary_metrics": [
+    "clicks from those queries (the step nearest a payment this can reach: search visits carry no ?src tag, and count.js keeps no referrer, so a payment cannot be tied to a search)",
+    "AI Overview and AI Mode impressions of the page, if the generative AI report shows the property",
+    "Bing clicks and impressions for the same words"
+   ],
+   "win_rule": "A lead, never a finding: the answered queries reach at least 10% of the page's impressions and bring at least 1 click by the read. Then the answers stay and the next question set is chosen from Search Console's own queries.",
+   "kill_condition": "Under 100 impressions for the whole page by the read: it told us nothing; read again 28 days later, no change made meanwhile.",
+   "never_tested": "Every answer is from the two PetMD articles named on the page or from the product record (experts/brands/up-again/product.md); no health claim of our own (product.md, banned claims). Questions about stairs after surgery are a vet's and stay off the page."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
