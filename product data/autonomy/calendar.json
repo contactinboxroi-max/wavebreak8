@@ -3482,8 +3482,10 @@
    "why": "Owner, 2026-12-05: 'Yes on each.' to C1 to C4; the test compares the arms by time slot, so a late post changes the read.",
    "then": "If the runner is down: read its run log and fix it; nothing posts from the owner's PC.",
    "repeat_days": null,
-   "done": false,
-   "check": "python -c \"import json;p={x['film'] for x in json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again']};m=sorted({'his-spot','her-back','never-use-them','floor-bed'}-p);print('not posted yet:',', '.join(m) if m else 'none, all 4 posted');raise SystemExit(1 if m else 0)\""
+   "done": true,
+   "check": "python -c \"import json;p={x['film'] for x in json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again']};m=sorted({'his-spot','her-back','never-use-them','floor-bed'}-p);print('not posted yet:',', '.join(m) if m else 'none, all 4 posted');raise SystemExit(1 if m else 0)\"",
+   "last_read": "2026-12-08",
+   "done_note": "Closed 2026-12-08: check passed (not posted yet: none, all 4 posted); Post times from brand_posts.json: his-spot and floor-bed 1h07 late, her-back and never-use-them on time; written in experts/brands/up-again/results.md"
   },
   {
    "id": "up-again-books-b1-b3-yes",
@@ -3526,7 +3528,9 @@
    "why": "The feeling test had no read date on the calendar (found 2026-12-04), and the caption test up-again-caption-answer-2026-12 (product data/brand_ab.json, owner \"Yes\" 2026-12-04) waits on its winner.",
    "then": "If a feeling won: tell the owner; start up-again-caption-answer-2026-12 inside that feeling only after the books test reads (calendar up-again-books-test-read, 2026-12-09), so the two do not overlap. If none won: say so; the caption test keeps waiting for the next big lever's winner.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-08",
+   "done_note": "Closed 2026-12-08: Read 2026-12-08 04:40 UTC with brand_post.py status: worry 33.8%, guilt 34.8% against pride average 39.6%; both inside the 10 point line, no feeling won; written in experts/brands/up-again/results.md"
   },
   {
    "id": "reel-tools-laptop",

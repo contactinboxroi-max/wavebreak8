@@ -46,3 +46,17 @@ Method: `../../04_platforms/METHOD.md`.
   - The two pairs do not agree: the test told us nothing. Near copies: 1 of 3 twins was barely shown (will-she-use-teach
     23 against 108); bed-fit-mine (121 against 101) and lights-out-plan and lights-out-proud (111 and 130 against 112)
     were not. One case, so no rule against near copies from this.
+- 2026-12-08 read of the feeling test (python brand_post.py status --brand=up-again, about 04:40 UTC; rule in
+  `pieces/still-jumps/1-idea.md`). Late, so not at 24 hours: still-jumps at 37.5 hours, stopped-asking at 31.5 hours
+  (it posted 21:07 UTC, 4 hours after its 17:00 slot). The pride films have no 24 hour read on record, so theirs are
+  at 2.2 to 3.6 days.
+  - Pride average 39.6% (stubborn-dog 35.4, lights-out 41.8, lights-out-plan 49.5, lights-out-proud 31.5).
+  - Worry, still-jumps: skip 33.8%, reach 142, 5.8 points under. Guilt, stopped-asking: skip 34.8%, reach 116, 4.8
+    points under. Both inside the 10 point line: no difference. The test told us nothing; no feeling won. Nobody
+    sent or saved any of the six films.
+- 2026-12-08, the books test's posting times (calendar up-again-books-c-posted), for a fair read on 2026-12-09:
+  his-spot 02:07 UTC (slot 01:00, 1 hour 7 minutes late), her-back 03:07, never-use-them 15:07, floor-bed 18:07 (slot
+  17:00, 1 hour 7 minutes late). Book films so far: things-she-tried 01:06, his-system 03:06.
+- 2026-12-08, not a test result: her-back (C2, the books test's current way arm) reached 1,071, about seven times
+  any other film (next: still-jumps, 142), skip 25.5%, and got the account's first 2 saves. One film, not a finding;
+  the books read uses each arm's middle skip rate, so one film this far out does not decide it.
