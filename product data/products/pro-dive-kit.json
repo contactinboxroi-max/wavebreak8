@@ -78,7 +78,40 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
               "cost": 30.39,
               "isChoice": false,
-              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"
+              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)",
+              "backups": [
+                {
+                  "supplierItem": "1005009508921585",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009508921585.html",
+                  "option": {
+                    "Color": "Plating Yellow 4pcs",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000049319239237",
+                  "cost": 52.39,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             },
             {
               "name": "Anti-fog spray 20ml",
@@ -171,7 +204,40 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
               "cost": 23.81,
               "isChoice": false,
-              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"
+              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)",
+              "backups": [
+                {
+                  "supplierItem": "1005009508921585",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009508921585.html",
+                  "option": {
+                    "Color": "Plating Yellow 4pcs",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000049319239237",
+                  "cost": 52.39,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ]
         }

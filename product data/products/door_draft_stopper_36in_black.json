@@ -186,7 +186,35 @@
               "isChoice": null,
               "variantPick": "Color: A, Size: One Size (sku 12000044234009928)",
               "note": "SWAPPED 2026-11-25 by backups.py from 3256808032714394 (see `replaced`, do not re-order it). Pick Color: A, Size: One Size (sku 12000044234009928). Backup read 2026-11-10: $2.15, stock 74, photos same. Choice not read; the cart is the authority.",
-              "backups": [],
+              "backups": [
+                {
+                  "supplierItem": "1005008219029146",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "One Size"
+                  },
+                  "skuId": "12000044273473179",
+                  "cost": 1.72,
+                  "stock": 408,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1104036979 Store",
+                  "sharesStock": false
+                }
+              ],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",

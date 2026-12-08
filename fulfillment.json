@@ -27,7 +27,40 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
               "cost": 30.39,
               "isChoice": false,
-              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"
+              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)",
+              "backups": [
+                {
+                  "supplierItem": "1005009508921585",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009508921585.html",
+                  "option": {
+                    "Color": "Plating Yellow 4pcs",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000049319239237",
+                  "cost": 52.39,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             },
             {
               "name": "Anti-fog spray 20ml",
@@ -120,7 +153,40 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
               "cost": 23.81,
               "isChoice": false,
-              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"
+              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)",
+              "backups": [
+                {
+                  "supplierItem": "1005009508921585",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005009508921585.html",
+                  "option": {
+                    "Color": "Plating Yellow 4pcs",
+                    "Ships From": "China Mainland"
+                  },
+                  "skuId": "12000049319239237",
+                  "cost": 52.39,
+                  "stock": 4,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.96
+                  },
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ]
         }
@@ -298,7 +364,35 @@
               "isChoice": null,
               "variantPick": "Color: A, Size: One Size (sku 12000044234009928)",
               "note": "SWAPPED 2026-11-25 by backups.py from 3256808032714394 (see `replaced`, do not re-order it). Pick Color: A, Size: One Size (sku 12000044234009928). Backup read 2026-11-10: $2.15, stock 74, photos same. Choice not read; the cart is the authority.",
-              "backups": [],
+              "backups": [
+                {
+                  "supplierItem": "1005008219029146",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
+                  "option": {
+                    "Color": "A",
+                    "Size": "One Size"
+                  },
+                  "skuId": "12000044273473179",
+                  "cost": 1.72,
+                  "stock": 408,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1104036979 Store",
+                  "sharesStock": false
+                }
+              ],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
@@ -439,7 +533,39 @@
               "isChoice": true,
               "variantPick": "black",
               "cost": 2.31,
-              "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27."
+              "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27.",
+              "backups": [
+                {
+                  "supplierItem": "1005012043285855",
+                  "supplierUrl": "https://www.aliexpress.us/item/1005012043285855.html",
+                  "option": {
+                    "Color": "black"
+                  },
+                  "skuId": "12000057360749057",
+                  "cost": 3.55,
+                  "stock": 25,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 13
+                    }
+                  ],
+                  "read": "2026-12-08",
+                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
+                  "jevMatch": {
+                    "choice": "same",
+                    "confidence": 0.81
+                  },
+                  "store": "Jingwu Technology Choice Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item, $2.31 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
