@@ -234,7 +234,7 @@ def dm_src(text, account=None):
 def dm_text(src="dm", account=None):
     return (UA_TEXT if account == "upagaindogs" else DM_TEXT).replace("?src=dm", "?src=" + src)
 DM_LIVE = True    # owner "it arrived, switch it on", 2026-11-23, after two test messages arrived
-DM_LIVE_UPAGAIN = False   # Up Again's own switch (2026-12-08): on only on the owner's word after its test arrives
+DM_LIVE_UPAGAIN = True    # Up Again's own switch: owner "Yes" 2026-12-08 about 19:45 UTC, after the test message arrived
 DM_DAILY_CAP = 50
 
 

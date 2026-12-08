@@ -1475,7 +1475,7 @@
   },
   {
    "id": "up-again-dog-comment-2026-12",
-   "status": "WAITING: starts the day the first caption saying 'Comment DOG' posts, after the test message has arrived and the owner switched the reply on (calendar up-again-dog-word-reply). Then set startedOn and readAfter.",
+   "status": "WAITING: the reply is on since 2026-12-08 about 19:50 UTC (owner 'Yes' after the test message arrived); starts the day the first Up Again Reel posts with the DOG line (reel_schedule.py ig_caption). Then set startedOn and readAfter.",
    "surface": "Instagram @upagaindogs captions (the same films go to the Facebook Page; comments there get no message). The link it sends carries ?src=dm, counted on the page (python gift_counts.py --up-again).",
    "registeredOn": "2026-12-08",
    "readAfter": null,
