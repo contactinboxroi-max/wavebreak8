@@ -6890,6 +6890,13 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   `cloudflare/upagain/drafts/2026-12-08-funnel/README.md`. Google's Shopping review, requested 2026-12-07, is still
   open (calendar `up-again-merchant-center`, due 2026-12-10): publishing changes the page and the policies page it
   reviews.
-- **Under way:** 6 (a real video, shown with its source and size before any download), 7 (whether the owner's PayPal
-  account can offer Apple Pay and Google Pay), 8 (the Facebook Page link straight to the page; the Instagram bio is the
-  owner's), 10 (the DOG reply, as its own test).
+- **Decision 7, read the same day (nothing changed):** not possible on this PayPal account. Up Again's own PayPal app,
+  asked through PayPal's script: Apple Pay merchantCountry "IL", isEligible false; Google Pay "Not Eligible for
+  GooglePay Payments"; card fields not eligible. The same answer the mask page got on 2026-11-23 (above). Nothing for
+  the owner to switch on.
+- **Decision 8:** Meta's key cannot edit the Page ("(#283) Requires pages_manage_metadata permission"), and the in-app
+  browser is not signed in to Facebook, so both links are the owner's: calendar `up-again-links-straight-to-page`, whose
+  check reads both from Meta's API. Both read upagaindogs.com/?src=ig and ?src=fb, one 301 away from the page.
+- **Under way, on the calendar:** 6, `up-again-real-video-search` (a search is running; nothing downloaded or messaged
+  without a yes); 10, `up-again-dog-word-reply` (Meta's message key reaches the Up Again Page and holds
+  instagram_manage_messages; Up Again's reply starts switched off, until a test message arrives and the owner says so).

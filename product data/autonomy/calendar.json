@@ -3738,6 +3738,39 @@
    "check": "python -c \"import urllib.request;h=urllib.request.urlopen(urllib.request.Request('https://upagaindogs.com/dog-stairs-for-older-dogs?src=test',headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read().decode('utf-8');gone='December 14 for Christmas' not in h;hides=('id='+chr(34)+'xmas') in h;print('Christmas line: '+('gone' if gone else 'hides itself after Dec 14' if hides else 'still shown, take it off'));raise SystemExit(0 if gone or hides else 1)\"",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "up-again-dog-word-reply",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "Decision 10 of docs/upagain-funnel-stress-test-2026-12-08.md (owner 2026-12-08: '10. yes', 'use DOG for the word'): a comment on @upagaindogs that is the word DOG on its own gets the page link by Instagram message within about a minute, as MASK does on @oldmanwinterco. Build: cloudflare/dm-worker/worker.js and comment_reply.py take a list of accounts (the mask account's words, message and behaviour unchanged, its tests still passing); Up Again's word /^\\W*dogs?\\W*$/i, its own done record, its own on switch, OFF at first. Add 'dm' to TAGS in cloudflare/upagain/functions/count.js with its test, so the visits it brings are counted apart. Write the test entry in product data/brand_ab.json before any caption says 'Comment DOG' (up-again-caption-answer-2026-12 is WAITING; only one change to the captions at a time).",
+   "why": "The reel the owner sent (instagram.com/reel/DgcjTCqCGGJ) drew 1,211 comments by asking viewers to comment a word for the link; Up Again has no such reply yet. Started 2026-12-08; too big to finish beside the page publish in one session, so it is its own item (CLAUDE.md).",
+   "then": "Show the owner the exact message first (proposed: 'Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm'), send one test with --test to the owner's own comment, and switch Up Again on only on the owner's word after it arrives (as 2026-11-23 for MASK). Redeploy the worker with cloudflare/dm-worker/deploy.py and read its next minute's run. Add 'python comment_reply.py dm-due upagaindogs --commit' wherever the routine runs the oldmanwinterco one.",
+   "check": "node cloudflare/dm-worker/worker.test.mjs && python -c \"import sys;s=open('cloudflare/dm-worker/worker.js',encoding='utf-8').read();c=open('cloudflare/upagain/functions/count.js',encoding='utf-8').read();ok='upagaindogs' in s and chr(34)+'dm'+chr(34) in c;print('DOG reply built' if ok else 'not built yet');sys.exit(0 if ok else 1)\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-real-video-search",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Decision 6 (owner '6. yes'): find real videos, not AI, of a small older dog using these exact steps (4 step foam, two pieces that zip together, 18 in; Petfairs UUWWU0200502, and the same unit at another store, docs/older-dog-offer-2026-12-01.md). List each with its link, platform, who made it, length, date, what it shows and how sure the match is, in docs/upagain-real-video-search-2026-12-08.md. Nothing downloaded, nobody messaged, before the owner's yes to that exact file or message.",
+   "why": "No test buyer saw a real dog on these steps, and none exists of ours (the stress test's decision 6). A video someone else made needs its maker's permission before it goes on a sales page.",
+   "then": "Show the owner the list: the best two or three with their source and size, and who to ask. On a yes, ask for permission in the way the owner chooses; download only on a yes to that file.",
+   "check": "python -c \"import os,sys;p='docs/upagain-real-video-search-2026-12-08.md';ok=os.path.exists(p);print('list written' if ok else 'not yet');sys.exit(0 if ok else 1)\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-links-straight-to-page",
+   "due": "2026-12-10",
+   "goal": "up-again",
+   "what": "Owner only (decision 8, owner '8. yes'): the @upagaindogs Instagram bio link to https://upagaindogs.com/dog-stairs-for-older-dogs?src=ig, and the Up Again Facebook Page's website and its Learn more button to https://upagaindogs.com/dog-stairs-for-older-dogs?src=fb, so no redirect sits between a tap and the page. Claude cannot: Meta's key lacks pages_manage_metadata ('(#283)', 2026-12-08), the in-app browser is not signed in to Facebook, and the bio needs the Instagram app.",
+   "why": "Both read https://upagaindogs.com/?src=ig and ?src=fb on 2026-12-08 (Meta's API), which forwards once (301) to the page.",
+   "then": "The check reads both website fields from Meta's API; the Learn more button cannot be read with this key, so ask the owner once whether it was changed too.",
+   "check": "python -c \"import sys,brand_post as b;f=b.call('up-again','GET','1401813039692469',fields='website').get('website') or '';i=b.call('up-again','GET','17841470527645488',fields='website').get('website') or '';print('facebook:',f);print('instagram:',i);sys.exit(0 if 'dog-stairs-for-older-dogs' in f and 'dog-stairs-for-older-dogs' in i else 1)\"",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
