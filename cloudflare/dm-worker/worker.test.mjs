@@ -42,3 +42,17 @@ test("GIFT and REAL count only on their own, each with its own tag on the link",
   assert.equal(srcOf("Mask please"), "dm"); assert.equal(srcOf("gift 🎁"), "dm-gift"); assert.equal(srcOf("REAL!"), "dm-real");
   assert.ok(textFor("dm-gift").endsWith("?src=dm-gift")); assert.ok(textFor(null).endsWith("?src=dm"));
 });
+test("Up Again: DOG only as the whole comment, its own message, MASK not its word (2026-12-08)", () => {
+  const u = "upagaindogs";
+  assert.deepEqual(due([c("1", "DOG"), c("2", "dogs!"), c("3", "my dog loves this"), c("4", "mask"), c("5", "dog", "upagaindogs"), c("6", "Dog where is my order")], {}, now, u).map((x) => x.id), ["1", "2"]);
+  assert.equal(textFor(srcOf("Dog", u), u), "Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm");
+  assert.equal(srcOf("dog"), null);                     // Old Man Winter does not answer DOG
+  assert.equal(srcOf("mask", u), null);                 // Up Again does not answer MASK
+  assert.ok(textFor("dm").startsWith("Old Man Winter here."));
+});
+test("each account has its own switch and record", async () => {
+  const { run, BRANDS } = await import("./worker.js");
+  assert.equal(await run({ DM_LIVE: "0", DM_LIVE_UPAGAIN: "0" }), "off");
+  assert.notEqual(BRANDS.oldmanwinterco.key, BRANDS.upagaindogs.key);
+  assert.equal(BRANDS.upagaindogs.live, "DM_LIVE_UPAGAIN");
+});

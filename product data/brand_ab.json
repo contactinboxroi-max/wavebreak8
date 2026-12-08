@@ -1472,6 +1472,32 @@
    "caution": "Publishing changes more than the Questions section while up-again-search-answers-2026-12 measures (read 2027-01-06): its comparison inside the page still holds, its before arm does not. It also changes how the $69 arm of up-again-price-89-2026-12 is shown (no struck $89, no 'first 50'): on publishing, update that entry's why and one_variable to the words the page then uses.",
    "publishedOn": "2026-12-08",
    "readAfter_note": "21 days after publishing; read then only if the new page has 87 counted visits or more, else keep counting (readRule, kill_condition)."
+  },
+  {
+   "id": "up-again-dog-comment-2026-12",
+   "status": "WAITING: starts the day the first caption saying 'Comment DOG' posts, after the test message has arrived and the owner switched the reply on (calendar up-again-dog-word-reply). Then set startedOn and readAfter.",
+   "surface": "Instagram @upagaindogs captions (the same films go to the Facebook Page; comments there get no message). The link it sends carries ?src=dm, counted on the page (python gift_counts.py --up-again).",
+   "registeredOn": "2026-12-08",
+   "readAfter": null,
+   "readRule": "14 days after the first DOG caption posts, by which time about 56 films will have carried it at 4 a day; looked at weekly with calendar up-again-weekly-count.",
+   "kind": "measure, before and after, not a split test (docs/testing.md step 2): too few comments to split. The page changed on 2026-12-08 too, so page numbers move for both reasons; comments and dm visits are this change's own.",
+   "question": "Does asking viewers to comment DOG for the link bring comments, people to the page and orders, where the 24 posts before it drew 0 comments?",
+   "why": "Owner 2026-12-08: decision 10 '10. yes', 'use DOG for the word', then 'yes lift hold' and 'VERIFY, AND MEASURE FIRST'. The owner's reel (instagram.com/reel/DgcjTCqCGGJ) drew 1,211 comments by asking for a word; Briar Cochran's own comment CTA reels drew 5.31 comments per 1,000 views against 0.28 with no caption (docs/upagain-briar-cochran-critique-2026-12-08.md: a pattern, not proof).",
+   "one_variable": "THE CAPTION'S LAST LINE: 'Comment DOG and we will message you the link.' (exact words to the owner before the first one) on every Up Again caption from the start day. Films, posting times and the honesty line stay.",
+   "arms": [
+    "Before: the 24 posts of 2026-12-01 to 2026-12-08 (baseline in docs/upagain-orders.md, Counts)",
+    "After: posts from the start day"
+   ],
+   "primary_metric": "Page visits tagged dm per 1,000 Reel views (the step from a film to the page).",
+   "secondary_metrics": [
+    "comments per 1,000 views (before: 0 in 24 posts)",
+    "DOG messages sent and refused (KV done_upagaindogs, read into the ledger by comment_reply.py dm-due upagaindogs)",
+    "PayPal orders opened and paid from dm visits",
+    "reach per post: asking for comments must not cut reach"
+   ],
+   "win_rule": "A lead, not a finding: at least 1 dm visit per 1,000 views and reach per post no lower than before (about 110). Under that, the line goes and the owner hears the counts.",
+   "kill_condition": "Under 2,000 Reel views in the 14 days: it told us nothing yet; keep it and read 14 days later.",
+   "honesty": "The message says only who we are and gives the page link. No offer, number or promise in the comment reply (comment_reply.py text gates)."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

@@ -7,16 +7,30 @@
 // Since 2026-11-23 (owner "Reply MASK, auto link"): a message that says MASK, such as a reply to the daily Story
 // ("Reply MASK to this Story for the link"), gets the same link the same way. Instagram lets a business answer a
 // message within 24 hours of it; its record in "done" is keyed "m:<message id>" so the ledger tells it from a comment.
+// Since 2026-12-08 (owner "yes lift hold", decision 10 of docs/upagain-funnel-stress-test-2026-12-08.md, "use DOG
+// for the word"): the same for @upagaindogs, with its own word, message, record ("done_upagaindogs") and on switch
+// (DM_LIVE_UPAGAIN). Old Man Winter's word, message, record ("done") and switch (DM_LIVE) are as they were.
 const GRAPH = "https://graph.facebook.com/v21.0/";
 const ACCOUNT = "oldmanwinterco";
-const TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm";
 const PUBLIC = "Sent. Check your messages.";
 const WORD = /\bmasks?\b/i;
-// One word for each kind of film (owner "Yes", 2026-11-26, the free comment word test): MASK anywhere as before;
-// GIFT or REAL only as the whole comment, so "is this real?" is not taken for the word. Same message, own tag.
-const WORDS = [[WORD, "dm"], [/^\W*gifts?\W*$/i, "dm-gift"], [/^\W*real\W*$/i, "dm-real"]];
-export const srcOf = (text) => (WORDS.find(([w]) => w.test(text || "")) || [])[1] || null;
-export const textFor = (src) => TEXT.replace("?src=dm", "?src=" + (src || "dm"));
+export const BRANDS = {
+  oldmanwinterco: {
+    live: "DM_LIVE", key: "done",
+    text: "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?src=dm",
+    // One word for each kind of film (owner "Yes", 2026-11-26, the free comment word test): MASK anywhere as before;
+    // GIFT or REAL only as the whole comment, so "is this real?" is not taken for the word. Same message, own tag.
+    words: [[WORD, "dm"], [/^\W*gifts?\W*$/i, "dm-gift"], [/^\W*real\W*$/i, "dm-real"]],
+  },
+  upagaindogs: {
+    live: "DM_LIVE_UPAGAIN", key: "done_upagaindogs",
+    text: "Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm",
+    // DOG only as the whole comment: on a dog account "my dog loves this" must not be taken for the word.
+    words: [[/^\W*dogs?\W*$/i, "dm"]],
+  },
+};
+export const srcOf = (text, account = ACCOUNT) => (BRANDS[account].words.find(([w]) => w.test(text || "")) || [])[1] || null;
+export const textFor = (src, account = ACCOUNT) => BRANDS[account].text.replace("?src=dm", "?src=" + (src || "dm"));
 const HOLD = /\b(order(ed|s)?|refund(s|ed)?|return(s|ed|ing)?|money back|charge(d|back)?|paypal|paid|payment|track(ing)?|where('?s| is) my|never (came|arrived|received|got|showed)|still waiting|not received|scam(s|mer|mers)?|fraud|fake|rip.?off|stole|stolen|thie(f|ves)|broken|damaged|defective|wrong (item|size|one)|cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b/i;
 const DAY_CAP = 50, WEEK = 7 * 86400e3, TRIES = 5;
 
@@ -29,7 +43,7 @@ export function due(comments, done, now, account = ACCOUNT) {
     const d = done[c.id];
     if (d && (d.state !== "retry" || d.tries >= TRIES)) continue;
     if ((c.username || "").toLowerCase() === account) continue;
-    if (!srcOf(c.text) || HOLD.test(c.text || "")) continue;
+    if (!srcOf(c.text, account) || HOLD.test(c.text || "")) continue;
     if (now - Date.parse((c.timestamp || "").replace("+0000", "Z")) >= WEEK) continue;
     if (left-- <= 0) break;
     out.push(c);
@@ -51,7 +65,7 @@ export function dueMessages(convs, done, now, account = ACCOUNT) {
     const m = msgs[first];
     const d = done["m:" + m.id];
     if (d && (d.state !== "retry" || d.tries >= TRIES)) continue;
-    if (!srcOf(m.message) || HOLD.test(m.message || "")) continue;
+    if (!srcOf(m.message, account) || HOLD.test(m.message || "")) continue;
     if (now - Date.parse((m.created_time || "").replace("+0000", "Z")) >= 86400e3) continue;
     if (!(m.from || {}).id) continue;
     if (left-- <= 0) break;
@@ -67,19 +81,32 @@ async function get(path, token) {
   return body;
 }
 
+// Each account that is switched on, one after the other; one account's failure does not stop the next.
 export async function run(env, now = Date.now()) {
-  if (env.DM_LIVE !== "1") return "off";
+  const on = Object.keys(BRANDS).filter((a) => env[BRANDS[a].live] === "1");
+  if (!on.length) return "off";
   const acc = await get("me/accounts?limit=50&fields=id,access_token,instagram_business_account{id,username}", env.META_DM_TOKEN);
-  const page = (acc.data || []).find((a) => (a.instagram_business_account || {}).username === ACCOUNT);
-  if (!page) throw new Error("the key does not reach the Page of " + ACCOUNT);
+  const results = [], errors = [];
+  for (const account of on) {
+    try { results.push(await runOne(env, acc, account, now)); }
+    catch (e) { errors.push(account + ": " + e.message); }
+  }
+  if (errors.length) throw new Error(errors.join("; "));
+  return results.includes("changed") ? "changed" : "nothing new";
+}
+
+async function runOne(env, acc, account, now) {
+  const b = BRANDS[account];
+  const page = (acc.data || []).find((a) => (a.instagram_business_account || {}).username === account);
+  if (!page) throw new Error("the key does not reach the Page of " + account);
   const media = await get(page.instagram_business_account.id + "/media?limit=30&fields=comments.limit(50){id,text,username,timestamp}", page.access_token);
   const comments = (media.data || []).flatMap((m) => (m.comments || {}).data || []);
-  const done = JSON.parse((await env.DM.get("done")) || "{}");
+  const done = JSON.parse((await env.DM.get(b.key)) || "{}");
   let changed = false;
-  for (const c of due(comments, done, now)) {
+  for (const c of due(comments, done, now, account)) {
     const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
       method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text: textFor(srcOf(c.text)) } }),
+      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text: textFor(srcOf(c.text, account), account) } }),
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString();
@@ -108,10 +135,10 @@ export async function run(env, now = Date.now()) {
   try {
     convs = await get(page.id + "/conversations?platform=instagram&limit=25&fields=messages.limit(5){id,created_time,from,message,story}", page.access_token);
   } catch (e) { msgError = e; }
-  for (const m of dueMessages(convs.data || [], done, now)) {
+  for (const m of dueMessages(convs.data || [], done, now, account)) {
     const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
       method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ recipient: { id: m.from.id }, message: { text: textFor(srcOf(m.message)) } }),
+      body: JSON.stringify({ recipient: { id: m.from.id }, message: { text: textFor(srcOf(m.message, account), account) } }),
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString(), key = "m:" + m.id, kind = m.story ? "story reply" : "message";
@@ -123,7 +150,7 @@ export async function run(env, now = Date.now()) {
     changed = true;
   }
   for (const [id, d] of Object.entries(done)) if (now - Date.parse(d.at) > WEEK + 2 * 86400e3) { delete done[id]; changed = true; }
-  if (changed) await env.DM.put("done", JSON.stringify(done));
+  if (changed) await env.DM.put(b.key, JSON.stringify(done));
   if (msgError) throw new Error("messages not read (comments done): " + msgError.message);
   return changed ? "changed" : "nothing new";
 }

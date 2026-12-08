@@ -19,7 +19,7 @@
 
 const EVENTS = new Set(["visit", "buy", "paid", "notus"]);
 const PACKS = new Set(["", "1", "2"]);
-const TAGS = new Set(["ig", "fb", "tt", "gs", "test"]);   // a ?src= tag we put on a link; gs = Google Shopping free listings (owner "Yes 123", 2026-12-06); "test" marks our own checks
+const TAGS = new Set(["ig", "fb", "tt", "gs", "dm", "test"]);   // a ?src= tag we put on a link; gs = Google Shopping free listings (owner "Yes 123", 2026-12-06); dm = the link sent by message to a DOG comment (2026-12-08); "test" marks our own checks
 
 // A robot's browser name: "Googlebot/2.1", "AdsBot-Google", "GPTBot/1.1", "HeadlessChrome", ... ("bot" must be followed by
 // / - ; or ) so a phone named CUBOT is still a person).

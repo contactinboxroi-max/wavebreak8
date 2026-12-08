@@ -37,7 +37,7 @@ try:                                   # the laptop keeps its keys in .env; the 
 except ImportError:
     pass
 GRAPH = "https://graph.facebook.com/v21.0/"
-ACCOUNTS = {"wavebreak8": "META_PAGE_TOKEN", "oldmanwinterco": "META_PAGE_TOKEN_OMW"}
+ACCOUNTS = {"wavebreak8": "META_PAGE_TOKEN", "oldmanwinterco": "META_PAGE_TOKEN_OMW", "upagaindogs": "META_PAGE_TOKEN_UPAGAIN"}
 DAILY_CAP = 20   # replies a day, all accounts: a backstop if a session misfires, not a pace
 MAX_CHARS = 300
 
@@ -86,7 +86,7 @@ def text_problems(text, bans=None):
     return out
 
 
-BRAND_OF = {"oldmanwinterco": "old-man-winter"}   # the account's name in brand_post.py
+BRAND_OF = {"oldmanwinterco": "old-man-winter", "upagaindogs": "up-again"}   # the account's name in brand_post.py
 
 
 def key_of(account):
@@ -219,15 +219,27 @@ DM_TEXT = "Old Man Winter here. Your masks: https://oldmanwinterco.pages.dev/?sr
 DM_WORDS = ((DM_WORD, "dm"), (re.compile(r"^\W*gifts?\W*$", re.I), "dm-gift"), (re.compile(r"^\W*real\W*$", re.I), "dm-real"))
 
 
-def dm_src(text):
-    """The link's tag for a comment or message that says one of the words, else None."""
-    return next((src for word, src in DM_WORDS if word.search(text or "")), None)
+# Up Again (owner 2026-12-08: decision 10 "10. yes", "use DOG for the word", then "yes lift hold"): DOG only as the
+# whole comment, its own message and its own switch, OFF until a test message has arrived and the owner says so.
+UA_WORDS = ((re.compile(r"^\W*dogs?\W*$", re.I), "dm"),)
+UA_TEXT = "Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm"
 
 
-def dm_text(src="dm"):
-    return DM_TEXT.replace("?src=dm", "?src=" + src)
+def dm_src(text, account=None):
+    """The link's tag for a comment or message that says one of the account's words, else None."""
+    words = UA_WORDS if account == "upagaindogs" else DM_WORDS
+    return next((src for word, src in words if word.search(text or "")), None)
+
+
+def dm_text(src="dm", account=None):
+    return (UA_TEXT if account == "upagaindogs" else DM_TEXT).replace("?src=dm", "?src=" + src)
 DM_LIVE = True    # owner "it arrived, switch it on", 2026-11-23, after two test messages arrived
+DM_LIVE_UPAGAIN = False   # Up Again's own switch (2026-12-08): on only on the owner's word after its test arrives
 DM_DAILY_CAP = 50
+
+
+def dm_live(account):
+    return DM_LIVE_UPAGAIN if account == "upagaindogs" else DM_LIVE
 
 
 def send_dm(account, comment_id, text=DM_TEXT):
@@ -257,7 +269,7 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     """Run every gate, then send the link once to the writer of one Instagram comment that holds the word."""
     if journal is None:
         import journal
-    why = text_problems(DM_TEXT.split("https://")[0])
+    why = text_problems(dm_text(account=account).split("https://")[0])
     target = next((r for r in rows(account, 7, call=call) if r["id"] == comment_id), None)
     done = [e for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")]
     day = dt.datetime.now(dt.timezone.utc).date().isoformat()
@@ -266,8 +278,9 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     else:
         if target["where"] != "Instagram":
             why.append("only an Instagram comment can be messaged this way")
-        if not dm_src(target["text"]):
-            why.append("the comment does not hold the word MASK, or GIFT or REAL on its own")
+        if not dm_src(target["text"], account):
+            why.append("the comment does not hold the word DOG on its own" if account == "upagaindogs"
+                       else "the comment does not hold the word MASK, or GIFT or REAL on its own")
         if target["state"] == "HELD":
             why.append(f"held for the owner ({target['why']})")
         if (dt.datetime.now(dt.timezone.utc)
@@ -277,11 +290,11 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
         why.append("this comment already got its message")
     if sum(1 for e in done if e.get("date") == day) >= DM_DAILY_CAP:
         why.append(f"the day's cap of {DM_DAILY_CAP} messages is reached")
-    if not (DM_LIVE or test):
+    if not (dm_live(account) or test):
         why.append("messages are not switched on yet: only the one test (--test) may send")
     if why:
         return False, why
-    text = dm_text(dm_src(target["text"]))
+    text = dm_text(dm_src(target["text"], account), account)
     if not commit:
         return False, [f"DRY RUN, nothing sent. Would message {target['who']} for {target['text']!r}: {text!r}"]
     if tickets is None:
@@ -296,7 +309,7 @@ def dm(account, comment_id, commit=False, test=False, rows=rows, journal=None, s
     return True, [f"sent, message id {new.get('message_id')}"]
 
 
-def worker_sent():
+def worker_sent(account="oldmanwinterco"):
     """What cloudflare/dm-worker sent or was refused, read from its Cloudflare storage. Empty when this machine
     holds no Cloudflare key or the sender is not published: dm_due then sends as it always did."""
     import requests
@@ -306,7 +319,8 @@ def worker_sent():
     try:
         base, head = f"https://api.cloudflare.com/client/v4/accounts/{acct}/storage/kv/namespaces", {"Authorization": "Bearer " + key}
         ns = next((n["id"] for n in requests.get(base, headers=head, timeout=30).json().get("result") or [] if n["title"] == "wb8-dm"), None)
-        r = requests.get(f"{base}/{ns}/values/done", headers=head, timeout=30) if ns else None
+        key = "done_upagaindogs" if account == "upagaindogs" else "done"   # each account's own record (2026-12-08)
+        r = requests.get(f"{base}/{ns}/values/{key}", headers=head, timeout=30) if ns else None
         return r.json() if r is not None and r.status_code == 200 else {}
     except Exception:
         return {}
@@ -319,15 +333,15 @@ def dm_due(account, commit=False, rows=rows, journal=None, send=None, tickets=No
         import journal
     done = {str(e.get("action", ""))[3:] for e in journal.actions(cls="COMMENT_REPLY") if str(e.get("action", "")).startswith("dm ")}
     if commit and send is None:
-        for cid, d in worker_sent().items():       # what the every-minute sender on Cloudflare did goes into the ledger
+        for cid, d in worker_sent(account).items():       # what the every-minute sender on Cloudflare did goes into the ledger
             if cid not in done and d.get("state") in ("sent", "refused", "answered"):
                 done.add(cid)
                 if d["state"] == "sent":
                     what = d.get("kind") or "message" if cid.startswith("m:") else "comment"   # m: a Story reply or message (2026-11-23)
                     journal.record("COMMENT_REPLY", account, f"dm {cid}", f"the link by message to {d.get('who')} for the "
                                    f"{what} {d.get('text', '')!r}, sent by cloudflare/dm-worker at {d.get('at')}", None,
-                                   before=d.get("text"), after=dm_text(dm_src(d.get("text")) or "dm"))
-    todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and dm_src(r["text"])
+                                   before=d.get("text"), after=dm_text(dm_src(d.get("text"), account) or "dm", account))
+    todo = [r for r in rows(account, 7) if r["where"] == "Instagram" and dm_src(r["text"], account)
             and r["state"] != "HELD" and r["id"] not in done]
     out = []
     for r in todo:
@@ -360,6 +374,11 @@ def selftest():
          dm_src("I want a mask!") == "dm" and dm_src("GIFT") == "dm-gift" and dm_src(" real 🔥") == "dm-real"
          and dm_src("is this real?") is None and dm_src("great gift idea") is None
          and dm_text("dm-gift").endswith("?src=dm-gift") and dm_text().endswith("?src=dm"))
+    want("Up Again: DOG only on its own, its own message; MASK is not its word, DOG is not Old Man Winter's",
+         dm_src("DOG", "upagaindogs") == "dm" and dm_src("my dog loves this", "upagaindogs") is None
+         and dm_src("mask", "upagaindogs") is None and dm_src("dog") is None
+         and dm_text(account="upagaindogs") == UA_TEXT and not text_problems(UA_TEXT.split("https://")[0], bans)
+         and dm_live("upagaindogs") is DM_LIVE_UPAGAIN and dm_live("oldmanwinterco") is DM_LIVE)
     want("a banned product word is refused", any("wool" in p for p in text_problems("Soft wool, you will love it", bans)))
     want("a price or a number of days is refused", text_problems("It is $31.99", bans) and text_problems("Arrives in 7 days", bans))
     want("a promise is refused", text_problems("We guarantee you will laugh", bans) != [])
