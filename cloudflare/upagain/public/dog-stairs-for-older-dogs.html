@@ -597,7 +597,7 @@ else bar.classList.remove('away');
 // funnel test: when it arrives, as dates (3 to 8 days from today, the page's own range), and the Christmas line only
 // until December 14 (US Eastern), after which it hides itself.
 const day = n => new Date(Date.now() + n * 864e5).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
-document.getElementById('when').innerHTML = "Order today, it arrives between <b>" + day(3) + "</b> and <b>" + day(8) + "</b>. Free.";
+document.getElementById('when').innerHTML = "Order today, it arrives in 3 to 8 days: between <b>" + day(3) + "</b> and <b>" + day(8) + "</b>. Free.";   // the days and the dates both (owner, 2026-12-08)
 if (Date.now() > Date.parse('2026-12-15T05:00:00Z')) document.getElementById('xmas').hidden = true;
 // GET THEM scrolls to the choices without writing #buy into the address, so a reopened or shared link starts at the
 // top (owner "Yes", 2026-12-06). Without script the plain #buy link still works.
