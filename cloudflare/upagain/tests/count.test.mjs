@@ -2,7 +2,7 @@
 // Up Again's counter (functions/count.js) and the three counts pay.js adds, against a pretend KV and a pretend
 // PayPal: no key, no network, no money.
 import assert from "node:assert/strict";
-import { bump, source, onRequestPost as count } from "../functions/count.js";
+import { bump, robot, source, onRequestPost as count } from "../functions/count.js";
 import { onRequestPost as pay } from "../functions/pay.js";
 
 const kv = () => { const m = new Map(); return { m, get: async k => m.get(k) ?? null, put: async (k, v) => { m.set(k, v); } }; };
@@ -27,6 +27,23 @@ assert.equal((await visit(env, "test")).status, 204);
 await visit(env, "test");
 await visit(env, "", IG);
 assert.deepEqual([...env.COUNTS.m], [[`${day()}|visit||test`, "2"], [`${day()}|visit||ig`, "1"]]);
+
+// Robots and test browsers are not counted; people, in or out of the apps, still are.
+for (const ua of ["Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+  "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) Chrome/131.0 Mobile Safari/537.36 (compatible; Googlebot/2.1)",
+  "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)", "AdsBot-Google (+http://www.google.com/adsbot.html)",
+  "Mozilla/5.0 (X11; Linux x86_64) Storebot-Google/1.0", "Mozilla/5.0 AppleWebKit/537.36; compatible; GPTBot/1.1",
+  "Mozilla/5.0 AppleWebKit/537.36; compatible; OAI-SearchBot/1.0", "Mozilla/5.0 AppleWebKit/537.36; compatible; ChatGPT-User/1.0",
+  "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)", "facebookcatalog/1.0", "meta-externalagent/1.1",
+  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 HeadlessChrome/131.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Linux; Android 11) Chrome/120 Mobile Safari/537.36 Chrome-Lighthouse", "Google-InspectionTool/1.0"]) {
+  assert.equal(robot(ua), true, ua);
+  await visit(env, "ig", ua);
+}
+for (const ua of [IG, FB, "Mozilla/5.0 (Linux; Android 11; CUBOT P40) Chrome/120 Mobile Safari/537.36",
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15", ""]) assert.equal(robot(ua), false, ua);
+assert.equal(env.COUNTS.m.size, 2);
+assert.equal(env.COUNTS.m.get(`${day()}|visit||ig`), "1");
 
 // The browser may add only visits: a payment can be counted only by pay.js.
 for (const e of ["paid", "buy", "notus", "nothing"]) assert.equal((await visit(env, "ig", "", e)).status, 204);

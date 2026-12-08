@@ -2,7 +2,7 @@
 The gift and mask pages (the drop-off test, docs/shop.md): visits and taps; counter cloudflare/pages/functions/count.js.
 Up Again (--up-again, since 2026-12-03, for the price test in docs/testing.md): visits, "buy N" (a PayPal order opened
 for N sets), "notus" (refused, not a US address, nothing charged) and "paid N"; counter cloudflare/upagain/functions/count.js.
-Rows "from test" are our own checks; the total line leaves them out.
+Rows "from test" are our own checks; the total line leaves them out. Up Again drops robots and test browsers (2026-12-08).
 
 python gift_counts.py                         every day on record
 python gift_counts.py 2026-11-12              from that day on

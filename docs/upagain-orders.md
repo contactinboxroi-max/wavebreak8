@@ -60,7 +60,8 @@ The page says "Order by December 14 for Christmas". After December 14 that line 
 Orders, refunds and delivery are measured, never tested: they are the buyer's protection (`docs/testing.md`). A
 change here is decided, then watched in these counts. Each week (calendar `up-again-weekly-count`) adds one dated
 line: bio link taps and profile visits (Meta); page visits, PayPal orders opened and orders refused for a non-US
-address (counted on the page since 2026-12-03, `python gift_counts.py --up-again`; rows "from test" are our own checks);
+address (counted on the page since 2026-12-03, `python gift_counts.py --up-again`; rows "from test" are our own checks;
+robots and test browsers are not counted since 2026-12-08, so earlier visit totals include some, see `count.js`);
 paid orders by price, refunds and why (PayPal); days from order to delivery; and review emails sent,
 reviews received and how many came with a photo. Numbers only: never a buyer's name,
 address or email.
