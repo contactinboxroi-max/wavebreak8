@@ -3746,7 +3746,12 @@
    "then": "Show the owner the exact message first (proposed: 'Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm'), send one test with --test to the owner's own comment, and switch Up Again on only on the owner's word after it arrives (as 2026-11-23 for MASK). Redeploy the worker with cloudflare/dm-worker/deploy.py and read its next minute's run. Add 'python comment_reply.py dm-due upagaindogs --commit' wherever the routine runs the oldmanwinterco one.",
    "check": "node cloudflare/dm-worker/worker.test.mjs && python -c \"import sys;s=open('cloudflare/dm-worker/worker.js',encoding='utf-8').read();c=open('cloudflare/upagain/functions/count.js',encoding='utf-8').read();ok='upagaindogs' in s and chr(34)+'dm'+chr(34) in c;print('DOG reply built' if ok else 'not built yet');sys.exit(0 if ok else 1)\"",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "claimed": {
+    "by": "DOG reply build (owner 'yes lift hold' 2026-12-08)",
+    "at": "2026-12-08T17:02:20+00:00"
+   },
+   "progress": "2026-12-08 18:05 UTC: built and published switched OFF (commit ec41200e). worker.js and comment_reply.py take each account's own word, message, record and switch; MASK unchanged (DM_LIVE 1, record 'done', its tests pass; worker 'last' reads ok). Up Again: record done_upagaindogs (not 'done:upagaindogs': Cloudflare's API cannot read a key with a colon), switch DM_LIVE_UPAGAIN 0. count.js counts ?src=dm (live). brand_ab up-again-dog-comment-2026-12 registered (WAITING). brand_post.py due already calls dm_due for the brand it posts. Next: the owner comments DOG on an @upagaindogs post from a personal account; run python comment_reply.py dm upagaindogs <comment id> --test --commit; on the owner's word that it arrived, set DM_LIVE_UPAGAIN True in comment_reply.py and redeploy with python cloudflare/dm-worker/deploy.py --upagain-on --commit; then the caption line, exact words to the owner first."
   },
   {
    "id": "up-again-real-video-search",
