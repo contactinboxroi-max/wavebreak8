@@ -3713,6 +3713,27 @@
    "why": "Owner 2026-12-07: pressed Next on the product list after Claude advised letting the auto-made agent go live and connecting the list to it (docs/owner-decisions.md 2026-12-07 about 19:55 UTC).",
    "then": "A wrong answer: show the owner the answer and the fix to the agent's Instructions or Business info, change on a yes. All right: close with a note quoting what it said.",
    "repeat_days": null
+  },
+  {
+   "id": "up-again-funnel-decisions",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "The owner answers the numbered decisions of docs/upagain-funnel-stress-test-2026-12-08.md (1 to 12). The draft is on https://draft.upagaindogs.pages.dev/dog-stairs-for-older-dogs?src=test. Nothing on the live page changes before that.",
+   "why": "Owner 2026-12-08, with reel/DgcjTCqCGGJ: stress test the funnel as the buyers who see the films, and the ones who never do, find every reason a buyer won't buy and fix it. Asked in chat the same day; a chat reminder dies with its session (CLAUDE.md).",
+   "then": "Apply the yes answers to the draft (cloudflare/upagain/drafts/2026-12-08-funnel), show the changed parts, publish only on decision 11's yes (README there), then set up-again-page-trust-2026-12 in product data/brand_ab.json to MEASURING with its readAfter, and put its read on the calendar.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-xmas-line-off",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "The live page must not say 'Order by December 14 for Christmas.' after that day. The draft hides the line by itself from December 15; if the draft is not live by then, take the line off cloudflare/upagain/public/dog-stairs-for-older-dogs.html and publish (bash cloudflare/upagain/deploy.sh main), only if the owner said yes to decision 12 of docs/upagain-funnel-stress-test-2026-12-08.md; otherwise ask the owner that morning.",
+   "why": "After December 14 the line is no longer true (3 to 8 days plus up to a day to place the order, to arrive by December 23; sources at the end of the page). Nothing else takes it off: found 2026-12-08.",
+   "then": "Check: the command below exits 0 once the live page has no such line, or has it in the form that hides itself.",
+   "check": "python -c \"import urllib.request;h=urllib.request.urlopen(urllib.request.Request('https://upagaindogs.com/dog-stairs-for-older-dogs?src=test',headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read().decode('utf-8');gone='December 14 for Christmas' not in h;hides=('id='+chr(34)+'xmas') in h;print('Christmas line: '+('gone' if gone else 'hides itself after Dec 14' if hides else 'still shown, take it off'));raise SystemExit(0 if gone or hides else 1)\"",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

@@ -1443,6 +1443,32 @@
    "win_rule": "A lead, never a finding: the answered queries reach at least 10% of the page's impressions and bring at least 1 click by the read. Then the answers stay and the next question set is chosen from Search Console's own queries.",
    "kill_condition": "Under 100 impressions for the whole page by the read: it told us nothing; read again 28 days later, no change made meanwhile.",
    "never_tested": "Every answer is from the two PetMD articles named on the page or from the product record (experts/brands/up-again/product.md); no health claim of our own (product.md, banned claims). Questions about stairs after surgery are a vet's and stay off the page."
+  },
+  {
+   "id": "up-again-page-trust-2026-12",
+   "status": "WAITING: starts only if the owner says yes to publishing the draft (docs/upagain-funnel-stress-test-2026-12-08.md, decision 11). On publishing: set publishedOn and readAfter by the readRule, status MEASURING, and put the read on the calendar.",
+   "surface": "Up Again's page, https://upagaindogs.com/dog-stairs-for-older-dogs. Visits and PayPal orders opened are counted on the page itself (python gift_counts.py --up-again; rows from test are our own checks and are left out). Payments and refunds from PayPal.",
+   "registeredOn": "2026-12-08",
+   "readAfter": null,
+   "readRule": "When the new page has had at least as many counted visits as the old page had from 2026-12-03 to the day before publishing (87 by 2026-12-08), and not before 21 days after publishing, so refunds are in (delivery 3 to 8 days, then the 14 day promise). Looked at weekly with calendar up-again-weekly-count until then.",
+   "kind": "measure, before and after, not a split test (docs/testing.md step 2): one page, and too few visits to split. Films, Shopping listings and search change underneath it, so the read is directional and says so.",
+   "question": "Does the page rewritten after the stress test turn visits into opened PayPal orders and payments, where the old page turned 87 visits into none?",
+   "why": "Owner 2026-12-08, after reel/DgcjTCqCGGJ (docs/instagram-saves.md): find every reason a buyer won't buy and fix it. 10 synthetic test buyers walked the page: 6 left at 'About the ratings', which names the same steps on Amazon at about $36; the other 4 left over fit, a dog's back, a gift, and an unknown shop. Words from synthetic buyers say where to look; only real visits judge.",
+   "one_variable": "THE PAGE AS A WHOLE (a big lever first, docs/testing.md step 3): the draft in cloudflare/upagain/drafts/2026-12-08-funnel as the owner approves it, against the live page as of commit 76c55516. The price stays $69 for one set and $119 for two. Which parts went in: the record's decisions.",
+   "arms": [
+    "Before: the live page, 2026-12-03 to the day before publishing",
+    "After: the new page, from publishing"
+   ],
+   "primary_metric": "Money kept per 100 page visits, counted as up-again-price-89-2026-12 counts it: each payment, minus $26.48 a set at Petfairs (read again at each order), minus PayPal's fee as PayPal shows it, minus every refund.",
+   "secondary_metrics": [
+    "PayPal orders opened per 100 visits (the step nearest the payment that every visit can reach)",
+    "paid orders per 100 visits",
+    "refunds per paid order, and why",
+    "visits by source (ig, fb, gs, other)"
+   ],
+   "win_rule": "The new page has won if its money kept per 100 visits is above the old page's ($0.00 from 87 visits by 2026-12-08). Fewer than 5 opened orders behind it: a lead, said with its count, not a finding (docs/testing.md step 7). Both at $0.00: no difference found, and the page is not shown to be what stops sales at this traffic; say so.",
+   "kill_condition": "Fewer than 87 counted visits within 28 days of publishing: the read tells us nothing yet; say so and keep counting.",
+   "caution": "Publishing changes more than the Questions section while up-again-search-answers-2026-12 measures (read 2027-01-06): its comparison inside the page still holds, its before arm does not. It also changes how the $69 arm of up-again-price-89-2026-12 is shown (no struck $89, no 'first 50'): on publishing, update that entry's why and one_variable to the words the page then uses."
   }
  ],
  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",

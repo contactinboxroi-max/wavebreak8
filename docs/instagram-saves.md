@@ -732,3 +732,11 @@ Caption read in full through Meta business discovery (it holds the whole script)
 | Link | Read | Pile | Verdict |
 |---|---|---|---|
 | reel/DgK87nMirem | `gentlerainman` (Mark Satterfield, 1,013,105 followers, sells copywriting for experts with wealthy clients), posted 2026-11-25, 142,805 views. After each thing you describe, ask "and why should my customer care about that?" and write the answer instead: the feature says what you do, the benefit says why someone pays. Ends in an offer to write your copy. | Page | Already done on the Up Again page: each line of "Everything you get" carries its reason (the washable cover "for the accidents that come with age", the non slip bottom "so the steps stay put on wood and tile", the handle "to move them from the bed to the couch", the height check "before you buy"). No change. Pushing "soft to step on" further toward joints would be a health claim (`experts/brands/up-again/product.md`). |
+
+### Sent in chat 2026-12-08, about 07:57 UTC (one link, with a request)
+
+Watched through vidIQ for the spoken words, its frames read in the browser; the numbers through Meta business discovery.
+
+| Link | Read | Pile | Verdict |
+|---|---|---|---|
+| reel/DgcjTCqCGGJ | `gentlerainman` (Mark Satterfield), posted 2026-12-02, 175,787 views, 5,016 likes, 1,211 comments (read 2026-12-08). A sales page needs six parts, in order: a headline naming the outcome, the problem, what doing nothing costs, the solution against the other choices, reasons to believe, and a clear next step (what you get, what it costs, how to start, what happens after). His test: read it as a stranger who does not trust you and has other options. The caption asks for the comment "copy" to get a link. | Page | The owner asked to stress test the Up Again funnel with it: 10 test buyers, a draft that fixes what they found, 12 decisions for the owner (`docs/upagain-funnel-stress-test-2026-12-08.md`). The live page had part 1 and some of part 6. The comment-word ask is decision 10 there. |
