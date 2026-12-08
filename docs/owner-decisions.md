@@ -6910,3 +6910,12 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   `up-again-youtube-channel`. Every change is verified before it goes live and measured against a baseline taken
   first.
 - **Baseline taken before any change (2026-12-08 16:56 UTC):** docs/upagain-orders.md, Counts.
+
+## 2026-12-08, about 19:40 UTC: Up Again DOG caption line (owner: "Yes caption line")
+- **Asked:** the caption line "Comment DOG and we will message you the link." as the last line of each Up Again caption.
+- **Decided:** yes. It goes in at posting time (reel_schedule.py ig_caption), above the hashtags, on Instagram only and
+  only while the DOG reply is on (comment_reply.DM_LIVE_UPAGAIN), so nobody comments into silence. Facebook keeps the
+  caption as written (a Facebook comment gets no message).
+- **Test message:** the owner commented DOG from @oldmanwinterco (19:31 UTC); the test message was sent by
+  `comment_reply.py dm upagaindogs 18122734880102965 --test --commit` and Meta accepted it. The reply switches on for
+  everyone on the owner's word that it arrived.

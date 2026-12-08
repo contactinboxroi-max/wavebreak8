@@ -28,6 +28,24 @@ REC = b.RECORD
 MIN_GAP_MIN = 30
 
 
+DOG_ASK = "Comment DOG and we will message you the link."   # owner "Yes caption line", 2026-12-08
+
+
+def ig_caption(brand, caption):
+    """Up Again's Instagram caption ends on the DOG ask (before the hashtags), only while the DOG reply is on
+    (comment_reply.DM_LIVE_UPAGAIN), so nobody comments into silence. Facebook sends no message for a comment, so
+    the Facebook Reel keeps the caption as written. Test: up-again-dog-comment-2026-12 in product data/brand_ab.json."""
+    if brand != "up-again" or not caption or DOG_ASK in caption:
+        return caption
+    import comment_reply
+    if not comment_reply.DM_LIVE_UPAGAIN:
+        return caption
+    paras = caption.split("\n\n")
+    if len(paras) > 1 and paras[-1].lstrip().startswith("#"):
+        return "\n\n".join(paras[:-1] + [DOG_ASK, paras[-1]])
+    return caption + "\n\n" + DOG_ASK
+
+
 def _read(p):
     raw = p.read_text(encoding="utf-8")
     return json.loads(raw), ("\r\n" if "\r\n" in raw else "\n")
@@ -123,7 +141,7 @@ def cmd_run(commit):
                                                     "by_hand": "reel_schedule.py, owner approved: " + e["approved"]})
             _write(b.STORIES, data, nl, 1)
             print("STORY POSTED", e["brand"], e["film"], mid); did = True; did_brands.add(e["brand"]); continue
-        mid = b.publish(e["brand"], "REELS", f, caption=e["caption"], ai=e.get("ai", True))
+        mid = b.publish(e["brand"], "REELS", f, caption=ig_caption(e["brand"], e["caption"]), ai=e.get("ai", True))
         r = b.call(e["brand"], "GET", mid, fields="permalink,is_ai_generated")
         data, nl = _read(REC)
         data.setdefault(e["brand"], []).append({"film": e["film"], "at": _now().isoformat(), "id": mid, "url": r["permalink"],
