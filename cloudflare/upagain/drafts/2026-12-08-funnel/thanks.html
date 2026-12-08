@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Up Again thank you page and the first three days plan the main page promises. Live since 2026-12-01; stays noindex (only buyers reach it).
+     The plan is written from owners' own reviews of dog steps: treats on each step, a few short tries a day, some
+     dogs need a few days (research/findings/2026-12-01-q-0165.md, q-0167, q-0170). No health claims. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Thank you | Up Again</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --paper:#F7F4EE; --card:#FFFFFF; --deep:#2E3A4A; --warm:#B4632E; --ink:#232A33; --soft:#666B73; --line:#E4DED3; }
+  * { box-sizing: border-box; }
+  body { font-family: "Work Sans", Arial, Helvetica, sans-serif; margin: 0; color: var(--ink); line-height: 1.6; font-size: 16.5px; background: var(--paper); }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px 40px; }
+  .mast { display: block; text-align: center; text-decoration: none; font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 22px; color: var(--deep); padding: 16px 0 4px; }
+  h1 { font-family: "Fraunces", Georgia, serif; color: var(--deep); font-size: clamp(26px, 7vw, 32px); line-height: 1.15; margin: 20px 0 8px; }
+  h2 { font-size: 20px; font-weight: 800; color: var(--deep); margin: 34px 0 10px; }
+  .card { padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .card b { color: var(--deep); }
+  ul { padding-left: 20px; margin: 0; } li { margin-bottom: 6px; }
+  .fine { font-size: 14px; color: var(--soft); }
+  /* pulse to confirm (2026-12-06, the reel's tips): the order is in, so a check draws itself and the circle pops once */
+  .ok { display: block; width: 56px; height: 56px; margin: 22px 0 0; }
+  .ok circle { fill: var(--deep); transform-origin: center; animation: pop 420ms cubic-bezier(0.23,1,0.32,1) both; }
+  .ok path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 32; stroke-dashoffset: 32; animation: draw 320ms 200ms cubic-bezier(0.23,1,0.32,1) forwards; }
+  @keyframes pop { 0% { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .ok + h1 { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { .ok circle, .ok path { animation: none; stroke-dashoffset: 0; } }
+</style>
+</head>
+<body>
+<a class="mast" href="dog-stairs-for-older-dogs">Up Again</a>
+<main class="wrap">
+  <svg class="ok" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><path d="M15 27l7 7 15-15"/></svg>
+  <h1>Thank you. Your steps are on the way.</h1>
+  <p id="what">Your order is in. PayPal has sent you a receipt by email.</p>
+
+  <div class="card"><b>When it arrives.</b> Usually in 3 to 8 days, free. We will email you the tracking number.</div>
+  <div class="card"><b>When you open it.</b> The foam comes squashed flat. Cut the plastic, then give it 24 to 48 hours to reach its full shape before your dog uses it.</div>
+  <div class="card"><b>Before the first climb.</b> The top two steps sit on the bottom two. Zip them together fully and press on the top step to check it is firm. On a smooth floor, a rug under the steps helps them stay put.</div>
+
+  <h2>The first three days plan</h2>
+  <p>Many dogs walk straight up. Others need a few days and a few treats. Short and happy beats long and pushy.</p>
+  <div class="card"><b>Day 1: just say hello.</b>
+    <ul>
+      <li>Put the steps where your dog usually tries to jump up, against the bed.</li>
+      <li>Let your dog sniff them. Put a treat on the bottom step, then on the second.</li>
+      <li>Praise every paw on a step. Stop after a few minutes, while it is still fun.</li>
+    </ul>
+  </div>
+  <div class="card"><b>Day 2: one step higher.</b>
+    <ul>
+      <li>A treat on each step, all the way to the top.</li>
+      <li>Hold a treat just ahead of your dog's nose and let it follow you up. No lifting, no pushing.</li>
+      <li>Two or three short tries in the day.</li>
+    </ul>
+  </div>
+  <div class="card"><b>Day 3: up at bedtime.</b>
+    <ul>
+      <li>At bedtime, sit on the bed and call your dog up the steps.</li>
+      <li>Reward on the bed, every time, for the first few nights.</li>
+      <li>For the way down, guide your dog to the top step rather than letting it jump off the side.</li>
+    </ul>
+  </div>
+  <p class="fine">If your dog seems in pain climbing, or gets worse, please see your vet. The steps are a way up and down, not a treatment.</p>
+
+  <h2>Our promise</h2>
+  <div class="card">If your dog is not going up on its own within 14 days, write to us at <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a> for a full refund. Keep the steps.</div>
+  <p class="fine">Questions about your order: <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a></p>
+  <p class="fine"><a href="policies.html">Shipping, refunds and privacy</a></p>
+</main>
+<script>
+const p = new URLSearchParams(location.search).get("p");
+if (p === "2") document.getElementById("what").textContent = "Your order for two sets is in. PayPal has sent you a receipt by email.";
+</script>
+</body>
+</html>

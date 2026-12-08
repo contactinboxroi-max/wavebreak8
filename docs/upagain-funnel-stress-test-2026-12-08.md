@@ -163,6 +163,15 @@ proof.
    page on December 15, and change nothing else (calendar `up-again-xmas-line-off`). The draft hides that line by
    itself from December 15.
 
+## The owner's answers (2026-12-08; the words: `docs/owner-decisions.md`, same day)
+1. Keep the reviews, take the two names off; the line beside the ratings reads "994 ratings of these same steps, from
+   another store" (option A). Recommended B, the ratings off; the owner chose A.
+2. Yes. 3. Keep $69. 4. No country on the page, and none on the policies page either. 5. Keep the terms.
+6. Yes, look. 7. Yes. 8. Yes. 9. The first name Liron, with the owner's photo. 10. Yes, the word DOG, on its own.
+11. Publish after the owner has seen the page. 12. Yes.
+In the draft and on the preview since about 16:00 UTC; the policies and thank-you pages now use hello@upagaindogs.com
+too.
+
 ## The test, written before any data
 `product data/brand_ab.json`, `up-again-page-trust-2026-12`: the page as a whole, before against after, judged on
 money kept per 100 visits, with PayPal orders opened per 100 visits as the step nearest the payment. Before: 87 visits,

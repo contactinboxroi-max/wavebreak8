@@ -6856,3 +6856,40 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   States, currency USD, hosted URL https://upagaindogs.com/chatgpt-products.csv, read daily. ChatGPT: Processed, 3
   products, no issues. The agent's Product feed is now that list (saved, read back); its launch is unchanged,
   2026-12-10 21:40 GMT+2. Calendar `up-again-chatgpt-agent-live` checks its answers after it goes live.
+
+## 2026-12-08, about 15:30 to 16:10 UTC: Up Again funnel draft, the owner's answers to the 12 decisions (owner: the numbered answers, "A", "remove israel.", "use Liron", "use DOG for the word", then "go")
+- **How it came:** the funnel stress test (`docs/upagain-funnel-stress-test-2026-12-08.md`, commit efbb2689) ended
+  with 12 decisions. The owner answered: "1. Just remove Amazon and ZOMISIA and keep the reviews. 2. yes 3. yes keep
+  69 4. [...] Just don't mention Israel. 5. keep them 6. yes 7. yes 8. yes 9. yes 10. yes 11. ok 12. yes", and "don't
+  start until I say go".
+- **Decision 1, the line beside the ratings:** the owner then asked to "remove sold elsewhere under another name".
+  Claude declined: with no line saying where they come from, "4.6 from 994 buyer ratings" on our page says 994 people
+  bought from us, and none has; and this Google account was stopped once for Misrepresentation. Offered A, "994
+  ratings of these same steps, from another store.", or B, the ratings off (Claude's recommendation). Owner: "A".
+- **Decision 4:** the report recommended saying the country beside the pay buttons; the owner chose the opposite,
+  "Just don't mention Israel", and for the policies page, where the line went on 2026-12-07 for Google's Shopping
+  review: "remove israel.".
+- **Decision 9:** "use Liron and I do want a photo". The photo came the same day ("The picture is in my downloads",
+  file saved about 15:53 UTC): the owner's face on a plain background.
+- **Decision 10:** "use DOG for the word". Claude: on a dog account many comments hold the word "dog" by chance, so
+  only a comment that is the word DOG on its own gets the link.
+- **Decision 11:** "ok", publish after the owner has seen the page. **Decision 12:** "yes". Then "go".
+- **Done, draft only** (preview https://draft.upagaindogs.pages.dev/dog-stairs-for-older-dogs?src=test; the live site
+  unchanged): the stars line under the headline ("4.6 from 994 ratings of these same steps, from another store"), the
+  quote under the pay buttons ("A buyer of these same steps, from another store") and the live page's reviews section
+  (the 4.6 box, the Chihuahua photo, the three quotes) are back, with "Up Again is new, so none are from our own buyers
+  yet." The other store's name and the seller's brand name are gone from the page and from its code comments; they
+  stay in `docs/older-dog-offer-2026-12-01.md` and research q-0170. "Who we are", beside the pay buttons: "Up Again is
+  a small shop run by one person, Liron. The steps ship from a warehouse in the US. Write to hello@upagaindogs.com and
+  Liron answers.", with the photo (a 64 px circle; `img/liron.webp`, 192 px, no metadata). The policies page: "run by
+  one person." with no country. The policies and thank-you pages: hello@upagaindogs.com in place of the personal
+  Gmail, two links on each (the report said "hello@upagaindogs.com everywhere"; the draft had missed these two pages).
+  Checked on the preview at 375 px, 390 px and 1280 px: none of the two names, the country or the Gmail in the text or
+  the code, the photo loads, no sideways scroll, no script errors.
+- **Waiting:** the owner's yes after seeing the page (decision 11), then the publish steps in
+  `cloudflare/upagain/drafts/2026-12-08-funnel/README.md`. Google's Shopping review, requested 2026-12-07, is still
+  open (calendar `up-again-merchant-center`, due 2026-12-10): publishing changes the page and the policies page it
+  reviews.
+- **Under way:** 6 (a real video, shown with its source and size before any download), 7 (whether the owner's PayPal
+  account can offer Apple Pay and Google Pay), 8 (the Facebook Page link straight to the page; the Instagram bio is the
+  owner's), 10 (the DOG reply, as its own test).
