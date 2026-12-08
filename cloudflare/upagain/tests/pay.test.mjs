@@ -34,6 +34,12 @@ assert.equal(priceOf("3"), null);
   const data = JSON.parse(block[1]);
   assert.equal(data.offers.price, priceOf("1"), "product data price must equal pay.js one-set price");
   assert.ok(!("aggregateRating" in data) && !("review" in data), "no rating or review in the product data");
+  // Return policy and delivery time match policies.html: 14 days, full refund, nothing to send back; arrives in 3 to 8
+  // days (Search Console non-critical notes, owner "ok yes", 2026-12-08).
+  const rp = data.offers.hasMerchantReturnPolicy, dt = data.offers.shippingDetails.deliveryTime;
+  assert.equal(rp.merchantReturnDays, 14, "return window matches policies.html");
+  assert.equal(dt.handlingTime.minValue + dt.transitTime.minValue, 3, "fastest delivery matches policies.html");
+  assert.equal(dt.handlingTime.maxValue + dt.transitTime.maxValue, 8, "slowest delivery matches policies.html");
   // One address for search engines: upagaindogs.com (the domain job, 2026-12-07). The canonical, the sharing address and
   // the product data name it, and nothing on the page, the sitemap or robots.txt names upagaindogs.pages.dev.
   const HOME = "https://upagaindogs.com/dog-stairs-for-older-dogs";
