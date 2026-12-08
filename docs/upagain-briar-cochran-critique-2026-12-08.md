@@ -115,6 +115,12 @@ Those deliver on the claim, which is his test after any big promise.
     more posts of weak content add nothing. With reach stuck at about 110 a post, the films, not the count,
     look like the limit. Not a proposal to change the 4.
 
+13. **The first seconds speak to too few people.** His "Grant" clip (45,876 views, 258 comments): the first
+    10 seconds must be "as universally relatable" as possible, then narrow to the buyer; the trade is that
+    broad clips sell less. Ours open on "He's 15." and a drawn dachshund, which speaks only to owners of old
+    small dogs from frame one. An opening anyone who loves an animal feels (being waited for, being needed at
+    night) and the old dog second would test his rule.
+
 ## What I would do next, in order
 
 1. Two new films on the outlier's theme (the owner's nightly lifting), each opening with an open loop that
