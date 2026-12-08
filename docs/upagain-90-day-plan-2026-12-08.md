@@ -1,4 +1,7 @@
-# Up Again: the 90 day plan to $1,000 (draft, not approved)
+# Up Again: the 90 day plan to $1,000 (owner's answers 2026-12-08)
+
+**Owner, 2026-12-08:** "no free sets" (the creator rows below are out), "yes lift hold", "yes publish draft page"
+(published 2026-12-08), "yes youtube channle", and "VERIFY, AND MEASURE FIRST." Baseline: docs/upagain-orders.md, Counts.
 
 Written 2026-12-08 after the owner asked what Briar Cochran, Alex Hormozi, Jake Van Clief, Edward Sturm
 (edward.builds) and Mark (markbuildbrands) would do together with 90 days and no paid ads. It is Claude's reading
@@ -60,7 +63,7 @@ or the offer is the problem, not traffic. Fix the page before chasing more visit
 | Count sales by where the buyer came from (creators, groups, Reels, search) and put the time into the one that sold | Claude reads, owner decides |
 | A second round of creator sets, only if the first round sold | Owner, about $132.40 |
 | A thank you for buyers who send a friend (for referrals only, never for reviews) | Owner's yes |
-| After order 50 the price goes to $89, as the page already says | Claude |
+| After order 50 the price goes to $89 (the owner's plan of 2026-12-01; the page stopped announcing it on 2026-12-08) | Claude |
 
 **Day 90 read (Mar 8):** sales, refunds, and which channel paid.
 

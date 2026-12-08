@@ -10,7 +10,7 @@ payment emails at least once a day.** Keep buyers' names, addresses and emails i
    $26.48 a set with free US shipping on 2026-12-01: read the price again before ordering.
    Check the colour and address before you send it: Petfairs allows cancelling only within 1 hour.
 3. **Buyer:** when Petfairs gives tracking, email the number (the thank you page promises it).
-4. **Count:** the page says $69 is for the first 50 families, then $89. Count paid orders in PayPal. Before order 51,
+4. **Count:** $69 is for the first 50 paid orders, then $89 (the owner's plan, 2026-12-01; since 2026-12-08 the page no longer announces it). Count paid orders in PayPal. Before order 51,
    the price on the page and in `cloudflare/upagain/functions/pay.js` goes to $89, and so does the page's product data
    block (`"price"` near the top of the page file; `tests/pay.test.mjs` stops the deploy if the two differ).
    That move is the first price test: `up-again-price-89-2026-12` in `product data/brand_ab.json` (how it is judged
@@ -66,4 +66,4 @@ paid orders by price, refunds and why (PayPal); days from order to delivery; and
 reviews received and how many came with a photo. Numbers only: never a buyer's name,
 address or email.
 
-None yet. The first count is due 2026-12-10.
+- 2026-12-08 16:56 UTC, **baseline before the page publish and the DOG reply** (owner: "VERIFY, AND MEASURE FIRST"). Page since 2026-12-03 (`python gift_counts.py --up-again`, our checks left out): visits 87 (ig 5, fb 8, other 74), Buy taps 0, orders 0. @upagaindogs, last 7 days (Meta insights): reach 3,122, views 3,998, profile visits 6, website taps 3, accounts engaged 63, shares 0, saves 2, comments 0; followers 2, posts 24. Each post reaches about 110 accounts; one reached 1,071.

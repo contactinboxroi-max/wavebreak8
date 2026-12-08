@@ -6900,3 +6900,13 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Under way, on the calendar:** 6, `up-again-real-video-search` (a search is running; nothing downloaded or messaged
   without a yes); 10, `up-again-dog-word-reply` (Meta's message key reaches the Up Again Page and holds
   instagram_manage_messages; Up Again's reply starts switched off, until a test message arrives and the owner says so).
+
+## 2026-12-08, about 16:55 UTC: Up Again 90 day plan, the owner's answers (docs/upagain-90-day-plan-2026-12-08.md)
+- **Asked:** which of the plan's four asks to start: free sets to 5 creators ($132.40), lifting the hold on the film
+  call to action, publishing the draft page, opening a YouTube channel.
+- **Owner, verbatim:** "* no free sets * yes lift hold * yes publish draft page * yes youtube channle. VERIFY, AND MEASURE FIRST."
+- **Decided:** no free sets to creators (the plan's creator rows are out). The hold of about 16:30 UTC is lifted for
+  both: decision 11 (publish the draft) and decision 10 (the DOG comment reply). YouTube: go ahead with
+  `up-again-youtube-channel`. Every change is verified before it goes live and measured against a baseline taken
+  first.
+- **Baseline taken before any change (2026-12-08 16:56 UTC):** docs/upagain-orders.md, Counts.

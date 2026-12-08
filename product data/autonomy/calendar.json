@@ -3722,11 +3722,9 @@
    "why": "Owner 2026-12-08, with reel/DgcjTCqCGGJ: stress test the funnel as the buyers who see the films, and the ones who never do, find every reason a buyer won't buy and fix it. Asked in chat the same day; a chat reminder dies with its session (CLAUDE.md).",
    "then": "Apply the yes answers to the draft (cloudflare/upagain/drafts/2026-12-08-funnel), show the changed parts, publish only on decision 11's yes (README there), then set up-again-page-trust-2026-12 in product data/brand_ab.json to MEASURING with its readAfter, and put its read on the calendar.",
    "repeat_days": null,
-   "done": false,
-   "claimed": {
-    "by": "funnel decisions applied (owner go 2026-12-08)",
-    "at": "2026-12-08T15:53:03+00:00"
-   }
+   "done": true,
+   "last_read": "2026-12-08",
+   "done_note": "Closed 2026-12-08: Published 2026-12-08 about 17:15 UTC on the owner's 'yes publish draft page'. Checked: tests passed, draft preview at 360/375 px and 1280 px, live page at 375 px and a computer, PayPal buttons load live, policies and thanks pages show hello@upagaindogs.com with no Gmail or country. One fix before publish: the top tagline touched both edges at 375 px (letter spacing 0.6px, 10px side padding)."
   },
   {
    "id": "up-again-xmas-line-off",
@@ -3743,7 +3741,7 @@
    "id": "up-again-dog-word-reply",
    "due": "2026-12-09",
    "goal": "up-again",
-   "what": "HELD by the owner 2026-12-08 about 16:30 UTC: 'hold the publish and the CTA on the videos'. Build nothing, no 'Comment DOG' in any caption, until the owner lifts the hold. Decision 10 of docs/upagain-funnel-stress-test-2026-12-08.md (owner 2026-12-08: '10. yes', 'use DOG for the word'): a comment on @upagaindogs that is the word DOG on its own gets the page link by Instagram message within about a minute, as MASK does on @oldmanwinterco. Build: cloudflare/dm-worker/worker.js and comment_reply.py take a list of accounts (the mask account's words, message and behaviour unchanged, its tests still passing); Up Again's word /^\\W*dogs?\\W*$/i, its own done record, its own on switch, OFF at first. Add 'dm' to TAGS in cloudflare/upagain/functions/count.js with its test, so the visits it brings are counted apart. Write the test entry in product data/brand_ab.json before any caption says 'Comment DOG' (up-again-caption-answer-2026-12 is WAITING; only one change to the captions at a time).",
+   "what": "Hold LIFTED by the owner 2026-12-08 about 16:55 UTC ('yes lift hold', with 'VERIFY, AND MEASURE FIRST'; baseline in docs/upagain-orders.md, Counts). Decision 10 of docs/upagain-funnel-stress-test-2026-12-08.md (owner 2026-12-08: '10. yes', 'use DOG for the word'): a comment on @upagaindogs that is the word DOG on its own gets the page link by Instagram message within about a minute, as MASK does on @oldmanwinterco. Build: cloudflare/dm-worker/worker.js and comment_reply.py take a list of accounts (the mask account's words, message and behaviour unchanged, its tests still passing); Up Again's word /^\\W*dogs?\\W*$/i, its own done record, its own on switch, OFF at first. Add 'dm' to TAGS in cloudflare/upagain/functions/count.js with its test, so the visits it brings are counted apart. Write the test entry in product data/brand_ab.json before any caption says 'Comment DOG' (up-again-caption-answer-2026-12 is WAITING; only one change to the captions at a time).",
    "why": "The reel the owner sent (instagram.com/reel/DgcjTCqCGGJ) drew 1,211 comments by asking viewers to comment a word for the link; Up Again has no such reply yet. Started 2026-12-08; too big to finish beside the page publish in one session, so it is its own item (CLAUDE.md).",
    "then": "Show the owner the exact message first (proposed: 'Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm'), send one test with --test to the owner's own comment, and switch Up Again on only on the owner's word after it arrives (as 2026-11-23 for MASK). Redeploy the worker with cloudflare/dm-worker/deploy.py and read its next minute's run. Add 'python comment_reply.py dm-due upagaindogs --commit' wherever the routine runs the oldmanwinterco one.",
    "check": "node cloudflare/dm-worker/worker.test.mjs && python -c \"import sys;s=open('cloudflare/dm-worker/worker.js',encoding='utf-8').read();c=open('cloudflare/upagain/functions/count.js',encoding='utf-8').read();ok='upagaindogs' in s and chr(34)+'dm'+chr(34) in c;print('DOG reply built' if ok else 'not built yet');sys.exit(0 if ok else 1)\"",
@@ -3769,6 +3767,16 @@
    "why": "Both read https://upagaindogs.com/?src=ig and ?src=fb on 2026-12-08 (Meta's API), which forwards once (301) to the page.",
    "then": "The check reads both website fields from Meta's API; the Learn more button cannot be read with this key, so ask the owner once whether it was changed too.",
    "check": "python -c \"import sys,brand_post as b;f=b.call('up-again','GET','1401813039692469',fields='website').get('website') or '';i=b.call('up-again','GET','17841470527645488',fields='website').get('website') or '';print('facebook:',f);print('instagram:',i);sys.exit(0 if 'dog-stairs-for-older-dogs' in f and 'dog-stairs-for-older-dogs' in i else 1)\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-page-trust-read",
+   "due": "2026-12-29",
+   "goal": "up-again",
+   "what": "Read up-again-page-trust-2026-12 (product data/brand_ab.json) by its readRule: the new page (published 2026-12-08) against the old one (87 counted visits, 0 opened orders, 0 paid, 2026-12-03 to 2026-12-08). Counts: python gift_counts.py --up-again 2026-12-09 for the new page; PayPal for payments and refunds. Under 87 counted visits on the new page: say so, keep counting, set due 7 days on.",
+   "why": "Owner 2026-12-08: 'yes publish draft page' and 'VERIFY, AND MEASURE FIRST.' A test with no read on the calendar is not read (docs/testing.md, step 6).",
+   "then": "Write the read into the entry's status and docs/upagain-orders.md Counts; tell the owner in one line with the counts.",
    "repeat_days": null,
    "done": false
   }
