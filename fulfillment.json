@@ -900,39 +900,12 @@
           "components": [
             {
               "name": "Fishing pliers, blue handle, pliers only (no lanyard)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256806808847972.html",
+              "supplierUrl": "https://www.aliexpress.us/item/1005012196114135.html",
               "isChoice": null,
-              "variantPick": "Color: Blue (sku 12000038985470862)",
-              "cost": 1.91,
-              "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Blue (sku 12000038985470862). Backup read 2026-11-18: $1.91, stock 6, photos different. Choice not read; the cart is the authority.",
-              "backups": [
-                {
-                  "supplierItem": "1005012196114135",
-                  "supplierUrl": "https://www.aliexpress.us/item/1005012196114135.html",
-                  "option": {
-                    "Color": "Yellow"
-                  },
-                  "skuId": "12000057722357616",
-                  "cost": 4.49,
-                  "stock": 2,
-                  "photoMatch": "same",
-                  "freight": [
-                    {
-                      "code": "CAINIAO_FULFILLMENT_STD",
-                      "ship_from_country": "CN",
-                      "free_shipping": false,
-                      "shipping_fee_cent": "1.99",
-                      "free_shipping_threshold": null,
-                      "min_delivery_days": 7,
-                      "max_delivery_days": 12
-                    }
-                  ],
-                  "read": "2026-11-24",
-                  "via": "backups.py find --api (aliexpress_api product.get + freight.query)",
-                  "store": "Bingwu05 Store",
-                  "sharesStock": true
-                }
-              ],
+              "variantPick": "Color: Yellow (sku 12000057722357616)",
+              "cost": 4.49,
+              "note": "SWAPPED 2026-12-08 by backups.py from 3256806808847972 (see `replaced`, do not re-order it). Pick Color: Yellow (sku 12000057722357616). Backup read 2026-11-24: $4.49, stock 2, photos same. Choice not read; the cart is the authority.",
+              "backups": [],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
@@ -941,9 +914,17 @@
                   "variantPick": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
                   "isChoice": true,
                   "replaced": "2026-11-18"
+                },
+                {
+                  "supplierUrl": "https://www.aliexpress.us/item/3256806808847972.html",
+                  "cost": 1.91,
+                  "note": "SWAPPED 2026-11-18 by backups.py from 3256812556642215 (see `replaced`, do not re-order it). Pick Color: Blue (sku 12000038985470862). Backup read 2026-11-18: $1.91, stock 6, photos different. Choice not read; the cart is the authority.",
+                  "variantPick": "Color: Blue (sku 12000038985470862)",
+                  "isChoice": null,
+                  "replaced": "2026-12-08"
                 }
               ],
-              "skuId": "12000038985470862"
+              "skuId": "12000057722357616"
             }
           ],
           "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."

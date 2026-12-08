@@ -4,38 +4,14 @@
    "ae_item_sku_info_dtos": {
     "ae_item_sku_info_d_t_o": [
      {
-      "sku_attr": "200000182:175#270pcs green",
-      "offer_sale_price": "4.69",
-      "sku_id": "12000042215947354",
-      "price_include_tax": false,
-      "currency_code": "USD",
-      "sl_related_skuId": 12000040717797770,
-      "sku_price": "9.38",
-      "offer_bulk_sale_price": "4.69",
-      "sku_available_stock": 5,
-      "id": "200000182:175#270pcs green",
-      "ae_sku_property_dtos": {
-       "ae_sku_property_d_t_o": [
-        {
-         "sku_property_value": "green",
-         "sku_image": "https://ae01.alicdn.com/kf/S64f1d40d0e8e4ea98f499e025045aeebk.jpg",
-         "sku_property_name": "Color Name",
-         "property_value_definition_name": "270pcs green",
-         "property_value_id": 175,
-         "sku_property_id": 200000182
-        }
-       ]
-      }
-     },
-     {
       "sku_attr": "200000182:193#225pcs black",
-      "offer_sale_price": "5.65",
-      "sku_id": "12000062153164883",
+      "offer_sale_price": "5.33",
+      "sku_id": "12000062207916049",
       "price_include_tax": false,
       "currency_code": "USD",
       "sl_related_skuId": 12000040717797771,
-      "sku_price": "11.30",
-      "offer_bulk_sale_price": "5.65",
+      "sku_price": "11.09",
+      "offer_bulk_sale_price": "5.33",
       "sku_available_stock": 5295,
       "id": "200000182:193#225pcs black",
       "ae_sku_property_dtos": {
@@ -46,6 +22,30 @@
          "sku_property_name": "Color Name",
          "property_value_definition_name": "225pcs black",
          "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:175#270pcs green",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000042215947354",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000040717797770,
+      "sku_price": "9.18",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 5,
+      "id": "200000182:175#270pcs green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S64f1d40d0e8e4ea98f499e025045aeebk.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "270pcs green",
+         "property_value_id": 175,
          "sku_property_id": 200000182
         }
        ]
@@ -186,7 +186,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a6b7f17966247125618280",
-  "_trace_id_": "2151fca717966247125603848e0dc0"
+  "request_id": "2140faf117967117089944150",
+  "_trace_id_": "2101611117967117089931981e0d32"
  }
 }
