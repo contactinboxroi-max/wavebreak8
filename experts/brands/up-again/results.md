@@ -60,3 +60,25 @@ Method: `../../04_platforms/METHOD.md`.
 - 2026-12-08, not a test result: her-back (C2, the books test's current way arm) reached 1,071, about seven times
   any other film (next: still-jumps, 142), skip 25.5%, and got the account's first 2 saves. One film, not a finding;
   the books read uses each arm's middle skip rate, so one film this far out does not decide it.
+- 2026-12-09 read of the books test (python brand_post.py status --brand=up-again, about 07:20 UTC; lines written
+  before any data in `briefs/2026-12-04-books-test.md`). Current way arm at 29 to 37 hours (posted Monday 2026-12-07);
+  books arm: things-she-tried 30 hours, his-system 28, bed-days 16, his-chew 14 (posted Tuesday 2026-12-08), so the
+  last two are read before 24 hours.
+  - Skip rate, middle of each arm: current 35.2% (her-back 25.7, never-use-them 34.7, his-spot 35.7, floor-bed 36.4);
+    books 32.5% (his-chew 28.4, bed-days 30.2, his-system 34.8, things-she-tried 35.5). Books 2.7 points better:
+    inside the 5 point line, no difference.
+  - Sends plus saves: current 2 (her-back, 2 saves) in 1,420 reached, 0.14 per 100; books 1 (bed-days, 1 save) in
+    2,497 reached, 0.04 per 100. 0 sends in both arms (0 sends on all 25 Up Again films to date).
+  - Meta, per day (Meta's own day, which is not the post day: her-back's views mostly landed on 12-08): 12-07, 564
+    views, 0 profile visits, 0 link taps; 12-08, 2,911 views, 1 profile visit (0.34 per 1,000), 0 link taps. Page
+    (gift_counts.py --up-again, our checks left out): 12-07, 37 visits (5 from Instagram), 0 buy taps; 12-08, 27
+    visits (2 from a DM), 0 buy taps.
+  - Verdict: told us nothing. No win line was met (books needed at least 3 sends plus saves and twice the current
+    arm; current needed the books skip more than 5 points worse). The kill line (both arms at 0 or 1) missed by one
+    save on one film. The method is not a lever we can see at this size. The books arm can still change only if
+    bed-days and his-chew gain 3 more saves by their 24 hours (calendar up-again-books-test-24h).
+  - Beside it, the feeling test (2026-12-08): also told us nothing.
+  - Not a test result, said because it is new: three films passed 1,000 views, the first Up Again films past 200:
+    her-back 1,390 (current), bed-days 1,394 and his-chew 1,556 (books). None near the mask brand's ceiling of about
+    2,200. Their skip rates are the three lowest of all 25 (25.7, 30.2, 28.4). Two of the three are book films; with
+    four films an arm, that is not a finding.

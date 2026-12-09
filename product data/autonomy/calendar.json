@@ -3507,7 +3507,9 @@
    "why": "Owner, 2026-12-04: 'Yes' to the 3 against 3 test of the Contagious and Made to Stick books against our current way.",
    "then": "A win is repeated before it becomes a rule (docs/testing.md step 7). If the films did not post on Dec 7 and 8, move this date to 24 hours after the last of the eight.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-09",
+   "done_note": "Closed 2026-12-09: Read 2026-12-09 07:20 UTC from brand_post.py status, Meta insights and gift_counts.py; written in experts/brands/up-again/results.md: told us nothing. bed-days and his-chew re-read at 24h in up-again-books-test-24h."
   },
   {
    "id": "up-again-who-test",
@@ -3780,6 +3782,16 @@
    "what": "Read up-again-page-trust-2026-12 (product data/brand_ab.json) by its readRule: the new page (published 2026-12-08) against the old one (87 counted visits, 0 opened orders, 0 paid, 2026-12-03 to 2026-12-08). Counts: python gift_counts.py --up-again 2026-12-09 for the new page; PayPal for payments and refunds. Under 87 counted visits on the new page: say so, keep counting, set due 7 days on.",
    "why": "Owner 2026-12-08: 'yes publish draft page' and 'VERIFY, AND MEASURE FIRST.' A test with no read on the calendar is not read (docs/testing.md, step 6).",
    "then": "Write the read into the entry's status and docs/upagain-orders.md Counts; tell the owner in one line with the counts.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-books-test-24h",
+   "due": "2026-12-09",
+   "goal": "up-again",
+   "what": "After 17:10 UTC: re-read bed-days and his-chew at 24 hours (python brand_post.py status --brand=up-again). The books test verdict (experts/brands/up-again/results.md, 2026-12-09) changes only if those two together gain 3 or more saves plus sends (books arm to 4, twice the current arm's 2) with the books middle skip rate still no more than 5 points worse than 35.2%. Add one line to that read either way.",
+   "why": "The books test read on 2026-12-09 took bed-days and his-chew at 16 and 14 hours, before the 24 hours the brief set.",
+   "then": "If it flips to a books win, it is repeated before it becomes a rule (docs/testing.md step 7).",
    "repeat_days": null,
    "done": false
   }
