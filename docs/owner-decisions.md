@@ -6941,3 +6941,7 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   new evidence, so it is put to the owner again then, not changed before.
 - **What stops:** Reels. The last posted 2026-12-08; none is scheduled. Stories run to 2026-12-10
   (`up-again-stories-refill`, from films already posted, is not film making).
+- **2026-12-09, later (owner: "Yes"):** a decision point on 2026-12-14 (calendar `up-again-paid-search-decision`). If
+  Google has not approved the listings by then, or sends fewer than 30 visits in the first 7 days after approval, the
+  owner is asked once about one paid Google search test (about 300 visits, budget and stop line written first). Only
+  asked, never started without the owner's yes; the no paid ads rule stands until then.

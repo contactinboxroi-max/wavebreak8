@@ -3804,6 +3804,16 @@
    "then": "If the listings are not Approved yet, move this date to 7 days after approval (up-again-merchant-center). Read again weekly until 300 gs visits or 14 days after approval.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "up-again-paid-search-decision",
+   "due": "2026-12-14",
+   "goal": "up-again",
+   "what": "Decision point for a paid Google search test (owner 'Yes' 2026-12-09 to this date). Read Merchant Center 5918500434 (owner's Chrome): are the three listings Approved? If NOT approved by 2026-12-14, or approved but fewer than 30 gs visits in the first 7 days after approval (python gift_counts.py --up-again <approval day>, our checks left out), ask the owner once, in plain words: one paid Google search ad on buyer words (for example 'dog stairs for older dogs'), aimed at about 300 visits, with a budget and a stop line in dollars written before the first dollar (cost per click read from Google's keyword planner first). The dial META_AD reads never and the owner's rule is no paid ads until steady sales (2026-11-16, 'ads later' 2026-12-01), so this is only an exception the owner may choose; never start it without that yes. If approved with 30 or more gs visits in 7 days, say so in one line and close this item: the free read (up-again-shopping-read) carries on.",
+   "why": "Owner 2026-12-09: free Shopping listings first; paid search only if Google is slow or sends too few visits to answer whether strangers who want dog stairs buy at $69.",
+   "then": "On the owner's yes: write the test in docs/testing.md's table before any spend (the guess, budget, stop line, win line, kill condition), then build it paused for the owner to switch on.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
