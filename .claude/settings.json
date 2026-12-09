@@ -38,6 +38,16 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v python >/dev/null 2>&1 && P=python || P=python3; $P \"$CLAUDE_PROJECT_DIR/tokens.py\" hook"
+          }
+        ]
+      }
     ]
   }
 }

@@ -3814,6 +3814,17 @@
    "then": "On the owner's yes: write the test in docs/testing.md's table before any spend (the guess, budget, stop line, win line, kill condition), then build it paused for the owner to switch on.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "token-review",
+   "due": "2026-12-16",
+   "what": "Token review: measure, fix the top offender, log",
+   "why": "Measured 2026-12-09 on 54 local transcripts: the median model call carried 305,647 tokens and calls above 200k were 90% of all tokens; session start grew from 77,508 (2026-10-01) to 141,883 (2026-12-09). Each round's number picks the next round's fix, so the loop learns.",
+   "then": "python tokens.py, fix ONE offender with the fix kind it names (one change, so the next number shows what it did), then python tokens.py --log --note \"what was changed\". Close with python due.py done token-review.",
+   "check": "python tokens.py --check",
+   "repeat_days": 7,
+   "done": false,
+   "goal": "owner time"
   }
  ]
 }
