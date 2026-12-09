@@ -6919,3 +6919,25 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Test message:** the owner commented DOG from @oldmanwinterco (19:31 UTC); the test message was sent by
   `comment_reply.py dm upagaindogs 18122734880102965 --test --commit` and Meta accepted it. The reply switches on for
   everyone on the owner's word that it arrived.
+
+## 2026-12-09, about 08:00 UTC: Up Again, Google Shopping listings ahead of films (owner: "Yes")
+- **Asked:** after the books test told us nothing (`experts/brands/up-again/results.md`, 2026-12-09), Claude named the
+  biggest unverified lever: will a stranger who already wants dog stairs pay $69 on our page. Films measure
+  attention, and none of three film tests moved a number that matters. Asked whether to put the Google Shopping
+  free listings ahead of more films.
+- **Owner, verbatim:** "Read the books test, hold on making the next films", then "Yes".
+- **Decided:** no new Up Again films are made until the owner says so. The Shopping listings come first: the
+  Misrepresentation review (requested 2026-12-07) read in the owner's Chrome on 2026-12-09 about 07:50 UTC still
+  says "Review requested on 7 Dec 2026. It can take a few days to complete." Meta's paid ads stay off (dial
+  META_AD never; owner 2026-12-01 "ads later"): not asked.
+- **The read, written before any data** (calendar `up-again-shopping-read`): from the day the listings are Approved,
+  count visits tagged gs, buy taps and paid orders (`python gift_counts.py --up-again`, PayPal). About 100 gs
+  visits is where an answer starts. 1 paid order or more from gs: strangers with intent buy; ads become the next
+  question (the owner's yes). 0 paid orders by 300 gs visits: the page converts under 1% (0 in 300, rule of three),
+  and the offer, price or page is what to fix, not the films. Under 100 gs visits in 14 days: Google sends too few to
+  read; told us nothing on its own.
+- **If Google refuses:** the page's ratings line ("4.6 from 994 ratings of these same steps, from another store")
+  is the first thing a reviewer could read as not ours. The owner chose to keep it twice (2026-12-07); a refusal is
+  new evidence, so it is put to the owner again then, not changed before.
+- **What stops:** Reels. The last posted 2026-12-08; none is scheduled. Stories run to 2026-12-10
+  (`up-again-stories-refill`, from films already posted, is not film making).

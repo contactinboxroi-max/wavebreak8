@@ -3419,7 +3419,7 @@
    "id": "up-again-make-funnel",
    "due": "2026-12-03",
    "goal": "up-again",
-   "what": "AFTER up-again-climb-b-bed is shown (owner 2026-12-02: 'only then start the rest of the films'). Order (owner 'Yes', 2026-12-02): 1 offer-story (3 Story cards, no clip), 2 moms-dog changed so the move is shown (laptop, then her mom's dog walks up the steps), 3 a stubborn old dog film (candidate C, new piece). goodnight dropped. Brief: experts/brands/up-again/briefs/2026-12-03-funnel-batch.md, section 'Order and changes'. Show each cut to the owner; 'post' means the next schedule slot (reel_schedule.py), live only on 'right now'.",
+   "what": "HELD (owner 2026-12-09: Google Shopping listings first; no new films until the owner says, docs/owner-decisions.md). AFTER up-again-climb-b-bed is shown (owner 2026-12-02: 'only then start the rest of the films'). Order (owner 'Yes', 2026-12-02): 1 offer-story (3 Story cards, no clip), 2 moms-dog changed so the move is shown (laptop, then her mom's dog walks up the steps), 3 a stubborn old dog film (candidate C, new piece). goodnight dropped. Brief: experts/brands/up-again/briefs/2026-12-03-funnel-batch.md, section 'Order and changes'. Show each cut to the owner; 'post' means the next schedule slot (reel_schedule.py), live only on 'right now'.",
    "why": "Owner 2026-12-02: \"Approve all five\".",
    "then": "Ask the owner once for the three, in plain words. When the link comes: python products.py new up-again-dog-stairs, then the six piece stages for each idea with a yes (experts/CONTEXT.md), cut where the footage is (not a cloud session).",
    "done": false
@@ -3437,7 +3437,7 @@
    "id": "up-again-climb-b-bed",
    "due": "2026-12-03",
    "goal": "up-again",
-   "what": "Make the onto-the-bed clip in the owner's Gemini (start picture footage/upagain/climb-again/c1-f160.png: he steps from the top step onto the bed and lies down beside her), check every frame, add it to climb-again version B (brand/reels/up-again/reel_climb_again.py uses bed1.mp4 when present) and show B to the owner.",
+   "what": "HELD (owner 2026-12-09: Google Shopping listings first; no new films until the owner says, docs/owner-decisions.md). Make the onto-the-bed clip in the owner's Gemini (start picture footage/upagain/climb-again/c1-f160.png: he steps from the top step onto the bed and lies down beside her), check every frame, add it to climb-again version B (brand/reels/up-again/reel_climb_again.py uses bed1.mp4 when present) and show B to the owner.",
    "why": "Owner, 2026-12-02: 'Yes, and only then start the rest of the films'. Gemini's video limit reset at 02:53 local 2026-12-03.",
    "then": "After B is shown: the rest of the films in the order the owner sets (experts/brands/up-again/briefs/2026-12-03-funnel-batch.md).",
    "repeat_days": null
@@ -3515,7 +3515,7 @@
    "id": "up-again-who-test",
    "due": "2026-12-09",
    "goal": "up-again",
-   "what": "After the books test is read (up-again-books-test-read), start the who test: one film made twice, changing only who it speaks to. Version 1 speaks to the owner of the old dog; version 2 to the grown child whose mom or dad lifts the dog every night (moms-dog persona, audience.md Recipient). Same pictures, same length, same last card. Before any film: add the row to experts/brands/up-again/carried-over.md section 3 and write the piece's 1-idea.md with the guess, the one change, the number that judges it (skip rate at 24 hours), the win line (at least 10 points lower at about 100 reached) and what would mean it told us nothing (docs/testing.md step 4). Show the owner both cuts; nothing posts without a yes.",
+   "what": "HELD (owner 2026-12-09: Google Shopping listings first; no new films until the owner says, docs/owner-decisions.md). After the books test is read (up-again-books-test-read), start the who test: one film made twice, changing only who it speaks to. Version 1 speaks to the owner of the old dog; version 2 to the grown child whose mom or dad lifts the dog every night (moms-dog persona, audience.md Recipient). Same pictures, same length, same last card. Before any film: add the row to experts/brands/up-again/carried-over.md section 3 and write the piece's 1-idea.md with the guess, the one change, the number that judges it (skip rate at 24 hours), the win line (at least 10 points lower at about 100 reached) and what would mean it told us nothing (docs/testing.md step 4). Show the owner both cuts; nothing posts without a yes.",
    "why": "Owner 2026-12-07: 'Put the who test on the calendar', after it was checked as the next biggest untested film lever: docs/testing.md step 3 ranks who a film is for above the feeling; two of the largest niche references are told by a grown child (evidence.md E5 16.2M views, E8 8.3M); our one breakout so far, her-back (2026-12-07, 1,059 reached, skip 25.3%), is about the person who lifts, one post. Records: research/findings/2026-12-07-q-0200.md is the Vsauce study that started the question.",
    "then": "If the books test or the feeling test has a winner, make both versions inside the winner, so the who test changes one thing. Read 24 hours after each version posts; write the read in experts/brands/up-again/results.md.",
    "check": "grep -qi 'who the film is for' experts/brands/up-again/carried-over.md",
@@ -3549,7 +3549,7 @@
    "id": "up-again-christmas-films",
    "due": "2026-12-07",
    "goal": "up-again",
-   "what": "Next Up Again film session: make the three tests the owner said yes to on 2026-12-04 (Christmas scenes; the two new topics, night pain signs and a love story; one idea in 3 versions on one day). Rows in experts/brands/up-again/carried-over.md, section 3.",
+   "what": "HELD (owner 2026-12-09: Google Shopping listings first; no new films until the owner says, docs/owner-decisions.md). Next Up Again film session: make the three tests the owner said yes to on 2026-12-04 (Christmas scenes; the two new topics, night pain signs and a love story; one idea in 3 versions on one day). Rows in experts/brands/up-again/carried-over.md, section 3.",
    "why": "Owner 2026-12-04: \"Yes 2, 3, 5 but don't make the films or the ideas yet. just make sure it gets attention next time I'm making films.\" Christmas films must post before 2026-12-25.",
    "then": "At the next film session, start each with its 1-idea.md and question chain; Christmas first. A Christmas film claims nothing about arriving by Christmas unless the delivery record shows it.",
    "repeat_days": null
@@ -3792,6 +3792,16 @@
    "what": "After 17:10 UTC: re-read bed-days and his-chew at 24 hours (python brand_post.py status --brand=up-again). The books test verdict (experts/brands/up-again/results.md, 2026-12-09) changes only if those two together gain 3 or more saves plus sends (books arm to 4, twice the current arm's 2) with the books middle skip rate still no more than 5 points worse than 35.2%. Add one line to that read either way.",
    "why": "The books test read on 2026-12-09 took bed-days and his-chew at 16 and 14 hours, before the 24 hours the brief set.",
    "then": "If it flips to a books win, it is repeated before it becomes a rule (docs/testing.md step 7).",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-shopping-read",
+   "due": "2026-12-17",
+   "goal": "up-again",
+   "what": "Read the Google Shopping test: from the day the three listings read Approved (Merchant Center 5918500434), count gs-tagged visits, buy taps and paid orders (python gift_counts.py --up-again <approval day>; PayPal for payments). Lines written before any data, docs/owner-decisions.md 2026-12-09: 1+ paid order from gs = strangers with intent buy (ads become the owner's next question); 0 paid by 300 gs visits = page converts under 1%, fix offer, price or page; under 100 gs visits in 14 days = told us nothing. Write the read in experts/brands/up-again/results.md.",
+   "why": "Owner 'Yes' 2026-12-09 to the Shopping listings ahead of films, after the books test told us nothing.",
+   "then": "If the listings are not Approved yet, move this date to 7 days after approval (up-again-merchant-center). Read again weekly until 300 gs visits or 14 days after approval.",
    "repeat_days": null,
    "done": false
   }
