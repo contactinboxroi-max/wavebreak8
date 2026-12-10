@@ -3714,7 +3714,10 @@
    "what": "FIRST, before the launch: the owner said 'keep it' and 'yes, test it' 2026-12-07. That evening (about 20:30 UTC) the agent's test chat (Agent builder, Test in ChatGPT, or Preview then Open) answered every message with 'The preview could not respond': ChatGPT's own server returned 404 on backend-api/f/conversation, 4 tries, after Restart preview too; nothing on our side to change. Try the test chat again on 2026-12-09; if it answers, ask the questions below before the launch. If it still fails, test the live agent after the launch. The Up Again agent in ChatGPT Business Hub was scheduled to go live by itself 2026-12-10 21:40 GMT+2. Open chatgpt.com/business-hub, Up Again, Agent builder: is it live? Press Test in ChatGPT and ask its three starters (dog weight and bed height; setup; shipping and refunds). Every answer must match dog-stairs-for-older-dogs.html and policies.html: $69, 18 in top, beds to about 23 in, 25 lb, 14 day refund keep the steps, no Amazon ratings, no medical claims.",
    "why": "Owner 2026-12-07: pressed Next on the product list after Claude advised letting the auto-made agent go live and connecting the list to it (docs/owner-decisions.md 2026-12-07 about 19:55 UTC).",
    "then": "A wrong answer: show the owner the answer and the fix to the agent's Instructions or Business info, change on a yes. All right: close with a note quoting what it said.",
-   "repeat_days": null
+   "repeat_days": null,
+   "done": true,
+   "last_read": "2026-12-10",
+   "outcome": "PASS, agent status Live in ChatGPT Business Hub. Fit answer: designed for small dogs up to 25 lb, 18-inch top step, beds up to about 23 inches; asks for weight and mattress height and refers out of range customers to the owner. Setup answer: expands 24 to 48 hours, two pieces zip fully, gradual treat-based introduction, not medical treatment, consult a veterinarian. Shipping and refund answer: US only, free shipping, usually 3 to 8 days, 14-day use promise gives a full refund and customer keeps the stairs; damaged or incorrect item photo within 7 days; refund to original PayPal payment method. No correction needed."
   },
   {
    "id": "up-again-funnel-decisions",
