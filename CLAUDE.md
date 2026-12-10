@@ -44,9 +44,9 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
   runs its `check` (a command that exits 0) or needs `--note` saying how it was checked. Give a new item a
   `check` whenever a computer can verify it.
 - Quote prices and margins from `verify.py` and `listings.json`, never from prose.
-- Every reply re-reads the whole chat, so one job per chat, state in files. `python tokens.py` measures where
-  tokens go and names the next fix; its hook speaks when a chat passes 200k; the weekly loop is calendar item
-  `token-review` (2026-12-09).
+- Each reply carries the chat context, which grows during long jobs. Use one job per chat and keep state in files.
+  `python tokens.py` reports context volume, cache categories and tool output. It does not estimate charges. Its hook warns past 200k. Weekly review:
+  calendar item `token-review` (2026-12-09).
 - Before making or showing any film, answer in one honest line each: the joke, the hook (first frame, silent), the
   one payoff on the product, and the proven viral hook moved into our audience's world
   (`experts/03_virality/METHOD.md`). A weak answer is fixed or said first, never left for the owner to find.

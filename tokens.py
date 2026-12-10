@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """tokens.py - where this repo's Claude tokens go, and the loop that cuts them.
 
-WHY, measured 2026-12-09 on all 54 local session transcripts (6,080 model calls):
-  every reply re-reads the whole chat, so the cost of a call is the chat's size, not the reply.
-  Median call carried 305,647 tokens (p90 744,806). Calls above 200k tokens were 74% of calls
-  and 90% of all tokens. Session start alone was ~100k (p50 of first calls). Tool output was
-  ~1% of the total: a big read costs little once, a lot when 1,000 later calls carry it.
-So the first lever is chat length (one job per chat, fresh chat or /compact between jobs),
-the second is big outputs that later calls carry, the third is what loads at start.
+WHY, measured 2026-12-09 on 54 local transcripts (6,080 model calls):
+  each call includes the current chat context. Median context was 305,647 tokens (p90 744,806).
+  Calls above 200k were 74% of calls and 90% of summed context volume. Session start was
+  about 100k context tokens (p50 of first calls). Tool output was about 1% of summed context
+  volume. These are token-volume measures; this script does not calculate dollar cost.
+The levers are shorter single-job chats, smaller repeated tool outputs, and less startup context.
 
 The method is three published ones put together (inference from their work, not their words):
   Anthropic, "Effective context engineering for AI agents" (2025): the smallest set of
@@ -21,10 +20,12 @@ The method is three published ones put together (inference from their work, not 
 THE LOOP (recursive: each round's result picks the next round's fix):
   1. python tokens.py              measure the last 7 days, name the top offenders and the fix kind
   2. fix ONE offender with its fix kind
-  3. python tokens.py --log --note "what was changed"   one row in product data/token_log.jsonl
-  4. next week the row is compared with the last one: better keeps the fix, worse says so
-  python tokens.py --check   exit 0 when this week has a row and the median is under target or
-                             better than the row before (calendar item token-review uses it)
+  3. python tokens.py --log --result pass --note "task check and rework outcome"
+     record baseline, pass, rework or fail; each row in product data/token_log.jsonl is a week
+  4. next week compare median total context per chat; retain a change only when it fell and the
+     task check passed without extra rework
+  python tokens.py --check   exit 0 only for a recent passing row with lower comparable per-chat
+                             context (calendar item token-review uses it)
   python tokens.py hook      UserPromptSubmit hook: one line into the chat when it crosses each
                              100k band past 200k, so the rule fires in code, not from memory
 """
@@ -40,7 +41,7 @@ BIG_READ = 15_000        # chars: a file read this size is worth reading by sect
 ALWAYS_LOADED = ["CLAUDE.md"]
 
 FIX = {
-    "chat":   "one job per chat: write state to the calendar, then a fresh chat or /compact (hook enforces)",
+    "chat":   "one job per chat: save state in its file, then use a fresh chat for another job; compact if useful",
     "output": "give the command a short default (summary first, --full for the rest)",
     "read":   "read the section (offset/limit, grep), or split the file into an index plus parts",
     "repeat": "the same thing fetched again and again: put the answer in a command or keep the part needed",
@@ -82,12 +83,13 @@ def kind(key, chars, n):
 
 def scan(days):
     since = time.time() - days * 86400
-    calls, firsts, out = [], [], collections.Counter()
+    calls, firsts, chats, out = [], [], [], collections.Counter()
+    usage = collections.Counter()
     count = collections.Counter()
     for f in glob.glob(str(transcript_dir() / "*.jsonl")):
         if os.path.getmtime(f) < since:
             continue
-        seen, pending, first = set(), {}, True
+        seen, pending, first, chat_total = set(), {}, True, 0
         for line in open(f, encoding="utf-8", errors="replace"):
             try:
                 e = json.loads(line)
@@ -107,7 +109,10 @@ def scan(days):
                 u = m.get("usage") or {}
                 size = sum(u.get(k) or 0 for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
                 if size:
+                    for key in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens"):
+                        usage[key] += u.get(key) or 0
                     calls.append(size)
+                    chat_total += size
                     if first:
                         firsts.append(size)
                         first = False
@@ -120,11 +125,13 @@ def scan(days):
                         k = pending.get(c.get("tool_use_id"), "?")
                         out[k] += len(r or "")
                         count[k] += 1
-    return calls, firsts, out, count
+        if chat_total:
+            chats.append(chat_total)
+    return calls, firsts, chats, out, count, usage
 
 
 def summary(days):
-    calls, firsts, out, count = scan(days)
+    calls, firsts, chats, out, count, usage = scan(days)
     if not calls:
         return None
     calls.sort()
@@ -135,9 +142,10 @@ def summary(days):
     mem = transcript_dir() / "memory" / "MEMORY.md"
     if mem.exists():
         loaded["memory/MEMORY.md"] = mem.stat().st_size
-    return {"days": days, "calls": len(calls), "tokens": sum(calls), "p50": q(calls, .5), "p90": q(calls, .9),
+    return {"days": days, "calls": len(calls), "chats": len(chats), "tokens": sum(calls),
+            "p50": q(calls, .5), "p90": q(calls, .9), "chat_p50": q(chats, .5),
             "over_target_share": round(sum(over) / sum(calls), 3), "start_p50": q(firsts, .5),
-            "always_loaded_bytes": loaded, "top": top}
+            "usage": dict(usage), "always_loaded_bytes": loaded, "top": top}
 
 
 def last_rows(n=2):
@@ -147,14 +155,20 @@ def last_rows(n=2):
 
 
 def show(s, prev):
-    print(f"Last {s['days']} days: {s['calls']:,} model calls, {s['tokens']:,} tokens carried.")
-    print(f"Median call carried {s['p50']:,} tokens (target {TARGET_P50:,}), p90 {s['p90']:,}; "
+    print(f"Last {s['days']} days: {s['calls']:,} model calls, {s['tokens']:,} input-context tokens summed across calls.")
+    u = s["usage"]
+    print("These are context-volume measures; dollar cost depends on model pricing and input category.")
+    print(f"Input breakdown: uncached {u.get('input_tokens', 0):,}, cache creation {u.get('cache_creation_input_tokens', 0):,}, "
+          f"cache read {u.get('cache_read_input_tokens', 0):,}; output {u.get('output_tokens', 0):,}.")
+    print(f"Median context per call {s['p50']:,} tokens (working target {TARGET_P50:,}), p90 {s['p90']:,}; "
           f"{s['over_target_share']:.0%} of tokens were in calls above {TARGET_P50:,}.")
-    print(f"Session start p50 {s['start_p50']:,} tokens; repo files loaded at start: "
+    print(f"Session start p50 {s['start_p50']:,} context tokens; listed repo file sizes at start are bytes: "
           + ", ".join(f"{k} {v:,} bytes" for k, v in s["always_loaded_bytes"].items()))
-    if prev:
-        d = s["p50"] - prev["p50"]
-        print(f"Against {prev['date']} (fix tried: {prev.get('note') or 'none noted'}): median "
+    print(f"Median total input context per chat {s['chat_p50']:,} tokens across {s['chats']} chats; "
+          "one chat is used as a proxy for one task.")
+    if prev and prev.get("chat_p50") is not None:
+        d = s["chat_p50"] - prev["chat_p50"]
+        print(f"Against {prev['date']} (fix tried: {prev.get('note') or 'none noted'}): median per-chat context "
               f"{'down' if d < 0 else 'up'} {abs(d):,} tokens.")
     lever = "chat" if s["p50"] > TARGET_P50 else s["top"][0]["kind"]
     print(f"\nFix first ({lever}): {FIX[lever]}")
@@ -194,11 +208,9 @@ def hook():
         mark.write_text(str(band))
     except (OSError, ValueError):
         pass
-    print(f"[tokens.py] This chat now carries about {size // 1000}k tokens and every reply re-reads all of it "
-          f"(here, 90% of tokens went to calls above 200k). If the owner's message starts a new job: save where "
-          f"the current one stands (calendar or its file), then tell the owner in one line that a fresh chat for "
-          f"the new job is cheaper and sharper, or that /compact shrinks this one. Same job: carry on, and send "
-          f"wide reads to a subagent.")
+    print(f"[tokens.py] Latest call included about {size // 1000}k input-context tokens, including cached and uncached tokens. "
+          f"This is context volume. Long chats increase context per call. If starting a different job, "
+          f"save the current state and use a fresh chat. For the same job, continue or compact if useful.")
     return 0
 
 
@@ -219,6 +231,7 @@ def main():
     ap.add_argument("cmd", nargs="?", choices=["hook"])
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--log", action="store_true")
+    ap.add_argument("--result", choices=["baseline", "pass", "rework", "fail"])
     ap.add_argument("--note", default="")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--json", action="store_true")
@@ -231,25 +244,31 @@ def main():
     if a.check:
         rows = last_rows(2)
         if not rows:
-            print("No row in product data/token_log.jsonl: run python tokens.py --log first.")
+            print("No row in product data/token_log.jsonl: record a baseline with --log --result baseline --note ...")
             return 1
         r = rows[-1]
         age = (dt.date.today() - dt.date.fromisoformat(r["date"])).days
-        better = len(rows) == 2 and r["p50"] < rows[0]["p50"]
-        ok = age <= 7 and (r["p50"] <= TARGET_P50 or better)
-        print(f"{'ok' if ok else 'not yet'}: row {r['date']} ({age} days old), median {r['p50']:,} "
-              f"(target {TARGET_P50:,}{', better than the row before' if better else ''}).")
+        comparable = len(rows) == 2 and rows[0].get("chat_p50") is not None and r.get("chat_p50") is not None
+        better = comparable and r["chat_p50"] < rows[0]["chat_p50"]
+        ok = age <= 7 and r.get("result") == "pass" and better
+        reason = (f"median per-chat context {r['chat_p50']:,}, lower than {rows[0]['chat_p50']:,}"
+                  if better else "no lower comparable per-chat median with a passing task result")
+        print(f"{'ok' if ok else 'not yet'}: row {r['date']} ({age} days old), {reason}; "
+              f"task result {r.get('result', 'unrecorded')}.")
         return 0 if ok else 1
     s = summary(a.days)
     if not s:
         print(f"No transcripts in the last {a.days} days under {transcript_dir()}: could not measure.")
         return 1
+    if a.log and (not a.result or not a.note.strip()):
+        print("Logging requires --result and a concrete --note.")
+        return 2
     if a.json:
         print(json.dumps(s, indent=1))
     else:
         show(s, (last_rows(1) or [None])[-1])
     if a.log:
-        s.update(date=dt.date.today().isoformat(), note=a.note)
+        s.update(date=dt.date.today().isoformat(), result=a.result, note=a.note)
         with open(LOG, "a", encoding="utf-8") as f:
             f.write(json.dumps(s) + "\n")
         print(f"\nLogged to {LOG.relative_to(HERE)}.")
