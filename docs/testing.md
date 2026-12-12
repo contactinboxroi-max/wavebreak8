@@ -73,3 +73,54 @@ the root `CLAUDE.md`.
 | eBay listings | measure and compute; no design test can be read there | impressions, views and sales per listing | `lifecycle.py` (test, fix, keep, end); `docs/brand-testing.md` | `python lifecycle.py`; `python due.py` |
 
 An area that starts testing adds its row here before its first test.
+
+| Agent context efficiency | offline candidate review, then measured use | setup and context tokens; route and safety coverage | this section | after candidate checks; weekly at calendar `token-review` |
+| Long context checkpoint | prospective before and after check | median context per chat; median per call; task checks and rework | this section and `product data/token_log.jsonl` | calendar `token-review`, 2026-12-16 |
+
+### Agent context test, 2026-12-10
+
+- **Hypothesis:** shorter wording in the root `CLAUDE.md` route table can save at least 10% of its 1,542 tokens without losing any destination or changing a task's route.
+- **Control:** current root `CLAUDE.md`.
+- **Candidate:** shorten route descriptions only. Keep every row, target, rule, and safety instruction.
+- **Primary measure:** route-table token count using `o200k_base`.
+- **Win:** save at least 155 tokens and pass every route and safety coverage check.
+- **Kill condition:** any missing or changed destination, safety rule, approval boundary, or owner preference, or savings below 155 tokens.
+- **Method:** compute token counts and review the same fixed route checklist against control and candidate. This is an offline paired check, not a live A/B test. If it passes, compare real setup-token telemetry after use before calling the saving verified.
+- **Offline result:** candidate v1 failed review because it hid stop and ownership cues. Candidate v2 passed the stated checks: 307 fewer route-table tokens (19.9%), 38 of 38 destination cells identical, all text outside the route table identical, and 12 of 12 critical cues present. Approved candidate v3 changes only the 38 route labels. On the raw CRLF file with `o200k_base`, `CLAUDE.md` fell from 2,507 to 2,304 tokens, a reduction of 203. Caveman's savings ledger reports 203 fewer config tokens per turn with low confidence because the file changed again after the first fix was recorded. This file count does not prove lower real session usage. The latest Cave Score is 75/100, compared with 76/100 before; the detailed report shows the setup total at 3,182 tokens and the dead-load penalty at 11, up from 10, while the same 878 skill tokens remain. The score movement cannot be attributed solely to this route edit. Its route experiment is insufficient so far: 1 off session, below the 5 per arm minimum. Runtime savings remain unverified.
+
+### Long context checkpoint test, active 2026-12-10
+
+- **Exploratory signal:** the existing seven day `tokens.py` reading showed 8 chats, median 232,154 input-context tokens per call, 76.9% of calls above the 200,000 working target, and median 11,499,807 input-context tokens per chat. This reading suggested the test; it is not a result.
+- **Hypothesis:** making the existing 200,000 warning require a state checkpoint and compaction before the next task step will reduce median input context per chat by at least 10%.
+- **Control:** current `tokens.py hook` message. Record a fresh baseline after this plan and before the treatment.
+- **Treatment:** change only the hook message. At the first warning, save current task state to its file and compact with a focus on the task before continuing. Start a fresh chat for a different job.
+- **Primary measure:** median input context per chat over seven days, using `python tokens.py --log`.
+- **Win:** at least 8 chats, median per chat at least 10% below the fresh baseline, median per call below 200,000, and task checks pass without rework.
+- **Kill condition:** a failed task check, new rework, missed safety or owner approval, or no 10% reduction in median per chat. Revert the hook wording if any occurs.
+- **Read:** calendar `token-review` on 2026-12-16. If fewer than 8 chats exist, record the sample as insufficient and read again at the next weekly review. Repeat a winning week before keeping the change as a permanent rule.
+- **Method caveat:** this is a prospective before and after check, not a randomized A/B test. The first 2026-12-10 reading was exploratory and did not score task quality.
+- **Treatment start, 2026-12-10:** the approved hook wording is now active. A synthetic 232,000 token transcript triggered the checkpoint message, and `python tokens.py --selftest` passed. This verifies the hook path and message, not a reduction in real context use. Read the live result on 2026-12-16 after at least 8 chats.
+- **Second change, 2026-12-12 (owner: "Yes and whatever else Kem says"):** CLAUDE.md now also sends big reads to a subagent that returns only the answer, keeps a state file current per job, and asks the owner to type /compact at the warning instead of starting a new chat. The 2026-12-16 read therefore measures the hook wording and these rules together and cannot say which one moved the number. Baseline from the same reading: median 230,250 context tokens a call, 76% of tokens in calls above 200,000, session start p50 141,362, 9 chats (python tokens.py, 2026-12-12). Code comments and docstrings, measured the same day: 1,164,434 of 4,162,108 characters in 309 .py files (28%); moved out only as files are edited, not in bulk.
+
+### Skill listing test, 2026-12-10
+
+- **Hypothesis:** setting the 11 unused personal skills to `name-only` will remove their descriptions from this project's Claude context while keeping their slash names available.
+- **Control:** Winget Claude Code 2.1.332 in this project, before the overrides.
+- **Treatment:** the same executable with `skillOverrides` set to `name-only` for the 11 skills in `.claude/settings.local.json`.
+- **Primary measure:** local `/context` before and after, with the same project and model.
+- **Result:** estimated total context fell from 33k to 31.6k tokens, and Skills fell from 6.6k to 5.2k. All 11 target skills remained listed at under 20 tokens each. Project, plugin and built-in skill entries stayed the same.
+- **Caveat:** this checks the skill listing, not task quality on real prompts. A model prompt returned 401 because the saved OAuth login had expired and could not renew. The latest Cave Score remains 75/100; its dead-load estimate remains 878 tokens and Caveman reports one session since the fix. The savings ledger has not yet measured this change. Sign in again before measuring task quality or real Claude session savings.
+- **Launcher:** the initial PowerShell resolution was npm CLI 2.1.101. On 2026-12-10, the Winget install directory was moved to the start of the user PATH. New terminals should resolve 2.1.332; an already open terminal must be restarted to load the updated PATH.
+
+### Deferred route table check, 2026-12-10
+
+- **Hypothesis:** moving task-specific routes to a project skill will reduce always-loaded setup tokens while keeping every destination available when needed.
+- **Control:** project `CLAUDE.md` before the approved change, 2,304 `o200k_base` tokens. Its 38 route rows counted 1,033 tokens with original CRLF line endings.
+- **Treatment:** copied the complete route section byte for byte to `.claude/skills/wb8-navigation/SKILL.md`; replaced it in `CLAUDE.md` with the task-routing pointer. Safety and approval rules stayed inline.
+- **Primary measure:** `o200k_base` tokens in the removed route section, pointer, and new skill description.
+- **Offline result:** route section 1,033 tokens; pointer 18; skill description 20; estimated always-loaded reduction 995 tokens per message. `CLAUDE.md` is now 1,289 tokens, 1,015 below its previous 2,304. All 38 route rows were copied byte for byte. `git diff --check` passed.
+- **Caveat:** the 995 estimate is setup reduction. A task that loads the routing skill also loads its route table, so total task-context savings depend on how often that route is needed. No authenticated Claude task or task-quality comparison has run yet. Recheck local Cave Score and task routing after Claude sign-in.
+
+- **Post-edit Cave Score:** the latest `caveman learn report --json` returned 72/100 with 2,167 setup tokens, config tax 0, dumbzone 11, dead load 16, and subagent pressure 1. The prior score was 75/100 with 3,182 setup tokens. The absolute unused-skill estimate stayed at 878 tokens, which is 40.5% of the smaller setup and raised that component's penalty. The 121-session report does not yet reflect enough use of the new skill overrides. `caveman learn applied claude_md_weight:project` returned that the sink is not in the current plan, so no new ledger entry was created.
+
+- **Authenticated route smoke check, 2026-12-10:** Claude 2.1.332 reported signed in. A read-only `claude -p --permission-mode plan` prompt returned the weekly usage limit before producing an answer. No route answer or file change resulted. Claude reported reset at 2026-12-12 9 pm Asia/Jerusalem. Live routing remains unverified until after reset.
