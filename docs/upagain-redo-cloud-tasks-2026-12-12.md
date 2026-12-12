@@ -119,3 +119,4 @@ page_freeze: put to the owner, not made.
   still the owner's Gmail while the page shows hello@upagaindogs.com: not changed, not part of the yes.
 - Third review: not yet possible ("You can request a review again on 13 Dec 2026"). Calendar `up-again-merchant-center`,
   due 2026-12-13.
+- Owner "change", 2026-12-12 about 20:15 UTC: Merchant Center customer service email changed from the owner's Gmail to hello@upagaindogs.com, saved and read back. Merchant Center now matches the page: name, address, phone, email.
