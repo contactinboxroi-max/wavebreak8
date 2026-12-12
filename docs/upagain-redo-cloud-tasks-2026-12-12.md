@@ -90,3 +90,23 @@ calendar `up-again-paid-search-decision`; nothing is built or spent without the 
 **New finding worth a decision:** the page is written for "dog stairs for older dogs" (70 searches a month). Buyers
 search "dog stairs for bed" and "dog steps for bed" (22,200 each). A title and heading change is a page change under
 page_freeze: put to the owner, not made.
+
+## Owner's answers, 2026-12-12 evening, and the draft
+- Owner: business name as registered "Wavebreak8", the unofficial name "Up Again"; phone +972584016667; "it can
+  show address"; reviews must stay ("Help me find a solution to 2 that still shows reviews"); "Hold on the paid
+  search test" (calendar `up-again-paid-search-decision` holds).
+- **Draft built, not live** (https://draft.upagaindogs.pages.dev, checked at 375 px; live page unchanged):
+  - Footer and policies Contact: "Up Again, a trading name of Wavebreak8", Hadudaim 26, Yokneam Hatzafon 2062625,
+    Israel (the address Merchant Center holds), phone, email. "Who we are" adds "trading as Wavebreak8" and the phone.
+  - Reviews kept: the score, the photo and the three quotes stay in the reviews section. The star score beside the
+    price is replaced by a link to them. The source is named: "994 ratings on Amazon, for a 4 step foam stair sold
+    there under another brand. We matched it to ours by how it is built (read 1 December 2026)." Each quote reads
+    "Amazon buyer, 5 stars". This reverses part of decision 1 of 2026-12-08 (names taken off), on the new evidence of
+    the second refusal; it also stops saying "these same steps", which the record (q-0170) holds only as a match by
+    build, not a certainty.
+- **Still to do after the yes:** publish (`bash cloudflare/upagain/deploy.sh main`); in Merchant Center, business name
+  shown to customers vs registered name, phone added, customer service link to the policies Contact; then request the
+  third review (allowed from 2026-12-13).
+- **Own reviews, the lasting answer:** Google Customer Reviews (free, inside Merchant Center) asks real buyers after
+  delivery and is the route to seller ratings Google accepts. Not set up: it needs an order and its opt-in on the thanks
+  page; proposed for after the first sale.
