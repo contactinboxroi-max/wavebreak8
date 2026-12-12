@@ -110,3 +110,12 @@ page_freeze: put to the owner, not made.
 - **Own reviews, the lasting answer:** Google Customer Reviews (free, inside Merchant Center) asks real buyers after
   delivery and is the route to seller ratings Google accepts. Not set up: it needs an order and its opt-in on the thanks
   page; proposed for after the first sale.
+
+## Done on the owner's "yes", 2026-12-12 about 20:10 UTC
+- Published live (`deploy.sh main`, deployment 23d0cfdf, IndexNow 200); upagaindogs.com page and policies read back
+  with the address, phone and "Amazon buyer, 5 stars".
+- Merchant Center 5918500434, Business info: phone +972 584016667 (Israel) saved and read back. Customer service URL
+  stays https://upagaindogs.pages.dev/policies (the claimed shop; it now carries the contact block). Email there is
+  still the owner's Gmail while the page shows hello@upagaindogs.com: not changed, not part of the yes.
+- Third review: not yet possible ("You can request a review again on 13 Dec 2026"). Calendar `up-again-merchant-center`,
+  due 2026-12-13.
