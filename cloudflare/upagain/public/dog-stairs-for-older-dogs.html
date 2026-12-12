@@ -342,10 +342,9 @@
     <!-- 2026-12-12, Google Shopping fix (refused for Misrepresentation 2026-12-11): no borrowed star score beside the price; the reviews stay below, each with its source named (docs/upagain-redo-cloud-tasks-2026-12-12.md) -->
     <p class="meta"><a href="#reviews">What Amazon buyers wrote about steps built like these</a></p>
     <p class="spec">4 steps &middot; 18 in to the top &middot; for beds up to about 23 in &middot; for small dogs up to 25 lb. <b>Taller bed or bigger dog?</b> Then these are not the right steps; a taller set or a ramp is. <a href="#ramp">Back or joint trouble? Read this first.</a></p>
-    <!-- funnel test: real dates instead of a range (the script below fills them in; this line shows without it), and the
-         Christmas line hides itself after December 14 (docs/upagain-orders.md: "After December 14 that line has to come off") -->
+    <!-- funnel test: real dates instead of a range (the script below fills them in; this line shows without it). The
+         Christmas line was taken off on 2026-12-12 (owner: "remove the christmas line") -->
     <p class="when" id="when">Arrives in 3 to 8 days, free.</p>
-    <p class="fine" id="xmas" style="text-align:center"><b>Order by December 14 for Christmas.</b></p>
 
     <div class="shotbox"><img class="shot" id="shot" src="img/steps-grey.webp" width="1000" height="1000" alt="The grey four step foam dog stairs"><span class="tag2" id="tag2" hidden>2 SETS</span></div>
     <div class="packs" id="buy" role="radiogroup" aria-label="Choose one or two sets">
@@ -595,11 +594,9 @@ if ('IntersectionObserver' in window) { const seen = new Set(), h1 = document.qu
     bar.classList.toggle('away', !past || seen.size > 0); });
   [document.getElementById('buy'), document.getElementById('pay'), h1].forEach(el => io.observe(el)); }
 else bar.classList.remove('away');
-// funnel test: when it arrives, as dates (3 to 8 days from today, the page's own range), and the Christmas line only
-// until December 14 (US Eastern), after which it hides itself.
+// funnel test: when it arrives, as dates (3 to 8 days from today, the page's own range).
 const day = n => new Date(Date.now() + n * 864e5).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
 document.getElementById('when').innerHTML = "Order today, it arrives in 3 to 8 days: between <b>" + day(3) + "</b> and <b>" + day(8) + "</b>. Free.";   // the days and the dates both (owner, 2026-12-08)
-if (Date.now() > Date.parse('2026-12-15T05:00:00Z')) document.getElementById('xmas').hidden = true;
 // GET THEM scrolls to the choices without writing #buy into the address, so a reopened or shared link starts at the
 // top (owner "Yes", 2026-12-06). Without script the plain #buy link still works.
 document.querySelector('.stick .get').addEventListener('click', e => {
@@ -674,7 +671,7 @@ SOURCES FOR EVERY FACT ON THIS PAGE
 - Rating 4.6 from 994 and the three quotes: that store's listing of the same steps, read 2026-12-01
   (research/findings/2026-12-01-q-0170.md and the photo search); the quotes are verbatim from its 5 star reviews.
   Shown as "from another store" (owner, 2026-12-08, option A).
-- Order by December 14 for Christmas: 3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23.
+- The Christmas order-by line (cut-off December 14): shown 2026-12-08 to 2026-12-12 (3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23); taken off 2026-12-12 (owner).
 - Not on this page on purpose: any health claim. The maker's size picture (img/maker-sizes.webp), taken out of the
   gallery 2026-12-04 (owner "1, 2"): it is labelled 4-Step but draws five standing levels, while every photo of the
   unit shows four. Its numbers stay in the fit table, from Petfairs' size guide and description.

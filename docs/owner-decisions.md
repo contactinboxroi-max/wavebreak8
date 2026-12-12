@@ -203,7 +203,7 @@ quickly until the kits unfreeze. Neither is measured; both were said to the owne
 pins). Meta is added by the owner's choice alongside Pinterest, not as the answer to a pin
 result. **Until the first post** the goal reads the calendar item `meta-first-post`; the Meta
 statistics gauge, the posting tool and the autonomy classes for the two new dials are built when
-the access key exists and can be tested. Playbook: `docs/marketing/meta.md`.
+the access key exists and can be tested. Playbook: `docs/marketing/meta-history.md`.
 **AMENDED A NINTH TIME 2026-09-28: DEAD PARTS SWAP TO A SAME-PHOTO BACKUP WITHOUT A PER-SWAP
 YES, AT A 12% FLOOR.** Asked "what should X be" (the lowest margin at which a dead part may swap
 to its backup without asking), the owner chose **12%**, the recommended option, over 15%, "only
@@ -347,7 +347,7 @@ source; AliExpress's best-sellers and the reseller shops 6 of 139 over three day
 2026-09-28; US-warehouse products 0 of 11, and eBay bars this account from listing US stock
 without its approval (that application stays on hold, as the owner decided 2026-09-26). 10 of the
 14 passes are car accessories, home items, or nail and beauty items. **UNCHANGED:** the $1.00
-floor, 40 checks a day, 5 cards a day, and every check in `docs/feedback-batch.md` step 3. The
+floor, 40 checks a day, 5 cards a day, and every check in `docs/feedback-batch-history.md` step 3. The
 calendar item `candidate-groups-readout` is settled early.
 **2026-09-29, later: TWO LIMIT FIXES (owner "Yes to both").** (1) A cancelled (void) NEW_LISTING
 card no longer uses one of the day's 5 slots (`tickets.py`): it never reaches eBay or the owner,
@@ -380,7 +380,7 @@ cards"; "No to idea 2").** Asked what gets past the bottleneck (1,451 impression
 across 29 listings in 28 days, 0 sales), the owner turned down cutting prices to break even and
 chose to test the ad rate. Shown first: the 12% vs 25% kit test found no clear lift, and the new
 singles at mostly 2% drew about 4 times the impressions per day of the kits at 12%. **The rule**
-(`docs/feedback-batch.md` step 3, `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`):
+(`docs/feedback-batch-history.md` step 3, `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`):
 for cards proposed 2026-09-30 to 2026-10-06, a pass that still makes $1.00 at 12% for the
 highest-tax buyer is in the test, and in-test cards alternate 12%, 2%, 12%; the rest go at 2%. The
 ad is set at publish and never changed inside a listing's first 28 days, so the 28-day life-cycle
@@ -459,7 +459,7 @@ little. A supplier option that is the same kind of product, the same count, abou
 color, finish or styling differs. Its card is marked "look-alike" and the owner message says so, so
 each one is the owner's call. Said before: the eBay sales behind a look-alike are for a slightly
 different item, so they are weaker evidence it will sell. Different items, counts, sizes, brands
-and missing parts still fail. Rule text: `docs/feedback-batch.md` step 3.
+and missing parts still fail. Rule text: `docs/feedback-batch-history.md` step 3.
 **2026-09-30: THE SEARCH ORDERS ITSELF BY RESULTS (owner "Yes set it up for tomorrow's run, but in
 a way that's adaptable so that if home cleaning and closet storage fails, it knows to pivot").**
 Proposed after a day of 4 passes in 227 checks, all 4 home cleaning and closet storage. The scout
@@ -469,7 +469,7 @@ in between, and the head start fades as a category is checked. It takes at most 
 one category before the next gets a turn, and when the list runs out it names the next 20
 categories by the same score to refill from. The list was refilled the same day from 24 cleaning
 and storage categories read 50 deep (1161 listings; 94 new products passed the sales and brand
-filters). No floor, check or rule changed. Rule text: `docs/feedback-batch.md` step 2.
+filters). No floor, check or rule changed. Rule text: `docs/feedback-batch-history.md` step 2.
 **2026-09-30: MORE PHOTOS, AND A SECOND COLOUR WHERE THE SUPPLIER SELLS IT (owner "yes to your
 suggestion").** Asked why new listings have one colour and only 2 photos, the owner chose the
 suggestion as shown: (1) **new listings carry 5 to 6 photos** from the next batch; `products.py`
@@ -692,7 +692,7 @@ That morning the batch read slow-delivery listings only (owner "Yes, run it now"
 (the peacock figurine), the slow rows in party, holiday and sign categories mostly branded or
 licensed copies, and only 4 slow rows in 960 everyday listings. The owner's test replaced it the
 same afternoon: slow rows first, then the rest; a product passes on the $1.00 floor and a delivery
-the shipping policy can promise. `docs/feedback-batch.md` step 2 and `scout.demand_items`.
+the shipping policy can promise. `docs/feedback-batch-history.md` step 2 and `scout.demand_items`.
 
 ## 2026-10-02: three kits leave the volume discount, an exception to the kits freeze (owner: "remove the three losing kits from the volume discount")
 
@@ -714,7 +714,7 @@ failures were brands or licences, and 0 of 82 US-warehouse options passed. Three
    party supply, so a category block alone missed them. Holiday decor 170090 and party supply 16086
    sink to `LOW_CATS` (1 pass in 82 checks, 40 failed as brands or licences).
 2. A US-warehouse option now ranks after profit, not before it (`rank`). Group A moves from first
-   to last in `docs/feedback-batch.md` step 2.
+   to last in `docs/feedback-batch-history.md` step 2.
 3. The categories the week's 24 passes came from join `FOCUS_CATS`: garden decor 20498, hair care
    11854, measuring tools 29523, winter sports 36259, sculptures and figurines 36025 (squeegees
    112579 and clothes hangers 116743 were already there).
@@ -853,7 +853,7 @@ and the diary item `pinterest-standard-access-check` now say the same.
 ## 2026-10-03, evening: four fixes to the daily product batch (owner: "yes to all 4")
 Proposed after the shoe box card (6e326999) was judged on part of the supplier's pictures, then
 wrongly reversed at build, then rechecked and published. Shown first in plain words; each change is
-in `docs/feedback-batch.md` and the code it names.
+in `docs/feedback-batch-history.md` and the code it names.
 **1. Every supplier picture before a card.** `scout.py` now makes a second eye sheet,
 `product data/scout/eye/<key>_all.jpg`, with every picture in the supplier's gallery and its
 description, each labelled, and `confirm` refuses a card while any of them did not load.
@@ -900,7 +900,7 @@ price, and about 3 in 10 because AliExpress lacks the same item, count or size. 
 eBay seller predicted a pass beyond the two already in use (slow delivery, China sellers), so the
 proposal was a new place to look. Of four suggestions, the owner said yes to the first: **last
 year's Christmas sellers from Terapeak, read first in the daily batch until 2026-12-05**, through
-every existing check and the $1.00 floor (`docs/feedback-batch.md` step 2). The daily list only
+every existing check and the $1.00 floor (`docs/feedback-batch-history.md` step 2). The daily list only
 sees the last 30 days of sales, so it misses products that sell mainly in November and December.
 Built the same day: `sold_scout.py` reads a past window (`--from`, `--to`) and files its listings
 as candidates (`--candidates`); `scout.py daily` reads that file before the list. Terapeak reads
@@ -953,7 +953,7 @@ supplier of 12 days or fewer (`docs/delivery.md`), so 13 and 14 days still land 
 Asked again, the owner chose 12. **The rule, a preference and never a check:** the faster freight
 option is taken when it still nets the $1.00 floor, an option on Expedited ranks ahead of a slower
 one after the photo evidence, and when more than 5 pass in a day the Expedited ones become cards
-first (`docs/feedback-batch.md` step 3; `scout.delivery`, `scout.add_freight`, `scout.rank`). The
+first (`docs/feedback-batch-history.md` step 3; `scout.delivery`, `scout.add_freight`, `scout.rank`). The
 profit floor is unchanged. Of the 31 passes logged to that night, 15 had suppliers of 12 days or
 fewer, 10 of 13 or 14, and 6 of 15 or more.
 
@@ -1004,7 +1004,7 @@ exists, Pinterest once approved; samples, TikTok, YouTube Shorts and a website b
 owner said yes to favouring products whose supplier has a clip. **The rule, a preference and
 never a check:** `scout.rank` puts an option with a supplier clip after the delivery promise and
 before profit, and when more than 5 pass in a day, after the Expedited ones, those with a clip
-become cards first (`docs/feedback-batch.md` step 3). A clip is checked by eye at confirm before
+become cards first (`docs/feedback-batch-history.md` step 3). A clip is checked by eye at confirm before
 the product file says it shows what ships. The profit floor and every check are unchanged.
 
 
@@ -1016,7 +1016,7 @@ FULFILMENT dial (tracking uploaded as soon as the supplier issues it, no yes per
 batch: the owner keeps the one daily yes on new-listing cards. **The daily search:** it no longer
 stops because the best-seller list ran out. It refills the list from the next best-scoring
 categories by itself and goes on until the day has 5 cards (cards confirmed earlier that day
-count) or eBay's reads run down to the 80-read reserve (`scout.py`, `docs/feedback-batch.md`).
+count) or eBay's reads run down to the 80-read reserve (`scout.py`, `docs/feedback-batch-history.md`).
 The profit floor and every check are unchanged.
 
 ## 2026-10-05: the travel underwear bag joins the posting topics, with a Reel (owner: "Yes 1 and 2")
@@ -1027,7 +1027,7 @@ offers: **1.** build its branded mascot video from those seconds and attach it t
 the owner watches it (`docs/video.md`; jobs `bag_yellow` for eBay, `bag_yellow_full` for
 Instagram); **2.** add the bag to the Facebook and Instagram posting topics, beside the home
 products (rule 7) and the bracelets (rule 7b), so its Reel and carousels can be posted
-(`docs/marketing/meta.md` rule 7d). The Instagram bio still says "home, car and outdoors";
+(`docs/marketing/meta-history.md` rule 7d). The Instagram bio still says "home, car and outdoors";
 changing it stays the owner's.
 
 ## 2026-10-07: a 2-day delivery buffer, and Claude fixes titles itself (owner: "Up to 11 days (2 spare)", "Yes, fix titles yourself")
@@ -1036,7 +1036,7 @@ Asked to set the shipping rule straight after the owner kept three 12-day listin
 listing goes on Expedited when the supplier's own maximum days + 2 days to buy + 2 spare days fit
 inside the latest date eBay shows on Expedited (15 days, read 2026-10-07), so suppliers of up to
 11 days; slower ones go on Standard (30 days). The spare days were 3 (`shipping_policy_apply.py`
-MARGIN, `docs/feedback-batch.md` step 3). The curtain lights, remote organizer and fuse kit
+MARGIN, `docs/feedback-batch-history.md` step 3). The curtain lights, remote organizer and fuse kit
 (11 days) now fit the rule, so their exception notes are gone. The steering wheel cover, peacock
 figurine and black braided bracelet (12 days, 1 spare day) stay on Expedited as the owner's
 earlier "no move to standard", recorded on each product file; the emotional support turtle stays
@@ -1056,7 +1056,7 @@ The owner said yes to both offers: **1.** the gap brush, meatball spoon set and 
 the posting topics as carousels; **2.** the cap carrier joins with carousels and a short Reel
 (jobs `cap_black` for the eBay listing, `cap_black_full` for Instagram), sent to the owner to
 watch first; the owner's yes after watching is also the yes to attach it to the listing (MEDIA
-dial). `docs/marketing/meta.md` rule 7e. The car plastic restorer stays out of the topics.
+dial). `docs/marketing/meta-history.md` rule 7e. The car plastic restorer stays out of the topics.
 **Amended the same day (owner: "It's a photo showcase. It's not a video"):** the cap carrier Reel
 was cut from a still shot of the case and the supplier's size drawing, so it was a photo
 showcase, which the 2026-10-01 rule forbids. Both Reels and their jobs are deleted, the cap
@@ -1104,7 +1104,7 @@ for the owner's computer (desktop queue `terapeak-christmas-2025-gifts`). Claude
 Standard shows buyers up to 29 days, so a slow product sold after about 2026-11-26 may not arrive by Christmas. The owner said
 yes to passing Christmas products only on Expedited (up to 15 days) from 2026-11-20. **Read as:** a product from last year's
 Christmas sellers file passes only when its supplier fits Expedited; products from the best-seller list are unchanged, since
-the search cannot tell which of them would be bought as gifts. `docs/feedback-batch.md` step 3 (Delivery); `scout.py`
+the search cannot tell which of them would be bought as gifts. `docs/feedback-batch-history.md` step 3 (Delivery); `scout.py`
 `CHRISTMAS_FAST_FROM` and `fast_only`, with three self-test checks.
 
 ## 2026-10-12: the Canada read moves to 2026-11-27, with its pass rule set first (owner: "Yes, set that rule for Canada but for a november 27")
@@ -1122,7 +1122,7 @@ showings, 254 views, 2 sales). The owner said yes to all six decisions:
    `t2-sold-groups-first-2026-10` (balaclava, ski mask, manicure, pedicure and nail rows checked first, read 2026-11-10),
    `t3-day28-fix-copy-twin-2026-10` (a listing's first fix copies the identical listing that sells: $0.50 under it, or its
    search words in the title, read 2026-11-15) and `t4-watcher-offers-2026-10` (one-time offers to a single's watchers,
-   the owner sends by hand; offer 1 is the balaclava's of 2026-10-12, read 2026-11-15). `docs/feedback-batch.md` step 2;
+   the owner sends by hand; offer 1 is the balaclava's of 2026-10-12, read 2026-11-15). `docs/feedback-batch-history.md` step 2;
    calendar `t4-offer1-read`, `t3-first-fixes`, `t1-early-check`, `t3-stop-check`.
 2. **If 12% wins the 2026-10-13 ad read:** new cards at 12% wherever they still net $1.00, else 2%; charter
    `limits.new_product_default_ad` from 0.02 to 0.12 (committed the same day, already approved); young singles that still net
@@ -1164,7 +1164,7 @@ yes to four things:
    tracked shipping on every kit." in their cross-link box: dive-light-kit 158124480574, kayak-deck-bag-kit
    158124606956 and scuba-mesh-gear-bag-kit 158125441569. Nothing was changed, because removing it breaks the kits
    freeze; the owner was asked to choose. `cross_links.py` still writes the same sentence into any new box.
-4. **New listings are written in a new order** (`_descriptionNote` in `_templates/product.json`, `docs/feedback-batch.md`
+4. **New listings are written in a new order** (`_descriptionNote` in `_templates/product.json`, `docs/feedback-batch-history.md`
    step 7): what the buyer gets first, in words they can picture; how it works with the number that matters; in the
    pack; before you buy; then the store line "Everything that ships is listed above. If a photo shows something that
    does not ship, we say so.", added only once every item a photo shows that does not ship is named. The value card's
@@ -1257,7 +1257,7 @@ social media adds a sale now and then before 2026-11-15, not an income; paid ads
    API cannot add the sticker). Pinterest restarts: the 4 bracelet pins approved 2026-10-04, which never went out (both
    scheduled runs failed to start), go through Metricool, then weekly pin batches for the season.
 2. Post what sells now: the funny face balaclava, the hood balaclava and the two nail tools published 2026-10-14 join the
-   topics (`docs/marketing/meta.md` rule 7f), and the daily carousels routine gives each day's first empty slot to an
+   topics (`docs/marketing/meta-history.md` rule 7f), and the daily carousels routine gives each day's first empty slot to an
    in-season product (rule 7f, the curtain lights or a bracelet).
 3. Reels first: Claude makes new Reel cuts with new openings from the clips that show what ships, the owner watches each,
    and approved Reels are scheduled into slots ahead; the carousel routine fills only slots still empty. The approved
@@ -1288,7 +1288,7 @@ wheel cover, both from suppliers with 0 reviews; 15 of 57 live suppliers had 0),
 the second: no card for a product whose supplier pictures are all computer-made, with no real photo
 or video of the item, because nothing then shows what ships (the 27 inch cat ball, skipped that day,
 was the case; about 4 of 549 eye-check rejections were of this kind). The owner said "yes 8b".
-Charter: the NEW_LISTING dial's text carries the rule; `docs/feedback-batch.md` step 3 points to it.
+Charter: the NEW_LISTING dial's text carries the rule; `docs/feedback-batch-history.md` step 3 points to it.
 It is an eye check, so no code changed.
 
 ## 2026-10-18: what track record lets Claude suggest moving an action to auto (owner: "yes 10")
@@ -1312,7 +1312,7 @@ Carousels for the slots 2026-10-19 15:00 to 2026-10-25 20:00 UTC alternate the u
 who..." opening against a cover title and first caption sentence naming one kind of buyer the
 product's record supports. Read 2026-10-29 by Instagram reach per post at 72 hours: an arm leads
 only at 1.5 times the other's median with 5 or more posts each. Test `meta-named-buyer-2026-10`
-(`product data/brand_ab.json`), rule 7g of `docs/marketing/meta.md`, calendar
+(`product data/brand_ab.json`), rule 7g of `docs/marketing/meta-history.md`, calendar
 `meta-named-buyer-readout`; the daily carousels routine's prompt points to rule 7g.
 
 ## 2026-10-19: a brand name in the supplier's spec stops being a reason on its own (owner: "Yes 3")
@@ -1337,7 +1337,7 @@ makers of goods, and a whole-word `twitch` would skip legitimate fishing rows ("
 It costs reads, because these products used to be dropped before the expensive checks. Read back
 2026-11-02 on calendar `reason-codes-readout`, which carries the stop rule: back to a blanket fail if
 the eye then fails more than half of what got through as `[brand]`, or if 20 or more get through and
-not one passes. `docs/feedback-batch.md` step 3 and its 2026-10-19 entry carry the rule.
+not one passes. `docs/feedback-batch-history.md` step 3 and its 2026-10-19 entry carry the rule.
 The owner then asked whether the products already rejected that way would be looked at again. They
 would not: a logged product is never re-checked. Owner "Yes check them first": the 152 that failed
 on the brand name alone, and whose name the new rule does not stop, go to the front of the daily run
@@ -1386,7 +1386,7 @@ should not carry a number no code reads (`docs/goal-driven-design.md` section 8)
 `amazon-first-sale`: the owner decides Amazon on 2026-11-15 "with goal 3's progress at 2026-11-15 in
 hand" rather than "its result", which would no longer exist by then.
 `scorecard.py` and `goals.py` both read the date off the charter, so no code changed. The two copies
-of the old number in `docs/feedback-batch.md` were updated; the ones in `docs/goal-driven-design.md`
+of the old number in `docs/feedback-batch-history.md` were updated; the ones in `docs/goal-driven-design.md`
 were left, because there they describe the state BEFORE the charter existed and are history, not a
 live fact.
 
@@ -1405,7 +1405,7 @@ the 4 photos it flagged (the drill gauge, the o-ring box and the tool roll, whos
 fooled it). **Checked by eye instead, all 61 on one sheet:** only `vintage-oval-watch-gold`, published
 that morning, has a photograph padded with bars. Every other first photo is a product shot on a plain
 or real background, which is right.
-**So what the yes does:** (1) one line in `docs/feedback-batch.md` step 7, for photos composed from
+**So what the yes does:** (1) one line in `docs/feedback-batch-history.md` step 7, for photos composed from
 2026-10-28: never a photograph padded with bars; crop to the square around the product or use a
 product shot on a plain background. No automatic check, since both detectors failed. (2) Nothing: none
 of the 7 has the fault, so their planned fix and T3's comparison group stay exactly as registered.
@@ -1465,7 +1465,7 @@ log's 1,852 priced lines gave about $30 of profit a sale found per 100 checked a
 about $20 at $10 to $15, on 12 passes. At about $7 a sale instead of about $5, $250 a month needs
 about 36 sales instead of 50, which helps and does not close the gap. **The change:** the list's rows
 at $25 to $50 (price plus shipping) are checked first, everything else after in its old order
-(`scout.PRICE_FIRST`, `docs/feedback-batch.md` step 2). The $3 floor and every check are unchanged;
+(`scout.PRICE_FIRST`, `docs/feedback-batch-history.md` step 2). The $3 floor and every check are unchanged;
 the re-check and Christmas files still go before the list. Read on 2026-11-02 (calendar
 `price-first-readout`), back to the old order if those rows pass under 1 in 40.
 
@@ -1600,7 +1600,7 @@ shown with their numbers; the owner said yes to all seven and to drafts of feedb
 6. **One of the 3 daily posts is an Etsy design.** `meta_post.py` posts an `etsy-<slug>` design with its
    Etsy pictures, price and link; `social_sync.py` counts live designs as live, so the daily sync does not
    drop them. Posts 104 to 113 at 01:00 UTC, 2026-10-25 to 2026-11-03; the carousel routine keeps them and
-   fills the 01:00 slot with an Etsy design from then on (meta.md rule 7h). Charter goal 7 counts clicks to
+   fills the 01:00 slot with an Etsy design from then on (meta-history.md rule 7h). Charter goal 7 counts clicks to
    eBay and Etsy listings.
 7. **Etsy sells to the last day.** Hanukkah 2026 runs from the evening of 2026-12-04; calendar
    `etsy-hanukkah-print-tonight-2026-11-30` and `etsy-last-minute-2026-12-08` (the second is a proposal,
@@ -1646,7 +1646,7 @@ record only, in three voices (Jessica, Liam, Matilda). The last line ran about 6
 shortening offered with the script), pauses over 0.3 s are cut to 0.3 s, and the end card holds until
 the voice ends. Characters sent: 879 (708 first, 171 for the shorter last line). Built before any voiced
 post: `meta_post.py` sets Meta's AI info label (`is_ai_generated`) on both posts of a voiced Reel and
-stops if Instagram reads it back unlabelled (docs/marketing/meta.md rule 7i).
+stops if Instagram reads it back unlabelled (docs/marketing/meta-history.md rule 7i).
 After watching, the owner chose **Liam** ("I like Liam for this one"): `bag_yellow_voice_liam` is kept,
 the Jessica and Matilda cuts are removed (in git history). Nothing is scheduled: the key's account read
 free, which has no commercial licence, so a paid plan comes first.
@@ -1744,7 +1744,7 @@ Not proposed: rewarded reviews, invented urgency, a promise sooner than eBay's d
 page (new channels wait for 2026-11-15).
 **Later the same day (owner: "Yes wording", "Done items 1 to 3"):** the two post claims are on
 (`meta_post.CLAIMS_APPROVED`; captions ask for them with tokens filled at send time, rule 7k in
-`docs/marketing/meta.md`). The owner sent the steering wheel buyer's feedback ask (recorded), set the
+`docs/marketing/meta-history.md`). The owner sent the steering wheel buyer's feedback ask (recorded), set the
 5 Instagram bio links (Etsy captions now end "Link in bio: our Etsy shop."), and made policy 430167209022
 "WB8 Intl Expedited 5d". Its test on the 14-day heart bracelet read a latest date 17 days out, one day
 short of that supplier's 18, so the bracelet went straight back to Standard (`docs/delivery.md`). It fits
@@ -1807,7 +1807,7 @@ Visibility fix at day 28 (shown 17 times, 0 views, not in the first 200 of 7,615
 `title_set.py` now also sets a listing with options (a groupKey): the inventory_item_group's title, PUT back whole and read back, as `description_apply.py` does for descriptions. Read back on the live listing by GetItem, verify.py IN SYNC. The turtle's first fix was its title of the same day (card 61fb79fc), already recorded.
 
 ## 2026-11-01: the gift page video may post as a Reel (owner: "Yes, allow it")
-One exception to `docs/marketing/meta.md` rule 1 ("never a slideshow of marketing cards"):
+One exception to `docs/marketing/meta-history.md` rule 1 ("never a slideshow of marketing cards"):
 `reels/brag-output/brag.mp4`, the 21 s gift page video, built from real photos only (our product
 photos and three supplier buyer photos, each labelled), with motion but no footage of a product
 moving. None of the five gifts has a supplier clip that shows only what ships. The exception covers
@@ -1952,7 +1952,7 @@ After the photo sort moved to Jev, the owner approved all four further uses:
 ## 2026-11-03: post 152 stays up as posted (owner: "leave it up")
 The gift page Reel (post 152) went out with words under Instagram's caption and off the sides; the
 owner found them hard to read. The renderer and the five queued drafts were fixed and re-rendered
-(`docs/marketing/meta.md` rule 4b), but a live Reel's video cannot be swapped, so the choice was keep
+(`docs/marketing/meta-history.md` rule 4b), but a live Reel's video cannot be swapped, so the choice was keep
 or delete and repost. The owner keeps it: no repost, its views stay. `reels/brag-output/brag.mp4` is
 now the fixed cut, for any later use.
 
@@ -2244,14 +2244,14 @@ most views show the real product in hands, and a real one would need a sample. T
 2. A scene in a post or ad is either copied or made with code or generative AI. Read by Claude as: "copied" means a scene
    idea or layout taken from a video that worked (a hand opening a pendant, a charm game), or the supplier's own photos and
    footage of exactly what ships; never another seller's or creator's actual video or photo reposted (their copyright, and
-   Instagram keeps accounts that mostly repost others' content out of recommendations, `docs/marketing/meta.md` rule 7).
+   Instagram keeps accounts that mostly repost others' content out of recommendations, `docs/marketing/meta-history.md` rule 7).
    The charter's limits on AI-made products still bind (goal 7): it looks like the real product at a glance, printed words
    come only from the real photo, it ends on the real photo, and the AI label is on.
 3. Yes to a no-pitch Reel test after the 2026-11-09 named buyer test: the video's ending with and without the price line
    and sales end card, captions unchanged. Calendar `reels-no-pitch-test` (2026-11-16).
 4. Then (owner "run both", asked "Why not start the test now?"): the no-pitch test starts with the 2026-11-09 cuts,
    together with the named buyer test. Every Reel carries one opening arm and one ending arm, rotated so each test has
-   half the Reels each way. The one exception to `docs/marketing/meta.md` rule 3 (one test per post). Risk told: if
+   half the Reels each way. The one exception to `docs/marketing/meta-history.md` rule 3 (one test per post). Risk told: if
    openings and endings affect each other the reads blur; small, since most viewers leave at 3.2 to 4.6 seconds.
 
 ## 2026-11-08: the 20mm band published, the hand grip dropped, the band kept on Expedited 5d (owner: "Band only", then "Keep it")
@@ -3867,7 +3867,7 @@ What that settled, and what changed:
    then SOCIAL_POST and goal 7 stand as they were (1 post a day, Wavebreak8 only). Highlights and Stories: asked
    for "if you can"; what the key can and cannot do there is part of the research.
 4. **The brand account cannot be posted to or read from the cloud yet.** It needs the owner's one-time Meta key
-   steps (given in chat, docs/marketing/meta.md has the first key's record). Not done yet.
+   steps (given in chat, docs/marketing/meta-history.md has the first key's record). Not done yet.
 
 - **Nothing on the live store or the two pages changed.** Calendar: `organic-only-plan`.
 - **To undo:** `git revert` this commit puts both dials back. It does not switch any ad on.
@@ -6475,7 +6475,7 @@ Reels so far went to Instagram only.
   Facebook failure (the Instagram post stands).
 - **Corrected the same day:** the first version kept AI-made films off Facebook unless the caption said "AI", on Claude's
   claim that Facebook has no AI label switch. Wrong, and already known here: Facebook Page Reels take Meta's own AI label
-  (`is_ai_generated`, since June 2026, `docs/marketing/meta.md`; `meta_post.fb_reel` sends it). Now
+  (`is_ai_generated`, since June 2026, `docs/marketing/meta-history.md`; `meta_post.fb_reel` sends it). Now
   `brand_post.facebook_reel` sends it for AI-made films, and no written AI line is needed (owner, 2026-12-03: "I don't
   think we need the AI label written out on the video"). Meta's label stays on for every AI-made film on both.
 - **Known gap:** the films' last card says "Link in bio"; a Facebook Page has no bio, so on Facebook the ask points
@@ -6945,3 +6945,10 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   Google has not approved the listings by then, or sends fewer than 30 visits in the first 7 days after approval, the
   owner is asked once about one paid Google search test (about 300 visits, budget and stop line written first). Only
   asked, never started without the owner's yes; the no paid ads rule stands until then.
+
+## 2026-12-12, evening: paid search held, the Christmas line taken off (owner: "hold paid search", "remove the christmas line")
+- **Paid search:** the 2026-12-14 decision point is held. No paid Google search test is built, asked about or paid for
+  until the owner lifts the hold. The written plan (words, click prices, $300 cap, stop and win lines) stays in
+  `docs/upagain-redo-cloud-tasks-2026-12-12.md` section 2. Calendar `up-again-paid-search-decision` reads HELD.
+- **Christmas line:** "Order by December 14 for Christmas." and the script that would have hidden it on December 15
+  were taken off the live Up Again page and published the same evening (`deploy.sh main`); the calendar check reads it gone.

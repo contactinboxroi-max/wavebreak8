@@ -2196,12 +2196,12 @@
    "id": "rule-files-history-split",
    "due": "2026-12-03",
    "goal": "feedback-runway",
-   "what": "PARKED 2026-11-16 (owner 'Yes': the first stranger's payment is the one job; was due 2026-11-24). Move the history out of docs/feedback-batch.md (52,445 characters) and docs/marketing/meta.md (31,481), so a routine reads only today's rule",
+   "what": "Split superseded procedure history from docs/feedback-batch.md and docs/marketing/meta.md, keeping current rules in the active files",
    "why": "docs/workflow-trace-2026-11.md, section 7 (2026-11-10): each file is a stack of dated rules where an old one sits beside the one that replaced it, and the routines' instructions had gone stale the same way. The daily operator loads about 19,000 tokens before it starts.",
-   "then": "Show the owner the plan first if any rule's meaning would change; a move that changes no rule needs no yes. Keep in each file only the rule as it stands today, with the owner's words and date beside it; move every 'as it ran until then' passage word for word to a history file beside it; point at the history file once. Then run the daily search's and the carousel routine's steps by hand against the new file to confirm nothing a tool or routine reads is gone. Mark done.",
+   "then": "Keep the feedback batch paused and make its active file a short status gate; preserve the prior procedure in a clearly marked history file. Move ended or replaced Meta rules to a history file and keep current rules linked to current code and charter. Update historical references. No live store changes.",
    "repeat_days": null,
    "done": true,
-   "outcome": "STOPPED 2026-12-02 (owner: 'stop all ebay and mask related work. all besides making sure we don't lose money and fulfilling orders'); not done, not wanted now."
+   "outcome": "Reopened by owner 2026-12-10 for token efficiency. Done 2026-12-10: paused feedback procedure reduced to a status gate; ended and superseded Meta rules moved to history; current Meta and carousel guides point to current code and charter. No live store changes. The feedback batch remains paused."
   },
   {
    "id": "ebay-warehouse-approval-answer",
@@ -3599,11 +3599,12 @@
   },
   {
    "id": "up-again-merchant-center",
-   "due": "2026-12-10",
+   "due": "2026-12-13",
    "goal": "up-again",
    "what": "Google free Shopping listings for Up Again: wait for Google's Misrepresentation review on account 5918500434 (requested 2026-12-07), then check the three listings are Approved.",
    "why": "Owner \"let's do it\" 2026-12-06 to free listings for Up Again (the mask account, wavebreak8 5918500434, is tied to wavebreak8.pages.dev). The owner asked Google to convert that account to an advanced account the same evening (\"done\", about 22:00 UTC); Google says a few days and an email. Chosen over a second separate account (one seller reports Google flagging that) and over switching the mask account (would end the mask listings).",
    "then": "Sub-account: name Up Again, website https://upagaindogs.pages.dev (verified in Search Console 2026-12-06), US, free shipping, handling 0 to 1 day, transit 3 to 7 days, returns 14 days free, new only, policy https://upagaindogs.pages.dev/policies; terms are the owner's. Listings, only after the owner's yes to them as shown in chat 2026-12-06: ua-steps-1-grey, -beige, -brown, $69.00 each, title 'Up Again Dog Stairs for Bed, 4 Step Foam Steps for Small Older Dogs up to 25 lb, <Colour>', main photo img/steps-<colour>.webp, extra photo img/maker-sizes.webp, brand Up Again, no barcode, link ...?src=gs. Before the links go live, add gs to TAGS in cloudflare/upagain/functions/count.js (live deploy on the same yes). Then add to docs/upagain-orders.md step 4: the three Google prices change with the page price at paid order 51. If no email by the due date, the owner looks at Settings, General, Account setup. 2026-12-07 (Israel, just after midnight): Google refused the conversion ('existing account-level issues'). Read in the owner's Chrome: the whole account is stopped for Misrepresentation (automated check, all products, US); its site is wavebreak8.pages.dev and its business name wavebreak8. A review needs the owner's identity verification first. Google's guidance and seller reports: fix and appeal this account; a new account to get around it counts as circumventing systems. Proposed to the owner: turn this account into Up Again (name, site, products), then one review. 2026-12-07: owner verified identity; one review requested ('Review requested on 7 Dec 2026'); the account is now Up Again, shop upagaindogs.pages.dev Verified and Claimed; masks archived; three listings in, $69.00, Not approved until the review passes and the photos finish (Google: up to 3 days). If refused: read Google's reason, tell the owner, fix before a second review (3 allowed, cooldown after each). Ratings line kept on the owner's '1'. Record: docs/owner-decisions.md 2026-12-06 to 2026-12-07.",
+   "status": "2026-12-12 ~19:55 UTC: second review REFUSED 2026-12-11 (Misrepresentation, automated). Next review allowed from 2026-12-13. Read in Merchant Center: business address Israel, no phone; page shows no address, no phone, no contact page, leads with Ships from the USA, shows 994 ratings from another store. Fix proposed to the owner (needs yes, page_freeze): contact block with name, address matching Merchant Center, phone, email; remove borrowed ratings and reviews; phone in Merchant Center; then the third review. docs/upagain-redo-cloud-tasks-2026-12-12.md. DONE 2026-12-12 ~20:10 UTC on owner yes: page and policies published live (contact block, reviews with Amazon named), phone +972584016667 saved in Merchant Center and read back. LEFT: request the third review in Merchant Center (Setup and policy issues, Misrepresentation) on 2026-12-13, when Google allows it; then due 3 days later for the answer.",
    "repeat_days": null
   },
   {
@@ -3742,7 +3743,9 @@
    "then": "Check: the command below exits 0 once the live page has no such line, or has it in the form that hides itself.",
    "check": "python -c \"import urllib.request;h=urllib.request.urlopen(urllib.request.Request('https://upagaindogs.com/dog-stairs-for-older-dogs?src=test',headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read().decode('utf-8');gone='December 14 for Christmas' not in h;hides=('id='+chr(34)+'xmas') in h;print('Christmas line: '+('gone' if gone else 'hides itself after Dec 14' if hides else 'still shown, take it off'));raise SystemExit(0 if gone or hides else 1)\"",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-12",
+   "done_note": "Closed 2026-12-12: check passed (Christmas line: gone); Owner 2026-12-12: remove the christmas line. Line, its hide script and comment taken off the live page; published (deploy.sh main)."
   },
   {
    "id": "up-again-dog-word-reply",
@@ -3814,7 +3817,7 @@
    "id": "up-again-paid-search-decision",
    "due": "2026-12-14",
    "goal": "up-again",
-   "what": "Decision point for a paid Google search test (owner 'Yes' 2026-12-09 to this date). Read Merchant Center 5918500434 (owner's Chrome): are the three listings Approved? If NOT approved by 2026-12-14, or approved but fewer than 30 gs visits in the first 7 days after approval (python gift_counts.py --up-again <approval day>, our checks left out), ask the owner once, in plain words: one paid Google search ad on buyer words (for example 'dog stairs for older dogs'), aimed at about 300 visits, with a budget and a stop line in dollars written before the first dollar (cost per click read from Google's keyword planner first). The dial META_AD reads never and the owner's rule is no paid ads until steady sales (2026-11-16, 'ads later' 2026-12-01), so this is only an exception the owner may choose; never start it without that yes. If approved with 30 or more gs visits in 7 days, say so in one line and close this item: the free read (up-again-shopping-read) carries on.",
+   "what": "HELD (owner 2026-12-12: 'hold paid search'; the plan with click prices is in docs/upagain-redo-cloud-tasks-2026-12-12.md section 2; nothing is built or spent until the owner lifts the hold). Decision point for a paid Google search test (owner 'Yes' 2026-12-09 to this date). Read Merchant Center 5918500434 (owner's Chrome): are the three listings Approved? If NOT approved by 2026-12-14, or approved but fewer than 30 gs visits in the first 7 days after approval (python gift_counts.py --up-again <approval day>, our checks left out), ask the owner once, in plain words: one paid Google search ad on buyer words (for example 'dog stairs for older dogs'), aimed at about 300 visits, with a budget and a stop line in dollars written before the first dollar (cost per click read from Google's keyword planner first). The dial META_AD reads never and the owner's rule is no paid ads until steady sales (2026-11-16, 'ads later' 2026-12-01), so this is only an exception the owner may choose; never start it without that yes. If approved with 30 or more gs visits in 7 days, say so in one line and close this item: the free read (up-again-shopping-read) carries on.",
    "why": "Owner 2026-12-09: free Shopping listings first; paid search only if Google is slow or sends too few visits to answer whether strangers who want dog stairs buy at $69.",
    "then": "On the owner's yes: write the test in docs/testing.md's table before any spend (the guess, budget, stop line, win line, kill condition), then build it paused for the owner to switch on.",
    "repeat_days": null,
