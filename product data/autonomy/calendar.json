@@ -3558,13 +3558,15 @@
   },
   {
    "id": "up-again-stories-refill",
-   "due": "2026-12-10",
+   "due": "2026-12-19",
    "goal": "up-again",
    "what": "Up Again's daily Story: the scheduled week (story-* lines in product data/reel_schedule.json) ends 2026-12-10. Add the next week from films already posted with no AI footage (reel_schedule.py add ... --not-ai --story).",
    "why": "Owner 2026-12-04: \"yes 4, now\" to one Story a day from films we already have.",
    "then": "Add 7 more story lines and commit; check brand_stories.json shows the week posted.",
    "repeat_days": 7,
-   "check": "python -c \"import json,datetime as d;e=json.load(open('product data/reel_schedule.json',encoding='utf-8'))['entries'];l=max(x['at'][:10] for x in e if x.get('brand')=='up-again' and x.get('kind')=='story');print('last Up Again story scheduled for',l);raise SystemExit(0 if d.date.fromisoformat(l)>=d.date.today()+d.timedelta(6) else 1)\""
+   "check": "python -c \"import json,datetime as d;e=json.load(open('product data/reel_schedule.json',encoding='utf-8'))['entries'];l=max(x['at'][:10] for x in e if x.get('brand')=='up-again' and x.get('kind')=='story');print('last Up Again story scheduled for',l);raise SystemExit(0 if d.date.fromisoformat(l)>=d.date.today()+d.timedelta(6) else 1)\"",
+   "last_read": "2026-12-12",
+   "outcome": "2026-12-12: check passed (last Up Again story scheduled for 2026-12-24); 7 Stories added 2026-12-18 to 12-24: 4 not-yet-storied no-AI films (lights-out-proud, still-jumps, stopped-asking, his-system), then 3 repeats (will-she-use, stubborn-dog, bed-fit). Only no-AI films; e-he-waits and climb-again are AI-made, left out."
   },
   {
    "id": "up-again-chatgpt-merchant-reply",
