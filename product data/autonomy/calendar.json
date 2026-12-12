@@ -3560,9 +3560,9 @@
   },
   {
    "id": "up-again-stories-refill",
-   "due": "2026-12-19",
+   "due": "2026-12-22",
    "goal": "up-again",
-   "what": "Up Again's daily Story: the scheduled week (story-* lines in product data/reel_schedule.json) ends 2026-12-10. Add the next week from films already posted with no AI footage (reel_schedule.py add ... --not-ai --story).",
+   "what": "Up Again's daily Story: the scheduled week (story-* lines in product data/reel_schedule.json) ends 2026-12-24. Add the next days from films already posted with no AI footage (reel_schedule.py add ... --not-ai --story).",
    "why": "Owner 2026-12-04: \"yes 4, now\" to one Story a day from films we already have.",
    "then": "Add 7 more story lines and commit; check brand_stories.json shows the week posted.",
    "repeat_days": 7,
