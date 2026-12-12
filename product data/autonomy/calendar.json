@@ -3776,7 +3776,7 @@
    "check": "python -c \"import os,sys;p='docs/upagain-real-video-search-2026-12-08.md';ok=os.path.exists(p);print('list written' if ok else 'not yet');sys.exit(0 if ok else 1)\"",
    "repeat_days": null,
    "done": false,
-   "status": "2026-12-12: the search was already done 2026-12-08 (docs/upagain-real-video-search-2026-12-08.md, committed d19cd4a0); shown to the owner 2026-12-12. Waiting for the owner to pick which creator(s) to ask and how. Nothing downloaded, nobody messaged. 2026-12-12: contact found for candidate 1 (Petsacular): the form at petsacular.com/contact/. A draft ask was shown to the owner; nothing sent."
+   "status": "2026-12-12: the search was already done 2026-12-08 (docs/upagain-real-video-search-2026-12-08.md, committed d19cd4a0); shown to the owner 2026-12-12. Waiting for the owner to pick which creator(s) to ask and how. Nothing downloaded, nobody messaged. 2026-12-12: contact found for candidate 1 (Petsacular): the form at petsacular.com/contact/. 2026-12-12 about 21:00 UTC, owner 'Yes': the ask was sent through that form (name Up Again, reply to hello@upagaindogs.com), asking to use the bedroom part (about 1:30 to 2:34) in Instagram, Facebook and YouTube Shorts posts with credit, and their price if they charge. Site answered 'Your message was securely received'. Reply check: up-again-petsacular-reply."
   },
   {
    "id": "up-again-links-straight-to-page",
@@ -3843,6 +3843,13 @@
    "repeat_days": 7,
    "done": false,
    "goal": "owner time"
+  },
+  {
+   "id": "up-again-petsacular-reply",
+   "due": "2026-12-19",
+   "goal": "up-again",
+   "what": "Look for Petsacular's answer to the 2026-12-12 ask (use of the bedroom clip, youtube.com/watch?v=8_AUElmaT_s, about 1:30 to 2:34): mail to hello@upagaindogs.com, reaching the owner's Gmail. If they say yes for free: tell the owner and ask before downloading. If they name a price: tell the owner the price; paying is the owner's. If no answer: tell the owner and ask whether to try candidate 2 (Heather Lynne Lifestyle, a near match) per docs/upagain-real-video-search-2026-12-08.md.",
+   "why": "Owner 'Yes' 2026-12-12 to sending the ask; decision 6 (real videos, not AI)."
   }
  ]
 }
