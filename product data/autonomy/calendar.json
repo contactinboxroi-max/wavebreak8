@@ -3774,7 +3774,8 @@
    "then": "Show the owner the list: the best two or three with their source and size, and who to ask. On a yes, ask for permission in the way the owner chooses; download only on a yes to that file.",
    "check": "python -c \"import os,sys;p='docs/upagain-real-video-search-2026-12-08.md';ok=os.path.exists(p);print('list written' if ok else 'not yet');sys.exit(0 if ok else 1)\"",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "status": "2026-12-12: the search was already done 2026-12-08 (docs/upagain-real-video-search-2026-12-08.md, committed d19cd4a0); shown to the owner 2026-12-12. Waiting for the owner to pick which creator(s) to ask and how. Nothing downloaded, nobody messaged."
   },
   {
    "id": "up-again-links-straight-to-page",
