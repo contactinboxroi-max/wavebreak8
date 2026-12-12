@@ -3712,7 +3712,8 @@
    "why": "Owner 'Yes' 2026-12-07 to starting on YouTube Shorts with buyer word titles. brand_post.py youtube_words, keys and category are per brand since 2026-12-07; Up Again had 0 films on YouTube and no channel.",
    "then": "After the first Short is out, the routine's youtube_due posts the rest at the charter's number a day where the keys are.",
    "check": "python -c \"import brand_post,os;from pathlib import Path;e=Path('.env').read_text(encoding='utf-8') if Path('.env').exists() else '';n=brand_post.yt_env('up-again');print([x for x in n if x+'=' not in e]);raise SystemExit(0 if all(x+'=' in e for x in n) else 1)\"",
-   "repeat_days": null
+   "repeat_days": null,
+   "status": "2026-12-12: steps 1 and 2 done. The channel already existed: the old mask channel (@OldManWinterCo, brand account 'Old Man Winter Co.') is now Up Again, @upagaindogs, same channel id UChycADbtSc5rgRM1ebW7BIA, 32 subscribers, 6 Shorts already on it. Claude ran youtube-auth for up-again in the owner's Chrome (owner: 'take care of 1, 2, 3 by yourself'); keys YOUTUBE_*_UP_AGAIN are in .env and a read of channels?mine=true returns Up Again. The old mask key (no suffix) is refused (invalid_grant) and points at the same channel. Left: step 3 (YouTube cuts, 'yt' in count.js TAGS) and step 4 (owner's yes to the first Short's words)."
   },
   {
    "id": "up-again-chatgpt-agent-live",
@@ -3775,7 +3776,7 @@
    "check": "python -c \"import os,sys;p='docs/upagain-real-video-search-2026-12-08.md';ok=os.path.exists(p);print('list written' if ok else 'not yet');sys.exit(0 if ok else 1)\"",
    "repeat_days": null,
    "done": false,
-   "status": "2026-12-12: the search was already done 2026-12-08 (docs/upagain-real-video-search-2026-12-08.md, committed d19cd4a0); shown to the owner 2026-12-12. Waiting for the owner to pick which creator(s) to ask and how. Nothing downloaded, nobody messaged."
+   "status": "2026-12-12: the search was already done 2026-12-08 (docs/upagain-real-video-search-2026-12-08.md, committed d19cd4a0); shown to the owner 2026-12-12. Waiting for the owner to pick which creator(s) to ask and how. Nothing downloaded, nobody messaged. 2026-12-12: contact found for candidate 1 (Petsacular): the form at petsacular.com/contact/. A draft ask was shown to the owner; nothing sent."
   },
   {
    "id": "up-again-links-straight-to-page",
@@ -3786,7 +3787,9 @@
    "then": "The check reads both website fields from Meta's API; the Learn more button cannot be read with this key, so ask the owner once whether it was changed too.",
    "check": "python -c \"import sys,brand_post as b;f=b.call('up-again','GET','1401813039692469',fields='website').get('website') or '';i=b.call('up-again','GET','17841470527645488',fields='website').get('website') or '';print('facebook:',f);print('instagram:',i);sys.exit(0 if 'dog-stairs-for-older-dogs' in f and 'dog-stairs-for-older-dogs' in i else 1)\"",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-12",
+   "done_note": "Closed 2026-12-12: check passed (instagram: https://upagaindogs.com/dog-stairs-for-older-dogs?src=ig); 2026-12-12 Claude in owner's Chrome and BlueStacks Instagram (owner: 'take care of 1, 2, 3 by yourself'): Facebook Page website and Learn more button now https://upagaindogs.com/dog-stairs-for-older-dogs?src=fb, both read back after save; @upagaindogs bio link now https://upagaindogs.com/dog-stairs-for-older-dogs?src=ig, read back on the profile. URL returns 200."
   },
   {
    "id": "up-again-page-trust-read",
