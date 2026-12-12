@@ -82,3 +82,13 @@ Method: `../../04_platforms/METHOD.md`.
     her-back 1,390 (current), bed-days 1,394 and his-chew 1,556 (books). None near the mask brand's ceiling of about
     2,200. Their skip rates are the three lowest of all 25 (25.7, 30.2, 28.4). Two of the three are book films; with
     four films an arm, that is not a finding.
+- 2026-12-12, the books test's late re-read (calendar up-again-books-test-24h; due at 24 hours on 2026-12-09, read 4
+  days late, about 20:15 UTC, python brand_post.py status --brand=up-again). Sends plus saves: books 4 (bed-days 2
+  shares and 2 saves, his-chew 0, things-she-tried 0, his-system 0), current 2 (her-back, 2 saves). Middle skip
+  rate: books 32.6% (28.6, 30.4, 34.8, 35.2), current 35.2% (25.7, 34.7, 35.7, 36.6). On these numbers the books
+  arm meets its win line (gained 3, reached 4, twice the current arm's 2, skip not worse). **It is not a win:** the
+  line was set for each film's first 24 hours and this read is at 4 days, after the window; all 4 of the books arm's
+  sends plus saves come from one film (bed-days). Counted as a lead to repeat (docs/testing.md step 7), not a rule.
+- 2026-12-12, the two films from the cloud runner (calendar up-again-verify-3-4): will-she-use and bed-fit read
+  is_ai_generated false from Meta, so no wrong AI label. Their skip rates, 48.6% and 51.5%, are worse than every
+  dog film posted since 2026-12-04 (28.6% to 36.6%).
