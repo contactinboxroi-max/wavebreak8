@@ -1,7 +1,6 @@
 # Up Again: what a "better film" means (written 2026-12-13, before any new film is made)
 
-**Status of the win line below: PROPOSED.** The owner confirms or changes it before any data comes in. Until he does,
-nothing here is a rule. Owner's request, 2026-12-13: "I want you to help me define what 'better films' mean and then I
+**Status of the win line below: CONFIRMED by the owner, 2026-12-13** ("I accept the two lines"). It is fixed before any data; a change is written here and dated before the first film posts. Owner's request, 2026-12-13: "I want you to help me define what 'better films' mean and then I
 want you to make them." The plan this file serves: `docs/better-films-plan-2026-12-13.md` (sections 1 and 3, task T1.1).
 
 **Said plainly first.** Nothing predicts views (`../../03_virality/METHOD.md`, "What this cannot do"). The checks below
@@ -50,25 +49,24 @@ Three things to know about those rows.
 - Every other Up Again film on record reached under 200 people and had 0 sends and 0 saves (`brand_posts.json`, the
   other 22 films).
 
-## Win line (PROPOSED, to be confirmed or changed by the owner before any data)
+## Win line (confirmed by the owner, 2026-12-13: "I accept the two lines")
 
-Written as counts, not a ratio, because a ratio flips on one view when reach is small. Reach is the number from the same
-read.
+Two separate lines for each film, both read at its own 24 hour read, and only when its reach is 100 or more (below that
+the film told us nothing, next section). Counts, not a ratio alone, because a ratio flips on one view when reach is small.
 
-- **One film wins** when, at its 24 hour read, its reach is 100 or more **and** it has at least 2 sends plus saves.
-  If its reach is 1,000 or more, it needs at least 10 sends plus saves.
-- **The job wins** if at least 2 of the 3 films win.
-- **Skip rate is read and written down for every film.** Offered to the owner as a second line, his to take or leave: a
-  film also has skip at 35% or under. The three drawn best films reached 25.7% to 30.5% on the table above, so the line
-  is reachable for a drawn film. No AI-labelled film has met it: of the seven AI-labelled films (`brand_posts.json`,
-  `ai_label` true), the five that reached 30 or more people skipped 38.8% to 62.3%, and the other two reached only 2 and 3
-  people (skip 50% and 100%, too few to read). The owner chooses whether it
-  counts as a second condition for a win, or stays a note.
+1. **Pushed:** skip rate of 31% or lower. Why 31%: of the 21 Up Again films that reached 100 or more people, the three
+   at 30.5% or lower reached over 1,000; every one of the other 18, at 31.5% or higher, stayed between 101 and 142
+   reached (`product data/brand_posts.json`, read 2026-12-13). That is 3 films against 18: a lead, not a rule. It says
+   skip rate is what lets a film reach strangers at all.
+2. **Passed on:** at least 2 sends plus saves **and** at least 0.5 per 100 people reached. That is 2 at 400 reached, 5 at
+   1,000 and 10 at 2,000. For scale: the current arm is 0.14 per 100 and bed-days, the best so far, 0.38 (table above).
 
-For scale, so the owner can judge the line before any data. Under it, her-back (2) and bed-days (4) would each have
-fallen short, since both reached over 1,000 and the line then asks for 10. A film with reach of 100 would need 2, about
-2 per 100, many times the current arm's 0.14 per 100. The line is deliberately hard, because a win should mean something;
-the owner may want it lower, and if so the change is written here before any film posts.
+**The job wins** if at least 2 of the 3 films are passed on. Pushed is reported on its own, as how many of the three,
+because a film that is pushed and not passed on is a different result from one that is neither.
+
+Link taps and profile visits per 1,000 views are written down for every film and do not decide a win: at about 2 link
+taps a week the numbers are too small to judge. If a stranger ever pays from a film's link, the owner is told that day,
+whatever these lines say.
 
 ## Told us nothing
 
@@ -111,7 +109,7 @@ section 3; only the lines this job touches are named here.
 | Guess | Judged on | Where it is already tracked |
 |---|---|---|
 | A drawn film built around one person who would send it, with one event and one reaction, earns more sends plus saves than the drawn films so far | sends plus saves per 100 reached at 24 hours, against the table above | new here, tested by this job |
-| A drawn film can meet 35% skip or under | skip rate at 24 hours | the three drawn best films did; AI films did not (the table above) |
+| A drawn film can reach 31% skip or lower, and then 0.5 sends plus saves per 100 | skip rate and sends plus saves per 100 at 24 hours | the three drawn best films reached skip 30.5% or lower; only bed-days came near 0.5 per 100 (the table above) |
 | The opening picture and the opening words | skip rate | `carried-over.md`, section 3, first two rows (open) |
 | Length | skip rate and average watch seconds | `carried-over.md`, section 3, length row; `evidence.md`, "Shapes lost", the 2026-12-02 and 2026-12-03 lines |
 | A chain of questions where one grows | average watch seconds against length | `carried-over.md`, section 3 |

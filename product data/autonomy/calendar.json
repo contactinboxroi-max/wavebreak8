@@ -3859,12 +3859,10 @@
    "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
    "then": "CP2 (better-films-cp2) waits for the owner's yes on the win line.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "python -I -c \"t=open('experts/brands/up-again/better-films.md',encoding='utf-8').read();[t.index(h) for h in ('Yardstick','Win line','Told us nothing','Gate','Read date')];assert chr(8212) not in t and chr(8211) not in t;d=open('docs/owner-decisions.md',encoding='utf-8').read();assert '2026-12-13: better films for Up Again' in d\"",
-   "claimed": {
-    "by": "better-films",
-    "at": "2026-12-13T10:11:40+00:00"
-   }
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: check passed"
   },
   {
    "id": "better-films-cp2",
