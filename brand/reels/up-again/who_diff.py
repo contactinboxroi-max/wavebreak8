@@ -6,7 +6,7 @@
 The story's reel script (reel_<story with underscores>.py) must export frame(t, version), sound() and LINE_BOX
 (x0, y0, x1, y1). FPS and DUR are read from the module when present; FPS falls back to studio.FPS and DUR to the
 module's END. The pre-encode frames are compared exactly outside the box and the waveforms exactly; the two mp4 files
-on disk (if both exist) are checked for equal length and a mean grey difference under 1 level outside the box.
+on disk (if both exist) are checked for equal length and a mean grey difference outside the box no larger than the encoder's own error (each mp4 against its own drawn frames, every 20th frame).
 Exit 0 when everything holds, 1 otherwise."""
 import importlib
 import sys
@@ -18,7 +18,6 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 
-MP4_LIMIT = 1.0     # mean absolute grey difference outside the box, in levels (of 255)
 
 
 def as_array(img):
@@ -72,6 +71,24 @@ def compare_mp4(pa, pb, box):
     return counts, fps, (total / pix if pix else 0.0)
 
 
+def encoder_error(mod, mp4, version, box, fps, dur):
+    """Mean absolute grey difference outside the box between an mp4 and the frames it was coded from (every 20th frame)."""
+    import cv2
+    x0, y0, x1, y1 = box
+    cap = cv2.VideoCapture(str(mp4))
+    total = pix = 0
+    for i in range(0, int(dur * fps), 20):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, i)
+        ok, f = cap.read()
+        if not ok:
+            continue
+        a = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)
+        b = cv2.cvtColor(np.asarray(mod.frame(i / fps, version))[:, :, :3], cv2.COLOR_RGB2GRAY)
+        s, n = grey_outside(box, a, b)
+        total, pix = total + s, pix + n
+    return total / pix if pix else 0.0
+
+
 def load(story):
     mod = importlib.import_module("reel_" + story.replace("-", "_"))
     import studio
@@ -119,9 +136,11 @@ def run(story):
     if counts[0] != counts[1] or rates[0] != rates[1]:
         print(f"FAIL mp4 length: frames {counts}, fps {rates}")
         return 1
-    if mean >= MP4_LIMIT:
-        print(f"FAIL mp4 mean grey difference outside the box is {mean:.3f} (limit {MP4_LIMIT})")
+    limit = max(encoder_error(mod, p, v, box, fps, dur) for p, v in ((pa, "owner"), (pb, "child")))
+    if mean > limit:
+        print(f"FAIL mp4 mean grey difference outside the box is {mean:.3f}, more than the encoder's own error {limit:.3f}")
         return 1
+    print(f"encoder's own error {limit:.3f}")
     print(f"mp4: {counts[0]} frames each, mean grey difference outside the box {mean:.3f}")
     return 0
 
