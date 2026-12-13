@@ -1,6 +1,6 @@
 # Who-film test for Up Again
 
-Status: Proposed, not yet confirmed by the owner.
+Status: Confirmed by the owner, 2026-12-13: the win line as written below ("Keep it", after being offered 5 points with 500 reached each and choosing to keep 10 points with 100 reached each), and the six films at one a day (owner: "Yes on the 6 films at 1 a day.", to the schedule table of 2026-12-13: day 1 2026-12-15 01:00 UTC takes-her-pillow owner, day 2 first-night-up child, day 3 wont-use-steps owner, day 4 takes-her-pillow child, day 5 first-night-up owner, day 6 2026-12-20 wont-use-steps child).
 
 Owner, 2026-12-13: "make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to."
 
