@@ -1,0 +1,14 @@
+# 3. Shots: air-mattress-year
+
+Every picture the cut uses. The rules: `experts/CONTEXT.md`, stage 3. Drawn in code in the shared look
+(brand/reels/up-again/ink.py, the dog from dog.py, her from ink.her_head and ink.arm, the motion from anim.py), no AI
+footage and no photo except the last.
+
+| Shot | File | Checked against | Seen |
+|---|---|---|---|
+| the drawn dog (dog.py, through ink.dog_shapes): lying at the bed's edge with his head down looking at her; walking up the steps; lying down beside her | brand/reels/up-again/reel_air_mattress_year.py | ../../product.md: small old dogs up to 25 lb; nothing medical; the brief: no jump, no fall, no limp | stills of 0.5, 1.5, 3.0, 3.6, 4.4, 5.2, 5.9 and 6.6 s read 2026-12-13: he lies at the bed's edge, head down, eyes on her; walks up four steps by himself and lies beside her; no jump, no fall, no limp; the same dog as her-back |
+| her (ink.her_head, ink.arm, in colour: skin, a sage sweater, black hair): on her back on an air mattress under an orange blanket, her arm up along him; in bed with her hands behind her head | brand/reels/up-again/reel_air_mattress_year.py | ../../audience.md line 37 (S8: "I slept on an air mattress right beside them"); line 38 (S10, a family taking turns on the pull-out couch) | same stills: awake, eyes up at him, smiling as she tucks the blanket over his back; in C she lies back, hands behind her head, eyes open, then smiling |
+| the drawn air mattress (a teal slab with air beams, a pillow) by the bed's near side, and his small orange blanket | brand/reels/up-again/reel_air_mattress_year.py | ../../sources.md P3.2 (owners sleep near the old dog); no product claim | same stills: it reads as a low teal air bed beside the bed; the orange blanket lies over her and, as her hand goes along him, over his back |
+| the drawn steps (ink.steps): standing by the bed in C, walked up | brand/reels/up-again/reel_air_mattress_year.py | cloudflare/upagain/public/dog-stairs-for-older-dogs.html read 2026-12-13: four steps, 18 inches to the top, beds up to about 23 in | stills of 4.4 to 6.6 s: 4 steps, grey with lighter ribs, the small brown tag on the bottom step; the mattress 3 in above the top step (21 in); no tilt |
+| the drawn bedroom and bed (ink.backdrop, ink.bed): a night window, a bed with navy covers, no picture on the wall | brand/reels/up-again/reel_air_mattress_year.py | the steps' sizes do not change with the room | the window and the bed read as a bedroom at night |
+| the ending: a buyer's own photo of the same 4 step unit, labelled "A buyer's own photo", then "Bed steps for small old dogs", "Link in bio" (reel_stubborn_dog.end_card), 2.2 s | cloudflare/upagain/public/img/buyer-bed-dogs.jpg | the live page's own caption for it (a real home photo of these steps, line 329); the same photo as ../her-back/ and ../bed-days/ | read in the check's sheet: the photo whole, the label above, "Link in bio" under it inside studio.SAFE |
