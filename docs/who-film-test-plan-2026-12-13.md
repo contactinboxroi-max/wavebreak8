@@ -373,3 +373,11 @@ the same time (different files); nothing in the plan depends on CP0 finishing fi
 - Lead read all 16 sheets per story pair and the end cards. Cold readers (2 fresh sub-agents per story, told nothing about any test): all six could say what happens and what the dog wants. Weak points are in each `5-check.md` (the speaker "she" is never shown; steps seen but not named; quiet films; wont-use-steps middle is slow and its payoff small; one reader saw the person in first-night-up as a boy).
 - Agents T2.1 and T2.2 hit the usage limit mid-report; their files were verified by the lead, not taken from their reports.
 - NEXT: commit CP2, close `who-films-cp2`, then CP3: one message to the owner with the three owner films, the win line, then his yes before anything is scheduled.
+
+**2026-12-13 CP3 done (owner yes recorded, six films scheduled).**
+- Order kept: AC1 command passed first (who-film-test.md confirmed, commit bb4aa274), then the six `reel_schedule.py add ... --not-ai` calls. `reel_schedule.py check` was OK for both Instagram and the Facebook Page.
+- Owner, asked "would you send it to a friend?": would not (no friend with that problem); then "Schedule the films for the test anyway"; "Yes on the 6 films at 1 a day."; win line "Keep it" (declined 5 points with 500 reached). Quoted in each `6-yes.md` and in `who-film-test.md`.
+- AC4: six entries, `"ai": false`, `approved` set. AC5: `pieces.gate('up-again', p, 6)` prints `[]` for all three. AC6: lead's script prints OK (one fixed 01:00 UTC time, twins 3 days apart, no other Up Again Reel within 2 h). Schedule: 2026-12-15 takes-her-pillow-owner, 12-16 first-night-up-child, 12-17 wont-use-steps-owner, 12-18 takes-her-pillow-child, 12-19 first-night-up-owner, 12-20 wont-use-steps-child.
+- Calendar: six items `who-films-read-<film>` (due 24 h after each post, with a check on results.md), `who-films-cp4` moved to 2026-12-22.
+- Open, told to the owner: only a daily Story is queued on those days, so the page has 1 Reel a day against its 4 a day target; he has not asked to fill the gaps.
+- NEXT: CP4. At each 24 h read run `python brand_post.py status --brand=up-again`, write the results.md line, apply the win line exactly as written.

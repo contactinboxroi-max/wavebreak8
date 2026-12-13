@@ -3903,7 +3903,11 @@
    "then": "CP2 renders six drawn films.",
    "repeat_days": null,
    "done": false,
-   "check": "python -I -c \"t=open('experts/brands/up-again/who-film-test.md',encoding='utf-8').read();[t.index(h) for h in ('Guess','The one change','Compared with','The number that judges it','Win line','Told us nothing','Order and spacing','Read dates','What it cannot answer','Result')];assert 'Confirmed by the owner' in t;assert chr(8212) not in t and chr(8211) not in t\" && python pieces.py check up-again takes-her-pillow && python pieces.py check up-again first-night-up && python pieces.py check up-again wont-use-steps"
+   "check": "python -I -c \"t=open('experts/brands/up-again/who-film-test.md',encoding='utf-8').read();[t.index(h) for h in ('Guess','The one change','Compared with','The number that judges it','Win line','Told us nothing','Order and spacing','Read dates','What it cannot answer','Result')];assert 'Confirmed by the owner' in t;assert chr(8212) not in t and chr(8211) not in t\" && python pieces.py check up-again takes-her-pillow && python pieces.py check up-again first-night-up && python pieces.py check up-again wont-use-steps",
+   "claimed": {
+    "by": "who-films",
+    "at": "2026-12-13T11:21:41+00:00"
+   }
   },
   {
    "id": "who-films-cp2",
@@ -3913,11 +3917,13 @@
    "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
    "then": "CP3 shows the owner three films and one question each.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: CP2 done 2026-12-13: six films built, studio.check ok on all six, who_diff exit 0 for three stories and selftest, gate 5 [] for all, lead read every sheet, cold readers 2 per story, commit b05492d9"
   },
   {
    "id": "who-films-cp3",
-   "due": "2026-12-16",
+   "due": "2026-12-14",
    "goal": "up-again",
    "what": "Who-film test, checkpoint 3: show the owner the films (one question each: would you send this to a friend?), then one yes on the exact schedule table, then reel_schedule.py add with --not-ai; add a 24 hour read item per film.",
    "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
@@ -3927,13 +3933,79 @@
   },
   {
    "id": "who-films-cp4",
-   "due": "2026-12-24",
+   "due": "2026-12-22",
    "goal": "up-again",
    "what": "Who-film test, checkpoint 4: read each film at 24 hours into experts/brands/up-again/results.md, apply the win line in who-film-test.md exactly as written, record in docs/owner-decisions.md, tell the owner in three short lines. Dates move with the schedule: set the real date when CP3 closes.",
    "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
    "then": "If the result is no difference, the next lever is offer and price (the Shopping read of 2026-12-17 is where that starts).",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "who-films-read-takes-her-pillow-owner",
+   "due": "2026-12-16",
+   "goal": "up-again",
+   "what": "Read takes-her-pillow-owner at 24 hours (posted 2026-12-15 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film takes-her-pillow-owner: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film takes-her-pillow-owner: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "who-films-read-first-night-up-child",
+   "due": "2026-12-17",
+   "goal": "up-again",
+   "what": "Read first-night-up-child at 24 hours (posted 2026-12-16 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film first-night-up-child: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film first-night-up-child: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "who-films-read-wont-use-steps-owner",
+   "due": "2026-12-18",
+   "goal": "up-again",
+   "what": "Read wont-use-steps-owner at 24 hours (posted 2026-12-17 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film wont-use-steps-owner: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film wont-use-steps-owner: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "who-films-read-takes-her-pillow-child",
+   "due": "2026-12-19",
+   "goal": "up-again",
+   "what": "Read takes-her-pillow-child at 24 hours (posted 2026-12-18 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film takes-her-pillow-child: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film takes-her-pillow-child: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "who-films-read-first-night-up-owner",
+   "due": "2026-12-20",
+   "goal": "up-again",
+   "what": "Read first-night-up-owner at 24 hours (posted 2026-12-19 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film first-night-up-owner: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film first-night-up-owner: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "who-films-read-wont-use-steps-child",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Read wont-use-steps-child at 24 hours (posted 2026-12-20 01:00 UTC): python brand_post.py status --brand=up-again, then one line in experts/brands/up-again/results.md in the form '- who-film wont-use-steps-child: reach N, views N, skip N%, shares N, saved N, DOG comments N, read <UTC time>'. A read taken after 24 hours is marked late with the hours late and is still used. Reads have often been 1.5 to 4 days late.",
+   "why": "Owner 2026-12-13: Schedule the films for the test anyway; Yes on the 6 films at 1 a day; win line: Keep it. Test: experts/brands/up-again/who-film-test.md, plan docs/who-film-test-plan-2026-12-13.md.",
+   "then": "CP4 applies the win line once all six are read.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film wont-use-steps-child: reach \\\\d+',t)\\\""
   }
  ]
 }
