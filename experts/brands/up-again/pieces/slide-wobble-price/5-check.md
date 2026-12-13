@@ -3,7 +3,7 @@
 Cards made 2026-12-13 by `python brand/carousels/up-again/make_cards.py slide-wobble-price` (output in `4-cut.md`). Redesigned the same day after the owner's "too basic and boring": a drawn picture on the doubts, a big price card in the middle, a real product photo on it, a keep this card and a send line.
 
 ## Caption
-Do dog steps slide, wobble or cost too much? Three doubts owners wrote down, and a plain answer to each, with where it came from.
+Do dog steps slide, wobble or cost too much? Three doubts owners wrote down, each with a plain answer and where it came from.
 Ours stay put on wood and tile and are for small dogs up to 25 lb. Link in bio.
 Which doubt is yours?
 

@@ -3,7 +3,7 @@
 Cards made 2026-12-13 by `python brand/carousels/up-again/make_cards.py measure-before-you-pick` (output in `4-cut.md`). Redesigned the same day after the owner's "too basic and boring": a drawn picture on each card, a big number card in the middle, a keep this card and a send line.
 
 ## Caption
-Measure before you pick dog steps. Four things: the bed, the room, the floor and the dog.
+Measure four things before you pick dog steps: the bed, the room, the floor and the dog.
 Ours suit beds up to about 23 in, take about 28 by 16 in of floor, stay put on wood and tile, and are for small dogs up to 25 lb.
 How high is your bed?
 

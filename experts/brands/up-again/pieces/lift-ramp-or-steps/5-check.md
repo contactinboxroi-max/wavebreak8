@@ -3,7 +3,7 @@
 Cards made 2026-12-13 by `python brand/carousels/up-again/make_cards.py lift-ramp-or-steps` (output in `4-cut.md`). Redesigned the same day after the owner's "too basic and boring" (`docs/up-again-carousel-study-2026-12-13.md`): a drawn ink dog or a real photo on most cards, one title style, one idea a card, a dark card in the middle, a keep this card, a send line.
 
 ## Caption
-Lifting is free, a ramp needs room, and steps need a bed of about 23 in or lower. Three ways up to the bed, and where each one goes wrong, with where we read it.
+Lifting is free, a ramp needs room, and steps need a bed of about 23 in or lower. Three ways up to the bed, and where each one goes wrong. Each card says where we read it.
 Keep this one for the day you choose. Link in bio.
 Which way up is your dog's?
 
