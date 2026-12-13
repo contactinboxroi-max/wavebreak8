@@ -3893,6 +3893,47 @@
    "then": "Report the three reads to the owner in plain words.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "who-films-cp1",
+   "due": "2026-12-14",
+   "goal": "up-again",
+   "what": "Who-film test, checkpoint 0 and 1 (docs/who-film-test-plan-2026-12-13.md sections 3 to 5): write experts/brands/up-again/who-film-test.md, ask the owner once for yes on the win line, add the Go and stages 1 to 3 to the three pieces takes-her-pillow, first-night-up, wont-use-steps. Review findings of the plan are in its section 7: read them first.",
+   "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
+   "then": "CP2 renders six drawn films.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"t=open('experts/brands/up-again/who-film-test.md',encoding='utf-8').read();[t.index(h) for h in ('Guess','The one change','Compared with','The number that judges it','Win line','Told us nothing','Order and spacing','Read dates','What it cannot answer','Result')];assert 'Confirmed by the owner' in t;assert chr(8212) not in t and chr(8211) not in t\" && python pieces.py check up-again takes-her-pillow && python pieces.py check up-again first-night-up && python pieces.py check up-again wont-use-steps"
+  },
+  {
+   "id": "who-films-cp2",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "Who-film test, checkpoint 2: three reel scripts render six drawn films (owner and child versions), who_diff.py proves the versions differ only in the opening words, the lead reads every frame sheet, cold readers answer.",
+   "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
+   "then": "CP3 shows the owner three films and one question each.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "who-films-cp3",
+   "due": "2026-12-16",
+   "goal": "up-again",
+   "what": "Who-film test, checkpoint 3: show the owner the films (one question each: would you send this to a friend?), then one yes on the exact schedule table, then reel_schedule.py add with --not-ai; add a 24 hour read item per film.",
+   "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
+   "then": "CP4 reads each film at 24 hours.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "who-films-cp4",
+   "due": "2026-12-24",
+   "goal": "up-again",
+   "what": "Who-film test, checkpoint 4: read each film at 24 hours into experts/brands/up-again/results.md, apply the win line in who-film-test.md exactly as written, record in docs/owner-decisions.md, tell the owner in three short lines. Dates move with the schedule: set the real date when CP3 closes.",
+   "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
+   "then": "If the result is no difference, the next lever is offer and price (the Shopping read of 2026-12-17 is where that starts).",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
