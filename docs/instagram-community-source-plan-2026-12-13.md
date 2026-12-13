@@ -476,3 +476,13 @@ footprint 28 by 16 in, price read from the page on the day). C2 prints 5, no das
   P9 and P10 as one JPEG each, unique file names); each piece the owner's yes in `6-yes.md`; schedule per the brief
   (12-21 to 12-23); (4) first carousel needs a deploy to `upagaindogs`: ask the owner first; (5) CP4 blocked on which
   films go to YouTube (owner said no to his-chew, bed-days, her-back); (6) CP5 calendar items.
+
+**2026-12-13, T2.2 done (lead).** `experts/brands/up-again/reply-drill.md`: C4 prints 12, no dash, every written reply
+under 300 characters and passes the tool's own `text_problems()` (agent ran it). Findings to put to the owner with the
+community file: (1) `comment_reply.py` bans words an Up Again reply needs: the singular "dog", "DOG" in capitals, "25",
+"years", "pain", "lucky" (the list is the union of every product's), so a public reply cannot say "comment DOG" or
+"up to 25 lb"; plurals "dogs" and "lb" pass; options: leave it and write around, or change the list (a code change,
+owner's call); (2) a HELD comment cannot be sent by the tool even after the owner's yes, so an approved tribute reply is
+sent by hand in the app; (3) an angry or legal comment outside the HOLD list shows OPEN, only the lead's judgment stops
+it; (4) a photo-only offer of a dog needs a look and a DM, though community.md says a no-words comment is SKIP.
+Fix community.md for (2) to (4) before asking the owner for the yes.
