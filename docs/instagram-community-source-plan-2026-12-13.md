@@ -398,3 +398,37 @@ these in hand and does not ask them again):**
 - Next step: new chat, start with `python inbox.py` (background), `python due.py claim up-again-community-source-plan
   --by community-source-plan`, then CP0 tasks T0.1 to T0.3 in parallel. Nothing in CP1 to CP5 has started. No piece has
   the owner's yes yet.
+
+**2026-12-13, CP0 done (lead, same evening).** Session claimed calendar item `up-again-community-source-plan` as
+`community-source-plan`. Date checked 17:28 GMT. `python inbox.py` read: goal 0 OK (6 followers, 25 posts); the rest is
+the eBay store, out of scope. Three sub-agents ran T0.1 to T0.3; the lead re-ran their checks.
+- Files: `experts/brands/up-again/stage-map.md` (C1 prints 25 25, six scheduled rows, no dash),
+  `docs/up-again-posting-paths-2026-12-13.md` (271 lines, no dash), `docs/up-again-youtube-ready-2026-12-13.md`
+  (99 lines, no dash).
+- **Change to the plan, found in T0.1:** read by opening words, no posted film is stage 4. will-she-use,
+  will-she-use-teach, bed-fit, bed-fit-mine and never-use-them are stage 3. Counts: stage 1 = 3, stage 2 = 16,
+  stage 3 = 6, stage 4 = 0, stage 5 = 0. So the line "the films that answer a doubt about the product did worst"
+  means stage 3 films (about 130 views each, none above 160), and stage 4 has never been tested at all. The T1.1
+  stage 4 carousels stay (they fill a gap), but the brief says the reason is "never tested", not "did worst".
+  Also corrected: the six scheduled who-test films come from the pieces `takes-her-pillow`, `first-night-up` and
+  `wont-use-steps`, not from `who-pillow-*` and `who-toy-*` (older 2026-12-10 drafts, left alone).
+- **Posting paths (T0.2):** a Story posts today (`brand_post.py story <card.jpg> --brand=up-again --commit`, at once, no
+  time setting; the hourly runner already posts the 16:00 UTC re-share Story, 11 waiting through 12-24). A single feed
+  picture has code but it is wired to the mask brand. A carousel has no tool support: new code about 70 to 100 lines
+  (`brand_post.py` `publish_carousel()`, a `reel_schedule.py` row kind) plus a card maker about 120 lines. 47 schedule
+  rows for Up Again, 17 waiting. Meta allowance read 4 of 100 used. Not checked: Meta's current carousel rules (from
+  memory), whether Instagram can fetch pictures from the `upagaindogs` Pages preview address.
+- **Charter read for D3 (4 posts a day):** only `facebook_reels_per_day` (8), `SOCIAL_POST` (auto), `COMMENT_REPLY`
+  (auto) and `social_post_min_gap_minutes` (50) apply to Up Again by their own words. `brand_stills_per_day` (2)
+  names the mask account; the code applies it to Up Again only through `gates()`, which the Up Again route never
+  calls. 4 a day is neither allowed nor forbidden in words. If 3 or more of the 4 are pictures or carousels, the 2
+  a day still limit would bite. Needs one new written line for Up Again (a daily number for any kind of post plus the
+  gap), and the owner's yes in chat. NOT changed. Waiting for the owner.
+- **YouTube (T0.3):** channel open (@upagaindogs, same channel as the old mask one), `youtube-auth` ran 2026-12-12
+  (keys in `.env`; not re-proved today). No Up Again film has a YouTube cut. The owner said NO on 2026-12-12 to YouTube
+  copies of his-chew, bed-days and her-back: do not cut them. If the Google app is in Testing mode the key may expire
+  about 2026-12-19. Adding `yt` to `cloudflare/upagain/functions/count.js` TAGS is a live-page deploy: needs a yes.
+  CP4 stays blocked on the owner's yes about which films go to YouTube.
+- **Questions for the owner still open (asked at the end of CP1):** the charter line for Up Again; where the carousel
+  pictures are hosted (`upagaindogs` Pages project suggested, not the store-named one).
+- Next: CP1, T1.1 the brief, then T1.2 source cards, then show the owner.

@@ -4020,7 +4020,11 @@
    "then": "CP5 writes the day 30 read into experts/brands/up-again/results.md under the heading 'source-by-stage day 30'. Close with python due.py done up-again-community-source-plan.",
    "repeat_days": null,
    "done": false,
-   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'source-by-stage day 30' in t\""
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'source-by-stage day 30' in t\"",
+   "claimed": {
+    "by": "community-source-plan",
+    "at": "2026-12-13T17:28:35+00:00"
+   }
   }
  ]
 }
