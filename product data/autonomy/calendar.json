@@ -3872,7 +3872,9 @@
    "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
    "then": "CP3 makes one drawn film per yes'd idea.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: Superseded and done by the who-film test (docs/who-film-test-plan-2026-12-13.md): three drawn story ideas and six drawn films built and checked 2026-12-13 (who-films-cp1, cp2 closed)."
   },
   {
    "id": "better-films-cp3",
@@ -3882,7 +3884,9 @@
    "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
    "then": "CP4 schedules each yes'd film (reel_schedule.py add ... --not-ai) and adds a 24 hour read item per film.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: Superseded and done by the who-film test (docs/who-film-test-plan-2026-12-13.md): three drawn story ideas and six drawn films built and checked 2026-12-13 (who-films-cp1, cp2 closed)."
   },
   {
    "id": "better-films-cp4",
@@ -3902,12 +3906,10 @@
    "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
    "then": "CP2 renders six drawn films.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "python -I -c \"t=open('experts/brands/up-again/who-film-test.md',encoding='utf-8').read();[t.index(h) for h in ('Guess','The one change','Compared with','The number that judges it','Win line','Told us nothing','Order and spacing','Read dates','What it cannot answer','Result')];assert 'Confirmed by the owner' in t;assert chr(8212) not in t and chr(8211) not in t\" && python pieces.py check up-again takes-her-pillow && python pieces.py check up-again first-night-up && python pieces.py check up-again wont-use-steps",
-   "claimed": {
-    "by": "who-films",
-    "at": "2026-12-13T11:21:41+00:00"
-   }
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: check passed (wont-use-steps: all six stages done); owner confirmed win line 2026-12-13, who-film-test.md has Confirmed by the owner, gate 3 passes for three pieces"
   },
   {
    "id": "who-films-cp2",
@@ -3929,7 +3931,9 @@
    "why": "Owner 2026-12-13: 'make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to.' Plan: docs/who-film-test-plan-2026-12-13.md. Supersedes better-films-cp2 to cp4 (close them with a note naming the plan when the matching checkpoint here closes).",
    "then": "CP4 reads each film at 24 hours.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-12-13",
+   "done_note": "Closed 2026-12-13: owner yes 2026-12-13 to six films at 1 a day and the win line; six reel_schedule entries --not-ai; read items added; AC4 AC5 AC6 pass; commit 53ff53e2"
   },
   {
    "id": "who-films-cp4",
