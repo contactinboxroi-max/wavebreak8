@@ -1726,13 +1726,13 @@ def status(brand):
     for p in rows:
         try:
             got = call(brand, "GET", f"{p['id']}/insights",
-                       metric="views,reach,shares,saved,likes,comments" if p.get("kind") == "still"
+                       metric="views,reach,shares,saved,likes,comments" if p.get("kind") in ("still", "carousel")
                        else "views,reach,shares,saved,likes,comments,ig_reels_avg_watch_time,reels_skip_rate")
             p.update({d["name"]: (d.get("values") or [{}])[0].get("value") for d in got.get("data", [])})
             p["read_at"] = now().isoformat()
         except Exception as e:
             p["read_error"] = str(e)
-        if "length_s" not in p and p.get("kind") != "still":
+        if "length_s" not in p and p.get("kind") not in ("still", "carousel"):
             try:
                 import imageio_ffmpeg
                 p["length_s"] = round(imageio_ffmpeg.count_frames_and_secs(str(film_path(brand, p["film"])))[1], 1)

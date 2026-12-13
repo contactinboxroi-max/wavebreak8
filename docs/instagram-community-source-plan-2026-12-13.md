@@ -449,3 +449,30 @@ footprint 28 by 16 in, price read from the page on the day). C2 prints 5, no das
 - **Still to ask before it happens:** every deploy to the `upagaindogs` project (pictures for carousels), any live post.
 - Next: CP2, T2.1 community file, then T2.2 reply drill, then the owner's yes. T3.0 (carousel posting code) has no
   dependency on CP2 and can run beside it as a separate sub-agent on its own files.
+
+**2026-12-13, CP2 and T3.0 in progress (lead, context at 200k: saved here, owner asked to compact).**
+- T2.1 done: `experts/brands/up-again/community.md` (205 lines; C3 prints 7, one `**Owner's yes:**` line, now PENDING, no
+  dash). The lead read its word-list hits (all are bans, not claims). Open points the agent raised: (a) `HOLD` regex in
+  `comment_reply.py` is wide, a grief comment such as "my heart is broken" shows as HELD so a tribute reply goes to the
+  owner first; (b) whether one yes can cover the 14 question cards (the owner decides); (c) whether the 16:00 re-share
+  Story counts inside the 4 a day (assumed no, not asked); (d) the weekly dog is a Story card, no feed picture path for
+  Up Again; (e) no tool reads Story replies or DMs, by hand in the app; (f) it added rules beyond the plan (crop faces,
+  one yes per photo and per use, no Highlight unless named, public reply never carries the link, every reply written
+  fresh): easy to cut.
+- T2.2 running: `experts/brands/up-again/reply-drill.md` (C4 must print 12).
+- T3.0 done (ran beside CP2, no shared file): `carousel_post.py` (257 lines) and
+  `brand/carousels/up-again/make_cards.py` (263 lines). Both `--selftest` print PASS (the lead re-ran them). Dry run is
+  the default; nothing live was touched. Public address pattern `https://upagaindogs.pages.dev/carousels/<piece>/card-N.jpg`
+  (override env `CAROUSEL_BASE_URL`); cards must be copied to `cloudflare/upagain/public/carousels/<piece>/` and deployed
+  (owner's yes, asked before each deploy). Caption is read from a `## Caption` section in the piece's `5-check.md`. Piece
+  spec is `brand/carousels/up-again/<piece>/spec.json`. The lead made a 2 line edit in `brand_post.py` `status()` so a
+  carousel row is read with still metrics (views, reach, shares, saved, likes, comments) and no film length lookup.
+  Not tested: Meta accepting the sequence, Instagram fetching from pages.dev, whether `views` is accepted for carousels.
+  `make_cards.py` bans the word "treat" (so "dog treats" is refused).
+- **Next steps, in order:** (1) check `reply-drill.md` (C4 12, dash check, read it), commit CP2 files by path;
+  (2) show the owner the community file in plain words, get the yes, write it on the `**Owner's yes:**` line;
+  (3) CP3: per piece `python pieces.py new up-again <piece>`, one sub-agent per piece (4 films P1 to P4 with
+  `brand/reels/up-again/reel_<piece>.py` copying `reel_her_back.py`, 4 carousels P5 to P8 each with `spec.json`, 2 Stories
+  P9 and P10 as one JPEG each, unique file names); each piece the owner's yes in `6-yes.md`; schedule per the brief
+  (12-21 to 12-23); (4) first carousel needs a deploy to `upagaindogs`: ask the owner first; (5) CP4 blocked on which
+  films go to YouTube (owner said no to his-chew, bed-days, her-back); (6) CP5 calendar items.
