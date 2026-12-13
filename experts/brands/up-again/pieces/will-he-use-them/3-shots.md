@@ -8,7 +8,7 @@ Eight cards, 1080 by 1350, made by `brand/carousels/up-again/make_cards.py` from
 | card 2: picture card, an owner's words; picture: the dog lying on his mat, back to the steps (`dog_away`) | brand/carousels/up-again/will-he-use-them/card-2.jpg | audience.md line 78 (S2) | full size |
 | card 3: picture card, another owner's words; picture: the dog with his back to the steps (`backs_down`) | brand/carousels/up-again/will-he-use-them/card-3.jpg | audience.md line 78 (S3) | montage |
 | card 4: picture card, "One possible reason"; picture: the dog, head tilted (`sit_front_tilt`) | brand/carousels/up-again/will-he-use-them/card-4.jpg | audience.md lines 81 to 82 (S1) | montage |
-| card 5: dark card (the break in rhythm) | brand/carousels/up-again/will-he-use-them/card-5.jpg | sources.md P7.4a, VET-B | montage |
+| card 5: dark card (the break in rhythm) | brand/carousels/up-again/will-he-use-them/card-5.jpg | sources.md P7.4a | montage |
 | card 6: picture card, the page's promise line; picture: the dog asleep on the bed above the steps (`bed_asleep`) | brand/carousels/up-again/will-he-use-them/card-6.jpg | live page line 366 | full size |
 | card 7: keep this checklist and the send line | brand/carousels/up-again/will-he-use-them/card-7.jpg | the page's figures | montage |
 | card 8: club card, "Link in bio."; picture: the dog, smiling (`sit_front_smile`) | brand/carousels/up-again/will-he-use-them/card-8.jpg | community.md club line | montage |
