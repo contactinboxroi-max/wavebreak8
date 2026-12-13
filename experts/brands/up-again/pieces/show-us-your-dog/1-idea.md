@@ -1,7 +1,7 @@
 ---
 brand: up-again
 piece: show-us-your-dog
-format: still (one Story card, words only)
+format: still (one Story card: words and the brand's own ink dog)
 date: 2026-12-13
 ---
 # 1. Idea: show-us-your-dog
@@ -14,8 +14,8 @@ Candidate E, the club (`../../promise.md` line 14): belonging. Brief `../../brie
 1. **Joke:** none, by design. Stage 5 is an invitation, not a laugh. The one true thing is a small one: an old dog on its steps is a
    photo an owner already has on their phone.
 2. **Hook (first frame, silent):** the headline "Show us your dog on the steps." in large serif on plain paper, the first thing the eye
-   reads. It is a direct ask, not a picture. Weak, said plainly: there is no dog on the card (no dog picture may stand in for a
-   follower's dog, `../../community.md` `## Never`), so the stop rests on the words alone and on a thumb that already loves its dog.
+   reads. It is a direct ask, not a picture. Weak, said plainly: the dog under the words is the brand's own
+   drawn dog (no drawn dog may stand in for a follower's dog, `../../community.md` `## Never`), so it is not one of theirs; the stop rests on the words and on a thumb that already loves its dog.
 3. **Payoff on the product:** none. Stage 5 rule: no product, no link, no price (brief, "The product line rule, by stage").
    The "payoff" is the answer on the card itself: "Any steps, any bed."
 4. **Viral hook, moved:** New idea, no proven reference found for it. We do not know yet that an ask-for-your-photo card travels in

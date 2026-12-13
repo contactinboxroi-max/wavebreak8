@@ -16,15 +16,15 @@ A Story has no caption. Notes line: one card, "Welcome to the Up Again Dog Club"
 - No health line, no figure, no product fact on the card.
 
 ## Checks
-- Dash (chr(8212), chr(8211)): none. studio.SAFE: every row inside. Size 1080 x 1920. Banned words: none. Product, link, price: none.
+- Dash (chr(8212), chr(8211)): none. studio.SAFE: every row inside. Size 1080 x 1920. Banned words: none. Product, link, price: none. Picture clear of every word and above the bottom 250 px (the script checks it).
   Result: PASSED (output in `4-cut.md`).
 - Dry run of `brand_post.py story`: ran, printed WOULD POST, posted nothing.
 
 ## Seen
-`brand/stories/up-again/welcome-uadc/welcome-uadc-2026-12-21.jpg`, looked at whole (a single still): reads in the order the chain gives.
+`brand/stories/up-again/welcome-uadc/welcome-uadc-2026-12-21.jpg`, looked at whole (a single still), with the ink dog added under the words: reads in the order the chain gives; the dog is the brand's own drawn dog, not shown as anyone's follower.
 
 ## Guessed
-- How a viewer takes a words-only Story with no dog, and whether anyone replies (WE DO NOT KNOW YET).
+- How a viewer takes a Story of words plus one drawn dog, and whether anyone replies (WE DO NOT KNOW YET).
 - Photo permission: a reply is not a yes to use a dog; `community.md` `## Photo permission` applies.
 
 ## Owner's look

@@ -7,10 +7,11 @@ Made by `python brand/stories/up-again/welcome-uadc/make_card.py` on 2026-12-13 
 
 The brief writes a dash after "Club". The picture carries none: it reads "Up Again Dog Club" and, on its own line, "UADC for short."
 
-The tool's check passes. Check run (the script's own, exits 1 on any problem):
+The card now also carries the hand drawn ink dog (scene `sit_front_smile`, `art.get()` of `brand/carousels/up-again/art.py`, read only), laid on the paper by multiply under the last row, 750 px wide at x 165 to 915, y 1148 to 1632; the script checks it clears the words by 30 px and ends above y 1640. Words unchanged; two gaps between rows were tightened (120 to 80, 150 to 80) to leave room for it. The tool's check passes. Check run (the script's own, exits 1 on any problem):
 ```
-size (1080, 1920) safe (120, 100, 960, 1320) last row ends at y 1203
+size (1080, 1920) safe (120, 100, 960, 1320) last row ends at y 1093
 words: Up Again Welcome to the Up Again Dog Club UADC for short. For people with an old dog. Nothing to buy. Reply with your dog's name and age.
+picture box (165, 1148, 915, 1632) words end at y 1098
 dash: False
 PROBLEMS: none
 ```

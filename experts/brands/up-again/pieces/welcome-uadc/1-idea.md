@@ -13,7 +13,7 @@ Stage 5, candidate E, brief P9 (`../../briefs/2026-12-14-source-by-stage.md`). N
   A weak answer, said plainly: a Story with no joke leans on the club name and the ask alone.
 - Hook (first frame, silent): paper card, "Welcome to the Up Again Dog Club" in large serif, the club name in the page's warm
   orange. A thumb stops on "Welcome" plus "Dog Club" because it reads as a place to belong, not an ad. Weak spot, said first:
-  it is words only, no dog, so it is quiet next to a picture Story.
+  the words carry it; the ink dog drawn under them (the brand's own, smiling, sitting) is what keeps it from being a plain text card.
 - Payoff on the product: none (stage 5 rule: no product, no link, no price; the club is for every old dog owner, buyer or not).
   The payoff is the ask, "Reply with your dog's name and age."
 - Proven hook, moved into our audience's world: not a borrowed film shape. The reference is the audience's own habit: of 976

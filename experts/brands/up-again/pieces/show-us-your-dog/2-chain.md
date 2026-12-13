@@ -11,6 +11,6 @@ What the viewer asks at each beat. The rules: `experts/CONTEXT.md`, stage 2. One
 
 ## Read off the chain
 - Joke: none (stage 5 is an invitation).
-- Hook: the ask in large type, silent; a thumb stops only if it already loves its own dog. Weak: no dog picture is allowed.
+- Hook: the ask in large type, silent; a thumb stops only if it already loves its own dog. Weak: the drawn dog is the brand's, not a follower's.
 - Payoff on the product: none (stage 5). The last answer is the promise "We ask before we share it."
 - Proven hook, moved: none found; said plainly in `1-idea.md`.
