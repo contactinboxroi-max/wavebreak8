@@ -486,3 +486,5 @@ owner's call); (2) a HELD comment cannot be sent by the tool even after the owne
 sent by hand in the app; (3) an angry or legal comment outside the HOLD list shows OPEN, only the lead's judgment stops
 it; (4) a photo-only offer of a dog needs a look and a DM, though community.md says a no-words comment is SKIP.
 Fix community.md for (2) to (4) before asking the owner for the yes.
+
+**2026-12-13, CP2 owner yes (lead).** `community.md` fixed for the T2.2 findings (HELD is sent by hand; angry or legal comments outside the HOLD list are judged by the lead; a photo-only offer of a dog is a submission; the reply tool's banned words are named). C3 prints 7, one `**Owner's yes:**` line, no dash. Owner answers: file approved as written; one yes covers all 14 Story question cards; photos kept 12 months after last use; on the banned words he chose to change the tool's word list. NOT yet made: the exact change must be shown and a yes given first. Next: that change, then CP3 piece builds.

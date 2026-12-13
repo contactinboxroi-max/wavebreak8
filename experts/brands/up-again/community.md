@@ -7,7 +7,7 @@ Every live post, reply and message still follows `docs/rules/every-write.md` and
 
 `S1` to `S16` below are the source codes of `audience.md` (the real buyer words, each with its page in `sources.md`).
 
-**Owner's yes:** PENDING (not yet asked)
+**Owner's yes:** 2026-12-13, "Yes, approved as written (Recommended)" to the whole file. Also on 2026-12-13: one yes covers all 14 Story question cards as written above ("One yes covers all 14 as written"); photos and words kept while in use and 12 months after the last use ("12 months after last use (Recommended)"); on the reply tool's banned words the owner chose "Change the tool's word list", which is not made until the exact change is shown and he says yes.
 
 ## Club line
 
@@ -129,9 +129,12 @@ carries the link and never repeats it; a person who wrote more than DOG gets a n
 HELD, goes to the owner and is never answered by us:
 - Anything about money, an order, a refund or a return, a payment, tracking, a missing parcel, a complaint, a scam or fake claim, damage,
   a cancel, a report, a lawyer or the law. The tool marks these HELD from its word list (`comment_reply.py` `HOLD`) and refuses to answer them.
-- Anything angry or legal that the word list misses: the lead holds it too, by judgment, and shows the owner the comment as written
-  with a short plain line on what it is. The tool's list is wide (a word such as "broken" in a sad comment also marks it HELD): when
-  that happens, the lead shows the owner the comment and a drafted reply, and nothing goes until the owner says.
+- Anything angry or legal that the word list misses: the tool shows it as OPEN, so only the lead's reading stops it. The lead holds it
+  by judgment: it is not answered, and the owner is shown the comment as written with a short plain line on what it is.
+- The tool's list is wide (a word such as "broken", "return" or "report" in a sad comment also marks it HELD). When that happens the
+  lead shows the owner the comment and a drafted reply. **The tool cannot send an answer to a HELD comment, even after the owner's
+  yes.** An approved reply to a HELD comment is therefore sent by hand in the Instagram app, exactly as shown, and the lead writes
+  "sent by hand" and the date beside that comment in the log.
 
 The vet rule: any question about a dog's health, pain, a limp, a back, hips, joints, weight, food or medicine gets "ask your vet", with
 a kind line for the dog by name. No advice, no guess, no "it sounds like". Example of the shape, not a template: "Bella sounds so loved.
@@ -147,7 +150,14 @@ Also:
 - A question about the steps is answered from the live page's own words, pointing to the page; never a promise, never a size or health
   claim beyond the page (`product.md` lines 37 to 44). A question about a big dog gets the page's own size line, kindly, with no "not for you".
 - We never claim a dog, a story or a result we do not have.
-- A comment with no words (a sticker or a picture) shows as SKIP and needs no reply.
+- A comment with no words (a sticker or a picture) shows as SKIP. The lead still looks at it once. If it is a photo of a dog offered
+  to us, it is treated as a submission: no public reply, one drafted message asking first (`## Photo permission`), approved by the
+  owner, sent by hand. Anything else with no words needs no reply.
+- **Words the tool will not let a public reply carry.** `comment_reply.py` refuses a reply holding a word from any product's banned
+  list. For Up Again that blocks the singular "dog" and "DOG" in capitals, "25", "years", "pain" and "lucky" (plurals such as "dogs" and
+  "lb" pass). So a public reply cannot say "comment DOG" and cannot say "up to 25 lb". Replies are written around these words, using the
+  dog's name (the dry run of every reply shows any refusal before anything is sent). The owner chose to change the tool's word list (2026-12-13); it is a code change, made only after he sees the exact
+  change and says yes. Until then replies are written around the words.
 
 ## Tribute rule
 
@@ -157,7 +167,8 @@ this is the commonest comment under big senior dog posts):
   characters in public, no dash.
 - No product, no steps, no link, no DOG offer, no tip, no vet line, no "better place", no reason given for the loss, nothing asked in return.
 - A longer or private answer is a free-text message: drafted by the lead, approved by the owner as shown, sent by hand.
-- If the comment trips the tool's HELD list (for example the word "broken"), it goes to the owner first (`## Reply rules`).
+- If the comment trips the tool's HELD list (for example the word "broken"), it goes to the owner first, and an approved reply is sent
+  by hand in the app, because the tool cannot send to a HELD comment (`## Reply rules`).
 - The dog and the words are never reposted, shown, quoted or made into a card without the owner's own written yes, asked later, in a
   separate gentle message, and only if they offered a photo or a story. That yes follows `## Photo permission`. A tribute is never Old
   dog of the week.
