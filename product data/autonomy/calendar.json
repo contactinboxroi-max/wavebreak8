@@ -3850,6 +3850,51 @@
    "goal": "up-again",
    "what": "Look for Petsacular's answer to the 2026-12-12 ask (use of the bedroom clip, youtube.com/watch?v=8_AUElmaT_s, about 1:30 to 2:34): mail to hello@upagaindogs.com, reaching the owner's Gmail. If they say yes for free: tell the owner and ask before downloading. If they name a price: tell the owner the price; paying is the owner's. If no answer: tell the owner and ask whether to try candidate 2 (Heather Lynne Lifestyle, a near match) per docs/upagain-real-video-search-2026-12-08.md.",
    "why": "Owner 'Yes' 2026-12-12 to sending the ask; decision 6 (real videos, not AI)."
+  },
+  {
+   "id": "better-films-cp1",
+   "due": "2026-12-13",
+   "goal": "up-again",
+   "what": "Better films, checkpoint 1 of 4 (docs/better-films-plan-2026-12-13.md sections 3 to 5): write experts/brands/up-again/better-films.md (yardstick, win line, told us nothing, gate, read date) and the owner-decisions entry '2026-12-13: better films for Up Again (owner)'; ask the owner once to say yes or change the win line and whether the older HELD film items (up-again-make-funnel, up-again-climb-b-bed, up-again-christmas-films, up-again-who-test) stay held. Commit by explicit path with the plan file.",
+   "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
+   "then": "CP2 (better-films-cp2) waits for the owner's yes on the win line.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"t=open('experts/brands/up-again/better-films.md',encoding='utf-8').read();[t.index(h) for h in ('Yardstick','Win line','Told us nothing','Gate','Read date')];assert chr(8212) not in t and chr(8211) not in t;d=open('docs/owner-decisions.md',encoding='utf-8').read();assert '2026-12-13: better films for Up Again' in d\"",
+   "claimed": {
+    "by": "better-films",
+    "at": "2026-12-13T10:11:40+00:00"
+   }
+  },
+  {
+   "id": "better-films-cp2",
+   "due": "2026-12-14",
+   "goal": "up-again",
+   "what": "Better films, checkpoint 2 of 4: three drawn film ideas (brief experts/brands/up-again/briefs/2026-12-13-better-films.md, three pieces with 1-idea.md and 2-chain.md); the owner says yes per idea; his quoted words go into each Go section. Give this item a check naming the three piece folders once they exist (python pieces.py check up-again <piece>). Plan: docs/better-films-plan-2026-12-13.md.",
+   "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
+   "then": "CP3 makes one drawn film per yes'd idea.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "better-films-cp3",
+   "due": "2026-12-16",
+   "goal": "up-again",
+   "what": "Better films, checkpoint 3 of 4: one drawn film per yes'd idea (reel_<piece>.py from reel_her_back.py), sheets read, fresh readers told nothing, the owner's yes on each exact cut quoted in 6-yes.md. Plan: docs/better-films-plan-2026-12-13.md.",
+   "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
+   "then": "CP4 schedules each yes'd film (reel_schedule.py add ... --not-ai) and adds a 24 hour read item per film.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "better-films-cp4",
+   "due": "2026-12-18",
+   "goal": "up-again",
+   "what": "Better films, checkpoint 4 of 4: schedule each yes'd film (post means schedule), add a 24 hour read item per film with a check, then write each read into experts/brands/up-again/results.md and compare with the win line in better-films.md: won, lost or told us nothing, with the count. No new rule from three films. Plan: docs/better-films-plan-2026-12-13.md.",
+   "why": "Owner 2026-12-13: 'I want you to help me define what better films mean and then I want you to make them.' and 'Yes, and I do prefer the animation style' (drawn films, no AI footage). Plan: docs/better-films-plan-2026-12-13.md.",
+   "then": "Report the three reads to the owner in plain words.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

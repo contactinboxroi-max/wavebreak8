@@ -6952,3 +6952,25 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   `docs/upagain-redo-cloud-tasks-2026-12-12.md` section 2. Calendar `up-again-paid-search-decision` reads HELD.
 - **Christmas line:** "Order by December 14 for Christmas." and the script that would have hidden it on December 15
   were taken off the live Up Again page and published the same evening (`deploy.sh main`); the calendar check reads it gone.
+
+## 2026-12-13: better films for Up Again (owner)
+- **Asked:** the owner asked for better films, and Claude asked three questions the same day. He picked each answer
+  from a menu, and the option text is his answer.
+- **Owner, verbatim:** "I want you to help me define what "better films" mean and then I want you to make them."
+- **His three menu answers, verbatim:** "Up Again, lift the hold (Recommended)"; "Sent or saved (Recommended)"; "AI clips
+  with an event and a reaction".
+- **His later reply, same day, verbatim:** "Yes, and I do prefer the animation style". He said yes to making the best
+  idea in the drawn style as a control, and he chose the animation style. So the films for this job are drawn
+  animated films in the code drawn ink style of her-back, bed-days and his-chew, with no AI footage. This replaces his
+  menu pick of AI clips.
+- **Lifted:** the 2026-12-09 hold on new films ("no new Up Again films are made until the owner says so"), for this
+  job only: up to three films, for Up Again.
+- **Not lifted:** paid search stays held (owner 2026-12-12). The older held calendar items up-again-make-funnel,
+  up-again-climb-b-bed, up-again-christmas-films and up-again-who-test stay held until the owner says otherwise (he
+  is asked once; his answer is written here when he gives it).
+- **The yardstick he chose:** sends plus saves per 100 reached, read at 24 hours; skip rate second. The win line is not
+  decided yet. It is proposed in `experts/brands/up-again/better-films.md`, and the owner confirms or changes it
+  before any data comes in.
+- **Where the plan lives:** `docs/better-films-plan-2026-12-13.md`; calendar items better-films-cp1 to better-films-cp4.
+- **Posting:** stays "post means schedule". Nothing goes out without his yes on each exact cut.
+- **The problem (owner "Yes", later the same day):** he asked for the one problem that, once solved, makes the others smaller. Claude named it: the first stranger pays for Up Again, and the cause of no payment so far is not known. Four possible causes, not separated by the records: too few of the right people see it; they see it but do not go to the page; they reach the page and do not trust it; they reach the page and the price stops them. He said yes to that as the problem. It continues the owner's 2026-11-16 decision for the masks (the first stranger's payment is the one job). Records at the time: page counts of 2026-12-10 in `docs/upagain-orders.md` (115 visits, 0 PayPal orders opened, 0 paid). The Google Shopping read (calendar `up-again-shopping-read`, 2026-12-17) is the first test that separates the causes. Films are one way to reach strangers, not the goal. Whether the three-film job pauses until that read, or runs beside it with link taps and visits counted next to sends and saves, is asked of him next; nothing is decided about it yet.
