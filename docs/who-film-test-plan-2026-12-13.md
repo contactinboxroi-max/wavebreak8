@@ -358,3 +358,9 @@ the same time (different files); nothing in the plan depends on CP0 finishing fi
   `reel_his_chew.py`); takes-her-pillow needs her lying at the edge and him on the pillow (new drawing, listed in its 2-chain.md).
 - `python inbox.py`: exit 10 (goals behind, not a failure), its freshness line already showed problems from other jobs.
 - NEXT: CP2. Three reel scripts, one agent each (T2.1 to T2.3), then the lead reads every frame sheet, then cold readers.
+
+**2026-12-13 later, CP2 started (state at the 200k context warning).**
+- CP0 and CP1 committed as dbb89d32. `who-films-cp1` stays claimed and open: its check needs "Confirmed by the owner" in who-film-test.md, which is added after his yes in the CP3 message.
+- CP2 agents launched in parallel, each owns one reel script plus one row added to its own 3-shots.md plus 4-cut.md: T2.1 takes-her-pillow (agent id aec1dce0fdf352434, wait: that id belongs to T2.1 only if the notice named it so; check `ListAgents`), T2.2 first-night-up, T2.3 wont-use-steps. T2.3 (ab20df134ae9a2d76) handed back INCOMPLETE twice: script written, 3-shots row added (gate prints []), full render of both versions running in the background, log `C:/Users/Hugil/AppData/Local/Temp/claude/s/513853739471/scratchpad/wus/run.log` (ends with an "exit N" line). Not run: studio.check, who_diff, gate 4, sizes.
+- T2.3 own weak points: tread 66 px vs paws about 100 px, so he ends sitting upright on step one, not standing; rump over the tread lip; hind legs stretched on the climb; top step may be cropped at the right.
+- NEXT: when each agent returns, the lead runs the three proofs itself (`python brand/reels/up-again/reel_<name>.py`, `python brand/reels/up-again/who_diff.py <story>`, gate 4), reads EVERY frame sheet, writes `5-check.md` (Seen and Guessed; the sound cannot be heard), then cold readers (two fresh sub-agents per story, told nothing, sheet only). Then CP3 (owner message), never schedule before his yes.
