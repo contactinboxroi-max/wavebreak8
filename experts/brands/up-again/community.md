@@ -7,7 +7,7 @@ Every live post, reply and message still follows `docs/rules/every-write.md` and
 
 `S1` to `S16` below are the source codes of `audience.md` (the real buyer words, each with its page in `sources.md`).
 
-**Owner's yes:** 2026-12-13, "Yes, approved as written (Recommended)" to the whole file. Also on 2026-12-13: one yes covers all 14 Story question cards as written above ("One yes covers all 14 as written"); photos and words kept while in use and 12 months after the last use ("12 months after last use (Recommended)"); on the reply tool's banned words the owner chose "Change the tool's word list", which is not made until the exact change is shown and he says yes.
+**Owner's yes:** 2026-12-13, "Yes, approved as written (Recommended)" to the whole file. Also on 2026-12-13: one yes covers all 14 Story question cards as written above ("One yes covers all 14 as written"); photos and words kept while in use and 12 months after the last use ("12 months after last use (Recommended)"); on the reply tool's banned words the owner chose "Change the tool's word list" and said "Yes" to the exact change shown (done the same day).
 
 ## Club line
 
@@ -153,11 +153,11 @@ Also:
 - A comment with no words (a sticker or a picture) shows as SKIP. The lead still looks at it once. If it is a photo of a dog offered
   to us, it is treated as a submission: no public reply, one drafted message asking first (`## Photo permission`), approved by the
   owner, sent by hand. Anything else with no words needs no reply.
-- **Words the tool will not let a public reply carry.** `comment_reply.py` refuses a reply holding a word from any product's banned
-  list. For Up Again that blocks the singular "dog" and "DOG" in capitals, "25", "years", "pain" and "lucky" (plurals such as "dogs" and
-  "lb" pass). So a public reply cannot say "comment DOG" and cannot say "up to 25 lb". Replies are written around these words, using the
-  dog's name (the dry run of every reply shows any refusal before anything is sent). The owner chose to change the tool's word list (2026-12-13); it is a code change, made only after he sees the exact
-  change and says yes. Until then replies are written around the words.
+- **Words a public reply may carry.** On 2026-12-13 the owner said yes to a change in `comment_reply.py`: the `upagaindogs` account has its
+  own short list of banned claim words (`UA_BANS`: cure, treat, prevent, heal, medicine, arthritis, spine, hip, in their forms) instead of
+  the union of every other product's list. So a reply may say "dog", "DOG", "25 lb" and "years". The tool's other limits stay: 300
+  characters, no dash, no money or day figure, no promise, the HELD list, and the fixed DOG message. The dry run of every reply still
+  shows any refusal before anything is sent.
 
 ## Tribute rule
 

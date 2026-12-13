@@ -75,7 +75,7 @@ money or days, no promise, no banned product word, no link), and the rule it fol
 
 ## Where the rules and the tool disagree (found while writing this drill)
 
-- The tool's banned-product-word list is the union of every product in the store, so it refuses words an Up Again reply needs. Tested on 2026-12-13: the singular "dog", "25", "years", "pain", "lucky" and "mom" are refused, and so is "DOG" in capitals, so a reply can neither say "your dog" nor "comment DOG", nor give the size line "up to 25 lb". The plural "dogs" and "lb" pass. The drill's replies were written around this ("old one", "small dogs", "the size line is on the page"). `community.md` does not say so. The decision whether to change the list or to keep writing around it is the owner's.
+- Before 2026-12-13 the tool's banned-word list was the union of every product in the store and refused words an Up Again reply needs (the singular "dog", "DOG", "25", "years", "pain", "lucky", "mom"). The owner approved giving `upagaindogs` its own short list (`UA_BANS` in `comment_reply.py`) the same day, so those words now pass. The replies below were written around the old list and stay valid.
 - `community.md` says a HELD comment goes to the owner and "nothing goes until the owner says", but the tool refuses a HELD comment even after a yes (`reply` returns "held for the owner"). An approved reply to a HELD comment can only be sent by hand in the Instagram app. The file does not say so.
 - An angry or legal comment the HOLD list misses (row 6) shows OPEN in the tool. Only the lead's judgment stops it.
 - A one-word DOG comment (row 10) shows OPEN in `list`, so nothing in the tool tells the lead that a DM is on its way and no public reply is wanted.

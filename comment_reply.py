@@ -49,6 +49,10 @@ HOLD = re.compile(
     r"cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b", re.I)
 # Words a reply never carries, whatever the product: a figure or a promise belongs to the page, not a comment.
 REPLY_BANS = re.compile(r"(\$\s?\d|\d+\s*(day|days|week|weeks|%)|\bguarantee|\bpromise|\brefund|\bcure|\bbest price)", re.I)
+# Up Again has its own claim words; another store's list (a cat bowl, a heating pad) must not block its replies.
+UA_BANS = {"cure", "cures", "cured", "curing", "treat", "treats", "treated", "treating", "treatment",
+           "prevent", "prevents", "prevented", "preventing", "heal", "heals", "healed", "healing",
+           "medicine", "arthritis", "spine", "hip", "hips"}
 DASHES = (chr(0x2013), chr(0x2014))   # written as numbers so this file holds no dash itself
 
 
@@ -180,7 +184,7 @@ def reply(account, comment_id, text, commit=False, call=call, rows=rows, tickets
         import tickets
     if journal is None:
         import journal
-    why = text_problems(text, bans)
+    why = text_problems(text, bans if bans is not None else UA_BANS if account == "upagaindogs" else None)
     target = next((r for r in rows(account, 60, call=call) if r["id"] == comment_id), None)
     if not target:
         why.append("the comment was not found on this account's posts of the last 60 days")
@@ -381,6 +385,9 @@ def selftest():
          and dm_live("upagaindogs") is DM_LIVE_UPAGAIN and dm_live("oldmanwinterco") is DM_LIVE)
     want("a banned product word is refused", any("wool" in p for p in text_problems("Soft wool, you will love it", bans)))
     want("a price or a number of days is refused", text_problems("It is $31.99", bans) and text_problems("Arrives in 7 days", bans))
+    want("Up Again replies use its own list: dog, 25, years and pain pass, treats arthritis fails",
+         not any("banned product word" in p for p in text_problems("Bella the dog, up to 25 lb, years of love, pain free", UA_BANS))
+         and any("banned product word" in p for p in text_problems("It treats arthritis", UA_BANS)))
     want("a promise is refused", text_problems("We guarantee you will laugh", bans) != [])
     want("too long is refused", text_problems("a" * 301, bans) != [])
     want("pointing to the page passes", text_problems("The price and the delivery times are on the page in our bio.", bans) == [])
