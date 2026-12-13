@@ -432,3 +432,20 @@ the eBay store, out of scope. Three sub-agents ran T0.1 to T0.3; the lead re-ran
 - **Questions for the owner still open (asked at the end of CP1):** the charter line for Up Again; where the carousel
   pictures are hosted (`upagaindogs` Pages project suggested, not the store-named one).
 - Next: CP1, T1.1 the brief, then T1.2 source cards, then show the owner.
+
+**2026-12-13, CP1 done (lead).** T1.1 wrote the brief, T1.2 wrote `experts/brands/up-again/sources.md` (88 entries: 65
+sourced, 12 our own words, 11 we do not know yet). The lead applied the source corrections to the brief (wrong pointer
+in P1, stale promise line in P7 now copied from live page line 366, the P5 "heavier than you can hold" clause replaced
+by the page's own "you have to be there every time", "about 23 in", "small dogs up to 25 lb", VET-C on the ramp card,
+footprint 28 by 16 in, price read from the page on the day). C2 prints 5, no dash.
+- **Owner's answers, 2026-12-13 (AskUserQuestion, each in plain words):** plan "Yes, go ahead"; win and kill lines
+  "Accept as written"; daily limit "Yes, write that line"; carousel path "Up Again site project". The yes is dated
+  2026-12-13, not 2026-12-14 as the AC2 proof wording expects: left as it really happened.
+- **Charter changed:** `product data/autonomy/charter.json` new limit `up_again_posts_per_day` = 4 (any kind, 50 minutes
+  apart), diff 6 added lines, `python charter.py` shows it. Recorded in `docs/owner-decisions.md`.
+- **Flagged by the sub-agents, not yet decided:** stage 5 (two Stories) has no judging number, it is read on the
+  secondary numbers; stages 3 and 4 may be unreadable if carousels reach under 100; the daily 16:00 re-share Story is
+  assumed to be on top of the 4 a day.
+- **Still to ask before it happens:** every deploy to the `upagaindogs` project (pictures for carousels), any live post.
+- Next: CP2, T2.1 community file, then T2.2 reply drill, then the owner's yes. T3.0 (carousel posting code) has no
+  dependency on CP2 and can run beside it as a separate sub-agent on its own files.

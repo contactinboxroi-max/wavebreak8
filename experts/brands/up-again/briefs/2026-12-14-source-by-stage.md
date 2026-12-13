@@ -176,7 +176,7 @@ Photos used only with a written yes in a message, first name only unless the own
 Source: the owner's words and D4; `audience.md` line 74.
 
 ## Pace and the who-test
-- The owner's pace is 4 posts a day (D3, 2026-12-13), pending one charter line for Up Again (not written yet).
+- The owner's pace is 4 posts a day (D3, 2026-12-13), and the charter line `up_again_posts_per_day` = 4 (any kind of post, 50 minutes apart) was written with the owner's yes on 2026-12-13.
   The limit risk if 3 or more of the 4 are pictures: `brand_stills_per_day` is 2. By its own words it names the mask
   account, but it is the only number that counts pictures. This waits for the owner's yes in chat. The schedule below
   keeps pictures (carousels and Stories) at 2 a day or fewer so the risk does not arise.
@@ -244,7 +244,7 @@ At about 1,000 reached a stage (three films like the top three), a lead needs 5;
 So a test of this size can find a very strong lead and little else. "Told us nothing" or a kill are the likely results,
 and neither says stages do not matter.
 
-**Owner's yes:** PENDING (not yet asked)
+**Owner's yes:** 2026-12-13 (asked in chat with the five stages, the ten pieces, the dates, the win line and the kill line shown in plain words): plan "Yes, go ahead"; win and kill lines "Accept as written"; daily limit "Yes, write that line"; carousel path "Up Again site project". Note: the plan's proof says a yes dated on or after 2026-12-14; the real date is 2026-12-13 and is not changed. Each piece still needs its own yes in its `6-yes.md`.
 
 **After posting:** the 24 hour read of each piece and the day 30 block in `../results.md`: the judging number per stage,
 the counts, the win line applied as written, the secondary numbers, and three short lines to the owner.

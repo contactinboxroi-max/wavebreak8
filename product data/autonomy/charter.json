@@ -214,6 +214,12 @@
    "source": "owner, chat 2026-11-22: 'I'm thinking about going 8 per day, 6 reels + 2 stills on Instagram'; docs/owner-decisions.md",
    "review_on": "2026-12-15"
   },
+  "up_again_posts_per_day": {
+   "value": 4,
+   "plain": "At most this many new posts of any kind (a Reel, a still, a carousel or a Story) go out in one day on the Up Again account (@upagaindogs), at least social_post_min_gap_minutes apart. It sits beside, and for Up Again replaces, the picture limit brand_stills_per_day, which is worded for the mask account. The daily 16:00 UTC re-share Story is on top of it through 2026-12-24. Each piece still needs the owner's yes before it is scheduled.",
+   "source": "owner, chat 2026-12-13: asked for 4 new posts a day (plan docs/instagram-community-source-plan-2026-12-13.md D3), then 'Yes, write that line' to this limit as shown; docs/owner-decisions.md",
+   "review_on": "2026-12-27"
+  },
   "youtube_shorts_per_day": {
    "value": 4,
    "plain": "At most this many YouTube Shorts go out in one day on @OldManWinterCo. 4 a day from 2026-11-29 (owner \"yes\", chat 2026-11-29, to \"4 a day, and yes, same day as Instagram\"), released at 8 AM, 1 PM, 5 PM and 10 PM US Eastern, uploaded through Google's own upload method (brand_post.py youtube-post). Films on an opening scene that has passed 1,000 views on Instagram go first, without waiting for Instagram; then the most viewed Instagram films. Why 4: on 2026-11-27 3 Shorts were uploaded and 3 passed 1,000 views, on 2026-11-28 7 at once and 2 passed, on 2026-11-29 9 in one morning and 1 passed; the cause is not separated from the films themselves. It was wrong if fewer than 1 in 4 of the Shorts of 2026-11-30 to 2026-12-06 pass 1,000 views. Before that, 10 a day from 2026-11-28: the same films as the brand Instagram, in the same order (owner \"Yes\" to matching all platforms, 2026-11-28, for the opening study, docs/opening-study-2026-11.md). Uploaded by Claude in YouTube Studio in the owner's Chrome until an automatic route exists; title = the film's line + #shorts, the shop link in the description, the AI label on when any scene is AI-made. Before 2026-11-28 there was no number (the mask push brief said 2 a day; 3 went out on 2026-11-27).",
