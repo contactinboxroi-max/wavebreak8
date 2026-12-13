@@ -23,11 +23,7 @@ the steps, and the brief bans that (`../../briefs/2026-12-13-better-films.md`, r
 - **The number that judges it:** sends plus saves per 100 people reached, and skip rate, both read at 24 hours after
   its own post time (`../../better-films.md`, "Yardstick" and "Read date"). Link taps and profile visits per 1,000 views
   are written down and do not decide.
-- **The win line, copied by name from `../../better-films.md`, confirmed by the owner 2026-12-13, not mine:**
-  - **Pushed:** skip rate of 31% or lower.
-  - **Passed on:** at least 2 sends plus saves and at least 0.5 per 100 people reached.
-  - Both only if reach is 100 or more at the 24 hour read; under 100 the film told us nothing. The job wins if at least
-    2 of the 3 films are passed on.
+- **The win line and the judge, now (owner, 2026-12-13):** this film is made twice, an owner version and a child version, and the judge is now the skip rate gap between the two versions of this story, written in `../../who-film-test.md`; that replaces the old win line, and the number that judges it above no longer decides.
 - **Said first:** the three films differ in many ways at once (candidate, feeling, setting, the person in them, the
   words), so the read of the three together is a lead about whether drawn films earn sends and saves. It does not say
   which idea or setting caused it, and it makes no rule.
@@ -46,30 +42,10 @@ the steps, and the brief bans that (`../../briefs/2026-12-13-better-films.md`, r
   happened (`../../carried-over.md`, section 2).
 
 ## The four answers (one honest line each)
-- **The joke:** there is no joke here; this one is the true thing instead: after years of sleeping on the floor beside
-  her bed, he gets up and goes up the steps himself, and she goes still, then pats the pillow. (Said first: the brief
-  gave the other two films a laugh and a doubt; this is the tender one.)
-- **The hook (first frame, silent):** night, one wide room; an old dog with a grey muzzle lies curled on a round floor
-  bed, head up, eyes on the bed above him where she lies awake on her back; four grey steps stand against the bed's side
-  at his right; words "Years on the floor by her bed." The thumb stops on a scene a dog owner knows (their own old dog
-  at the bedside) and on the words' unfinished question: why is he still on the floor, with steps right beside him?
-  Weak, said first: nothing in this frame is strange, so it stops people by recognition, not surprise.
-- **The payoff on the product:** "Tonight." comes in as he gets up; he walks to the steps, climbs all four by himself
-  and steps onto the bed; she goes still, then smiles and pats the pillow; he walks to her and lies down, the round
-  floor bed empty in the same frame; then a buyer's own photo of the same steps. The proof is the dog getting up alone
-  (`../../product.md`, "Proof shot").
-- **The proven viral hook, moved to dog owners' world:** E10 (`../../evidence.md`, line 22): a dog that had never been
-  on a bed climbs on, ends on the snuggle, 1.3M views, 225.4K likes, 4,041 shares, on a 3,982 follower account (326x
-  followers). Kept: the first time on the bed as the whole moment, and the snuggle as the end. Moved: the dog is old, not
-  a rescue; the person lifting his back legs is gone, he does it alone on the steps; and the person's face carries the
-  feeling E10 leaves to the music. Second, E7 (same file, line 19): the after contradicts the words (5.5M views, 25.4K
-  shares, 1,541 followers, 3,569x): here "Years on the floor" is answered by what he does, as in bed-days, so E7 is the
-  lesser reference. Both references are read from on-screen text, caption and press, not frame by frame
-  (`../../evidence.md`, line 7): recheck E10's beats before the film rests on them.
-  Whether the shape is open: no 2025 or 2026 short was found where an old dog climbing steps back onto the bed is the
-  payoff (`../../evidence.md`, line 28); not finding one is not proof there is none. E10 is from 2025-07-17, so it is
-  not a shape seen breaking out lately, and how many accounts make it now was not counted. The way this piece means to
-  win: the shape moved into a niche that has not seen it (the fourth answer).
+- **The joke:** no joke, the feeling is the hold: after years on the floor beside her bed he climbs the four steps alone, she goes still, then pats the pillow.
+- **The hook (first frame, silent):** night, one wide room, an old dog with a grey muzzle on a round floor bed looking up at the bed where she lies awake, four steps beside him, the opener words ("His climb up, alone." or "Mom's dog climbs up alone.") over "Years on the floor by her bed."; weak, said first: nothing in the frame is strange, so it stops people by recognition, not surprise.
+- **The payoff on the product:** he climbs all four steps by himself and lies down beside her with the round floor bed empty in the same frame, then a buyer's own photo of the same steps; the proof is the dog getting up alone (`../../product.md`, "Proof shot").
+- **The proven viral hook, moved to dog owners' world:** E10 (`../../evidence.md`, line 22: a dog on a bed for the first time, ending on the snuggle, 1.3M views, 4,041 shares, 3,982 followers) kept as the first time up and the snuggle, moved to an old dog doing it alone on steps with her face carrying the feeling; read from on-screen text and press, not frame by frame, so recheck E10's beats before the film rests on them.
 
 ## Who sends it to whom
 - **The one person who gets it sent:** a friend whose old dog sleeps on the floor by her bed.
@@ -124,3 +100,6 @@ the steps, and the brief bans that (`../../briefs/2026-12-13-better-films.md`, r
 6. **Three films, many differences:** a win or loss cannot be pinned to this idea.
 
 ## Go
+Owner, 2026-12-13: "make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to."
+
+This film is one of three stories of the who-film test, each made in an owner version and a child version, see experts/brands/up-again/who-film-test.md.

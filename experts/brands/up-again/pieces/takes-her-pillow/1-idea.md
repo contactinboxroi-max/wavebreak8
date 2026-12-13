@@ -9,21 +9,21 @@ date: 2026-12-13
 ## Tests
 Candidate C of ../../promise.md ("The stubborn old dog": they laugh at their own old dog; the brief calls it "the old
 dog with opinions"), feeling funny. One of the three candidates of ../../briefs/2026-12-13-better-films.md (the other two:
-first-night-up, candidate A; wont-use-steps, candidate D). The yardstick, the win line and the gate are
-../../better-films.md; nothing here replaces them.
+first-night-up, candidate A; wont-use-steps, candidate D). The yardstick and the gate are ../../better-films.md. The
+judge of this film is now the who-film test, ../../who-film-test.md; its win line replaces the old one below.
 - **The guess:** a drawn film in which the old dog has an opinion and acts on it, and which one named friend would send,
   earns sends plus saves. It is the first row of "What stays open and untested" in ../../better-films.md.
-- **The one change, against the drawn films already posted (her-back, bed-days, his-chew):** the feeling is funny, and the
-  dog is the one who decides while the person only reacts. Said plainly: the three films of this job differ in many
-  ways at once (feeling, joke, words, scene), so a read of the three together is a lead, never a finding, and it does
-  not say which change did it (../../better-films.md, "What stays open and untested").
-- **The numbers that judge it:** skip rate, and sends plus saves per 100 reached, both read at 24 hours after its own
-  post time (../../better-films.md, "Yardstick" and "Read date"). Link taps and profile visits per 1,000 views are
-  written down and do not decide.
-- **The win line (../../better-films.md, "Win line", confirmed by the owner 2026-12-13: "I accept the two lines"):**
-  **Pushed:** skip rate of 31% or lower. **Passed on:** at least 2 sends plus saves and at least 0.5 per 100 people
-  reached. Read only if reach is 100 or more. The job wins if at least 2 of the 3 films are passed on. For scale, the
-  best drawn film so far, bed-days, reached 0.38 per 100 and a skip rate of 30.5% (the table in the same file).
+- **The one change inside this test:** two versions of this same drawn film, made twice, that differ only in who the
+  opening words speak to (the person who lives with the old dog, or a grown child whose parent lives with him) and in
+  the first line of the caption (../../who-film-test.md). The drawing, the sound, the timing and the end card are the
+  same. Against the drawn films already posted (her-back, bed-days, his-chew) this film also differs in many ways at
+  once (feeling, joke, words, scene), so nothing is read from that comparison (../../better-films.md, "What stays
+  open and untested").
+- **The number that judges it:** the skip rate gap between the two versions of this story, read at 24 hours after each
+  film's own post time. Sends plus saves per 100 reached and the comments holding the word DOG are written beside it
+  and do not decide. Link taps and profile visits per 1,000 views are not counted per film
+  (../../who-film-test.md).
+- **The win line:** see ../../who-film-test.md. It is not repeated here, so it cannot go out of date.
 
 ## Angle and stage
 - **Angle:** the old dog who is not asking for help, he is taking over. His opinion is the joke; she only reacts.
@@ -37,18 +37,28 @@ first-night-up, candidate A; wont-use-steps, candidate D). The yardstick, the wi
 ## The four answers (one honest line each)
 - **The joke:** words say he is too old for the bed; he climbs the four steps by himself and the next shot has him on
   her pillow and her lying awake on the edge, so the words were wrong twice: he is on the bed, and it is his bed now.
-  On screen: "She said he's too old for the bed." until the cut, then "It's his pillow now." in its place.
+  On screen: "She said he's too old for the bed." until the cut, then "It's his pillow now." in its place. Weak, said
+  first: "It's his pillow now." only captions what the picture already shows (METHOD.md: words and picture do
+  different jobs). It is kept because it turns the first line around; if the fresh readers find it flat, the first
+  line stays up over the pillow picture and the picture alone contradicts it.
 - **The hook (first frame, silent):** the old dog, face seen, grey muzzle and white brows, lying in his own round bed
   on the floor at night, eyes open, looking up at the human bed where she lies asleep on her pillow, the four grey
-  steps against its side; the words write him off. A thumb stops on a face and on words the picture seems to agree with.
+  steps against its side; two lines of words over the wall: the opener (it differs by version) and "She said he's too
+  old for the bed." Weak, said first: this is a setup frame, not the strongest picture; why a thumb stops on it (an
+  old face, words the picture seems to agree with) is a guess, not measured.
 - **The payoff on the product:** he walks up the four steps by himself and across the bed to her pillow, the cut shows
   the pillow his, and the last beat is the buyer's own photo of the same steps with "Bed steps for small old dogs" and
-  "Link in bio". The steps are how he got there; the pillow tops the joke instead of explaining it.
+  "Link in bio". The steps are how he got there; the pillow tops the joke instead of explaining it. Weak, said first:
+  the product is the way in, not the laugh (the laugh falls on the dog and the pillow), so bet 7 of
+  experts/00_bets/METHOD.md is only half met; the buyer's photo does not undercut the joke because it comes after it.
 - **The proven viral hook, moved:** E7 (5.5M views, 25.4K shares, on a 1,541 follower account): words that write an old
   dog off, then a hard cut to the dog doing the thing, so the after contradicts the words. Kept: the written off line
   and the hard cut. Moved into dog owners' own world: the thing written off is the bed, the contradiction comes in two
   steps (he is on the bed, then he is on her pillow), and the one who loses is the owner. E1 (2.2M views, 18.5K shares,
-  817 followers) is the second reference: an old dog and a tall bed, here with the steps as the answer.
+  817 followers) is the second reference: an old dog and a tall bed, here with the steps as the answer. Said plainly:
+  the shape is kept (words write him off, a hard cut, the after contradicts them) and the content is moved (a bed and
+  a pillow instead of a puppy); both references ran 18 to 34 s and this film runs about 10.8 s, so the shape is
+  borrowed at a third of the length, untested at that length.
 
 ## Who sends it to whom
 - **The one person:** a friend whose old dog rules the house, the one who has given up half the bed.
@@ -73,6 +83,10 @@ first-night-up, candidate A; wont-use-steps, candidate D). The yardstick, the wi
 - **The climb with no pause may read as "dogs take to steps at once"**, against the doubt owners repeat most, "she just
   won't use them" (../../audience.md, their doubts). The film says nothing about time, and it starts at night with the
   steps already his. It must not be paired with words about how quickly.
+- **The opener adds a second line to frame 1.** Two lines of words over a picture that is already slow may read as
+  clutter, and in the owner version "She said" is not clearly the woman in the bed (she may read as the viewer, with
+  "she" as someone else). In the child version "She" reads as mom. The same drawn woman is both: the words, not the
+  picture, say who she is.
 - **Her line "She said" makes her the speaker** of words the film's narrator writes. She says nothing in the film, and
   the words are third person; if a reader hears it as her real voice over a made person, it is changed to words with no
   speaker.
@@ -107,3 +121,8 @@ first-night-up, candidate A; wont-use-steps, candidate D). The yardstick, the wi
   Nothing medical is claimed.
 
 ## Go
+Owner, 2026-12-13:
+"make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to."
+
+This film is one of three stories of the who-film test, each made in an owner version and a child version; see
+experts/brands/up-again/who-film-test.md.

@@ -341,4 +341,20 @@ Fresh reviewer, 2026-12-13, 12 findings. Each was checked by the lead against th
 
 ## 8. Progress
 
-(Empty at the start. The lead writes: next step, checks run with results, findings, changes of plan, dead ends.)
+**2026-12-13, CP0 and CP1 done (lead read every file, ran every proof).** Order change: T0.1, T1.1 to T1.3 and T2.4 ran at
+the same time (different files); nothing in the plan depends on CP0 finishing first.
+- CP0: `experts/brands/up-again/who-film-test.md` written, all ten headings, "Proposed, not yet confirmed". The heading proof prints
+  ok. Lead changed one agent line: a late read is marked late and still used (the agent had made it "not counted").
+- CP1: `pieces.gate('up-again', p, 3)` prints `[]` for takes-her-pillow, first-night-up, wont-use-steps; `pieces.py --selftest` exit 0;
+  no dash in the 17 files. Go sections hold the owner's words of 2026-12-13.
+- T2.4: `who_diff.py --selftest` exit 0 (7 cases). Its real path (import a reel script, `studio.RNG` reseed, `sound(version)`) is
+  untested until CP2 has scripts.
+- Change from the draft openers (accepted): first-night-up owner "His climb up, alone." / child "Mom's dog climbs up alone." ("first
+  night" is never shown, it would claim how soon a dog uses the steps). Others as drafted: takes-her-pillow "Your dog, your bed." /
+  "Mom's dog, mom's bed." (size 64 both); wont-use-steps "He won't use the steps." / "Mom's dog won't use the steps." (two lines, size 72).
+- Facts found: `docs/listings/KITS.md` has no Up Again block, the agents used `experts/brands/up-again/product.md`. `reel_<name>.py` is not
+  listed in any `3-shots.md`: each T2.x agent MUST add its own row (script path) or `pieces.unlisted` rejects the cut. wont-use-steps
+  needs a new held face turned to the viewer and a paw held in the air; first-night-up needs the round floor bed (see
+  `reel_his_chew.py`); takes-her-pillow needs her lying at the edge and him on the pillow (new drawing, listed in its 2-chain.md).
+- `python inbox.py`: exit 10 (goals behind, not a failure), its freshness line already showed problems from other jobs.
+- NEXT: CP2. Three reel scripts, one agent each (T2.1 to T2.3), then the lead reads every frame sheet, then cold readers.

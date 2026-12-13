@@ -3,14 +3,14 @@
 What the viewer asks at each beat. The rules: `experts/CONTEXT.md`, stage 2. Times are the plan's, before any cut exists:
 the story is 8.4 s, then the earlier films' end card, 2.4 s (10.8 s in all). One wide room is held to the end, as in
 bed-days from v9 (its readers lost the room when it changed between shots). Words: only two lines, set in
-`studio.SAFE`: "Years on the floor by her bed." from 0 s to the end card, and "Tonight." under it from 1.4 s. No
-voice; she says nothing; her sound is breath and a pillow's soft tap, made in the script as in the other films.
+`studio.SAFE`: the opener (the one thing that differs between the two versions, see Versions below) above, from 0 s
+to 2.5 s; "Years on the floor by her bed." from 0 s to the end card; "Tonight." from 2.5 s. No voice; she says nothing; her sound is breath and a pillow's soft tap, made in the script as in the other films.
 
 | Beat | Shown | Answers | Leaves open |
 |---|---|---|---|
-| 0 to 1.4 s | One wide frame, night: a bedroom wall, a bed seen side on with its headboard and pillow at the left, her lying awake on her back on the pillow, her sweater and a hand resting on the blanket, slowly stroking it; below the bed on the wood floor a round dog bed, and on it a small old dog with a grey muzzle and grey brows, curled, his head up, eyes on the bed above him; the four grey steps stand against the bed's side to his right. Words: "Years on the floor by her bed." His chest breathes; one slow blink | Opens | Why is he still on the floor, with steps right there? |
-| 1.4 to 2.5 s | "Tonight." comes in under the first line as he lifts his head and his ears rise; he gets up, front first, rear last, at his own pace; her hand keeps stroking, her eyes on the ceiling | He is going somewhere, tonight is not like the others | Where is he going, and does she see? |
-| 2.5 to 3.5 s | He walks the few steps across the boards to the foot of the steps, even strides, and stops with his nose to the bottom step; the round bed behind him is empty | He means the steps | Will he really go up? |
+| 0 to 1.4 s | One wide frame, night: a bedroom wall, a bed seen side on with its headboard and pillow at the left, her lying awake on her back on the pillow, her sweater and a hand resting on the blanket, slowly stroking it; below the bed on the wood floor a round dog bed, and on it a small old dog with a grey muzzle and grey brows, curled, his head up, eyes on the bed above him; the four grey steps stand against the bed's side to his right. Words: the opener, and "Years on the floor by her bed." under it. His chest breathes; one slow blink | Opens | Why is he still on the floor, with steps right there? |
+| 1.4 to 2.5 s | He lifts his head and his ears rise; he gets up, front first, rear last, at his own pace; the opener is still up and goes out at 2.5 s; her hand keeps stroking, her eyes on the ceiling | He is going somewhere, tonight is not like the others | Where is he going, and does she see? |
+| 2.5 to 3.5 s | "Tonight." comes in under the first line as he walks the few steps across the boards to the foot of the steps, even strides, and stops with his nose to the bottom step; the round bed behind him is empty | He means the steps | Will he really go up? |
 | 3.5 to 5.3 s | He climbs the four steps one at a time, careful, a pause on each with his front paws up, then his hind paws follow (the climb of bed-days v12, 0.37 s a step); at the second step her eyes slide down to him, at the third her head turns, her hand stops mid stroke | Yes, and she has seen | What will she do? (the question about him has grown into one about her) |
 | 5.3 to 6.2 s | His front paws reach the mattress, his hind paws come up onto the top step. Her whole frame goes still: the hand stopped, her breath held (her chest stops rising), her eyes on him, her lips a little apart. Held 0.6 s, the room's hush the only sound | He did it alone, and it means something to her | Is she going to cry, or is she glad? |
 | 6.2 to 7.4 s | A smile grows slowly; her hand lifts off the blanket, comes down on the pillow beside her head and pats it twice, softly, the pillow dipping a little; her eyes still on him | She is glad, and she is asking him in | Will he come? |
@@ -74,3 +74,20 @@ Does not exist, to be drawn or written:
   first time ending on the snuggle; kept: the first time up and the snuggle; moved: an old dog, steps and not a lift,
   alone, and the person's reaction as the beat. E7 (5.5M views, 25.4K shares; line 19) as the second reference: the
   words write the floor in as his place, and what he does contradicts it.
+
+## Versions
+The same film in two versions: only the opener and the caption's first line change, everything else (drawing, sound,
+timing, "Years on the floor by her bed.", "Tonight.", the end card) stays the same. The child version is the same film
+with other opening words. The opener is shown from 0 to about 2.5 s and is gone by 3.4 s.
+- **Owner opener:** "His climb up, alone." (4 words, speaks to the person who lives with the old dog).
+- **Child opener:** "Mom's dog climbs up alone." (5 words, speaks to a grown child whose mom lives with the old dog).
+  Both fit inside `studio.SAFE` words (the longer one is set a little smaller than 72 px so it fits, the same size
+  in both versions). The draft "first night up" was changed to "climb up": "First night" is never on screen, it
+  would read as a claim about how soon a dog uses the steps (`1-idea.md`).
+- **Owner caption, first line:** "He climbed up alone, and she patted the pillow." (9 words).
+- **Child caption, first line:** "Mom's dog climbed up alone, and she patted the pillow." (10 words).
+- **Both captions, the rest:** the same: "The last photo is a buyer's own photo of the same steps." then the last line "Comment DOG and we will message you the link", then the hashtags as on her-back. No price line, no sale line, no claim
+  about how long a dog takes, nothing medical (`../../product.md`, "Limits and banned claims").
+- **Timing:** story 8.4 s plus the end card 2.4 s (a buyer's own photo of the steps, "Link in bio") is 10.8 s in all,
+  inside 7 to 14 s. The opener sits in the first beat and the next, so no beat moves; only "Tonight." now comes in at
+  2.5 s instead of 1.4 s, so that three lines are never up together.

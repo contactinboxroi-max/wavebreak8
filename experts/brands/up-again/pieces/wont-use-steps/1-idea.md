@@ -9,25 +9,26 @@ date: 2026-12-13
 ## Tests
 Candidate D of `../../promise.md` (line 18): getting an old dog to use the steps, the doubt viewers repeat most, "she
 just won't do it". Batch brief: `../../briefs/2026-12-13-better-films.md` (row `wont-use-steps`, line 35). Feeling: the
-doubt answered. The brief's one reading, `../../better-films.md`, applies unchanged.
+doubt answered. The yardstick of `../../better-films.md` is reused; its win line is replaced by the test's, below.
 
-- **The guess.** A drawn film that opens on the buyer's own sentence ("He won't use the steps.") and ends on one small,
-  true thing the dog does, sent to the one person who said that sentence, is passed on more than the drawn films so far
-  (the guess in `../../better-films.md` line 111, here with a named sender).
-- **The one setting changed on purpose.** The last line turns the film's question back on the viewer ("What did yours do
-  first?"): move 5 of `research/findings/2026-12-07-q-0200.md` (lines 23 to 24, 42 to 44), never measured on our films.
-  The opening on the buyer's own doubt is not the change: it was read once and told us nothing (`../../carried-over.md`
-  line 63; `../../results.md` line 42).
-- **The number that judges it.** Sends plus saves per 100 people reached and skip rate, both at the film's own 24 hour
-  read (`python brand_post.py status --brand=up-again`, fields `shares`, `saved`, `reach`, `reels_skip_rate`). Comments
-  are written down beside them for move 5 (the status line prints `comments`); they do not decide the win line.
-- **The win line, copied by name from `../../better-films.md` (owner, 2026-12-13: "I accept the two lines"), lines 57 to
-  64:** (1) **Pushed:** skip rate of 31% or lower. (2) **Passed on:** at least 2 sends plus saves and at least 0.5 per
-  100 people reached. Read only when reach is 100 or more; below that this film told us nothing. The job wins if at least
-  2 of the 3 films are passed on. Not invented here.
-- **Said plainly.** The three films differ in many ways at once (the angle, the feeling, the event, the last line), so
-  the read of the three is a lead and never says which idea or setting caused it (`../../better-films.md` line 122).
-  Nothing here predicts views (`../../../../03_virality/METHOD.md` lines 74 to 79).
+- **The guess.** None about which version wins. The test asks which opening stops fewer thumbs: the one that speaks to the
+  person who lives with the dog ("He won't use the steps.") or the one that speaks to a grown child whose parent does
+  ("Mom's dog won't use the steps."). The film under both is the same drawing.
+- **The one setting changed on purpose.** Who the opening words speak to, and the caption's first line in the same split
+  (`2-chain.md`, "Versions"). Everything else is identical in the two versions, including the last line "What did yours
+  do first?" (move 5 of `research/findings/2026-12-07-q-0200.md`, lines 23 to 24 and 42 to 44), which is never measured on
+  its own here: it is in both versions or in neither.
+- **The number that judges it.** Skip rate at the film's own 24 hour read (`python brand_post.py status --brand=up-again`,
+  field `reels_skip_rate`, with `reach`) for each version, and the gap between the two. Sends, saves and comments are
+  written beside them (the status line prints `shares`, `saved`, `comments`) and are a lead only.
+- **The win line:** `../../who-film-test.md`. The judge is the skip rate gap between the two versions of this story, read
+  as that file writes it.
+- **Said plainly.** Two versions of one film, differing only in words, can be read against each other; one story alone
+  cannot say who to aim at. At about 100 people reached a skip rate wanders by about 5 points, so "no clear winner" is
+  the likeliest result. What the film claims: one particular drawn dog, who would not use the steps, took the first one by
+  himself. What it does not claim: that dogs learn steps quickly or slowly, in how many tries or days, that this dog
+  will go on to the bed, or that any dog will do what he did. Nothing here predicts views
+  (`../../../../03_virality/METHOD.md` lines 74 to 79).
 
 ## Angle and stage
 - **Angle:** the doubt answered. The viewer's own sentence is the opening words, in the third person ("He won't use the
@@ -47,8 +48,8 @@ doubt answered. The brief's one reading, `../../better-films.md`, applies unchan
   the first step and says nothing about the rest. The understatement is the joke ("He took one.").
 - **The hook (the first frame, silent):** a small old dog with a grey muzzle and white brows sits square at the foot of
   four grey steps against a bed, his body side on and his head turned to us, heavy lids, flat brows: the face of an owner's
-  dog who has decided. The words over it: "He won't use the steps." A thumb stops on a dog who looks straight at the
-  viewer beside the thing the viewer bought or has seen, with the viewer's own sentence on it.
+  dog who has decided. The words over it: "He won't use the steps." The picture is the dog; the words are the viewer's situation, so they do
+  different jobs. Whether the face stops a thumb at phone size is untested.
 - **The payoff on the product:** the four steps, exactly as built, and the dog on the first one by himself, all four paws
   on the first tread, the other three above him. It tops the joke: "won't" turns into one step, and the film stops
   there.
@@ -125,6 +126,15 @@ doubt answered. The brief's one reading, `../../better-films.md`, applies unchan
   "He took one." and nothing else changes.
 - **The hook is a new picture for the rig:** a held deadpan face to the viewer on a side on sitting body (his-chew's
   note: a turn once drew "a thin, mask-like face for two frames"). Whether it reads at phone size is untested.
+- **The biggest doubt is "she just won't use them", and a drawn step in 8 seconds could answer it too well.** The film
+  must not read as "dogs get it quickly" (nor "slowly"). It shows one dog and one tread, no counter, no cut to another
+  day. If a cold reader says "so it works in a minute", the film is changed before it posts.
+- **The opening words are on screen only until 3.4 s.** The sentence is the whole stake; a viewer who looks away at 2 s
+  has not met it, and the child version is one word longer ("Mom's dog won't use the steps."). No person is drawn in
+  either version, so "Mom's dog" is carried by words alone.
 - **The shape sits close to bed-days** (above), so a result may say only that this shape works or fails on this account.
 
 ## Go
+- Owner, 2026-12-13: "make a film test that answers the biggest problem it can. Make as many films as you need, use all the tools a professional film maker would, download them if you need to."
+- This film is one of three stories of the who-film test, each made in an owner version and a child version, see
+  `experts/brands/up-again/who-film-test.md`.
