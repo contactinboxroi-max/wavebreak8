@@ -19,8 +19,9 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 | `pinterest-seo` | clawhub.ai/social-media-skills/pinterest-seo | version `1.0.0` (2026-07-24) | MIT-0 | pin search words for goal 6; no publishing path |
 | `hooksmith` | github.com/arhamhi/hooksmith | `1a1c13c3` (v0.2.0, 2026-06-10) | MIT | Reel openings and caption hooks for goal 7; its one script left out |
 | `humanizer` | github.com/blader/humanizer | `a32f2440` (v4.0.0, 2026-11-19) | MIT | a check for AI-writing tells in captions, posts and buyer mail; owner yes 2026-12-03; its one script left out |
+| `planner` | Kem (`kem_glitch`, Glitch Cat Club), claude.ai/artifact/HudsPRtFHXFtGmj1vtrtyp | read 2026-12-13, no version | none stated ("ready to copy and make your own") | turning an agreed goal into one plan file a fresh session runs with sub-agents; a local "In this store" section binds it to the charter dials and the calendar; owner yes 2026-12-13 |
 
-**No set can reach the live store.** All seven are methodology. None has credentials, network
+**No set can reach the live store.** All eight are methodology. None has credentials, network
 access, a script, or a write path. None extends the `--commit` autonomy rules in the root
 `CLAUDE.md`. The `ab-testing` skill is the one that sounds closest to an authorization and is
 not one: it teaches how to design a test, and the rehab velocity cap, the per-action confirm and
