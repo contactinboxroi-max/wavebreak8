@@ -4010,6 +4010,17 @@
    "repeat_days": null,
    "done": false,
    "check": "python -I -c \"import re;t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert re.search(r'who-film wont-use-steps-child: reach \\\\d+',t)\\\""
+  },
+  {
+   "id": "up-again-community-source-plan",
+   "due": "2026-12-14",
+   "goal": "up-again",
+   "what": "Run the plan docs/instagram-community-source-plan-2026-12-13.md: Up Again as the plain-answer source for old-dog bed problems across all five awareness stages, plus a community routine, with carousels, Stories, films and YouTube Shorts. Claim it, run CP0 to CP5 in order, write each checkpoint's result into the plan's Progress.",
+   "why": "Owner, 2026-12-13: build a loyal audience with a strong sense of community, become the source for people with problems related to the brand, cover all awareness stages; scope both in stages with carousels; success is sends and saves; Instagram and YouTube Shorts.",
+   "then": "CP5 writes the day 30 read into experts/brands/up-again/results.md under the heading 'source-by-stage day 30'. Close with python due.py done up-again-community-source-plan.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'source-by-stage day 30' in t\""
   }
  ]
 }

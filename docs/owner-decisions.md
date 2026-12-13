@@ -6985,3 +6985,16 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - **Told to the owner and left open:** only a daily Story is queued for Up Again on those days, so the six test films are the only Reels and the page runs below its 4 a day for six days unless other approved films are moved in. He has not said to fill them.
 - **Cannot answer:** whether anyone pays. It answers who the films should speak to.
 - **Lifted/held:** the 2026-12-12 holds are unchanged (paid search, up-again-make-funnel, up-again-climb-b-bed, up-again-christmas-films, up-again-who-test).
+
+## 2026-12-13, evening: Up Again community and "the source" plan (owner)
+- **The ask, in the owner's words:** "I want to build loyal audience with a strong sense of community on my Instagram page"; "I want to become the source for people with problems related to my brand"; "I want to cover all awareness stages". Scope: both stages of work, "with carousels posts as well"; success is sends and saves; Instagram and YouTube Shorts. The plan: `docs/instagram-community-source-plan-2026-12-13.md` (calendar `up-again-community-source-plan`).
+- **Answers to the plan's decisions D1 to D8 (owner, same evening):**
+  - D1, club line: "Up Again Dog Club - UADC for short".
+  - D2, stage 1 pieces with no product card: "Yes".
+  - D3, pace for new pieces: asked what "new pieces" means; told it is posts, he said "4" (4 new posts a day). The lead reads the charter limits that apply to Up Again before scheduling and tells the owner if any must change.
+  - D4, follower dog photo rule (written yes in a DM, first name only unless allowed, no prize or payment): "Acceptable".
+  - D5, YouTube channel: "It already exists". Whether `youtube-auth` has run is not known: task T0.3 checks.
+  - D6, carousels: "Yes" (to building the posting step T3.0). The public address for the pictures (the existing one belongs to the store-named project) is not settled: the next session asks it in one line before any picture is hosted.
+  - D7, Story slot: "Other hours" (the daily 16:00 UTC re-share Story rows stay).
+  - D8, each Up Again Reel also goes to the Up Again Facebook Page: "I confirm."
+- **Not yet said:** the win line, the kill line and the content plan by stage (CP1), and the community file (CP2). Each needs the owner's own yes before any piece is made.
