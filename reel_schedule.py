@@ -3,8 +3,9 @@
     python reel_schedule.py list                 what is scheduled, posted or waiting
     python reel_schedule.py check                can this machine reach Meta for every brand named in the schedule
     python reel_schedule.py run [--commit]       post what is due (dry run without --commit)
-    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>" [--not-ai] [--story]
+    python reel_schedule.py add <brand> <film> <file> <caption> <at-UTC ISO> "<the owner's words approving it>" [--not-ai] [--story] [--no-dog-ask]
                                                  --not-ai: no AI footage in it (motion graphics, real photos), so no AI label
+                                                 --no-dog-ask: keep the Instagram caption as written (a stage 1 film carries no link and no ask)
                                                  --story: post the film as a Story, not a Reel (no-AI films only; the
                                                  film name is the Story's name, recorded in product data/brand_stories.json)
 
@@ -31,11 +32,11 @@ MIN_GAP_MIN = 30
 DOG_ASK = "Comment DOG and we will message you the link."   # owner "Yes caption line", 2026-12-08
 
 
-def ig_caption(brand, caption):
+def ig_caption(brand, caption, no_dog_ask=False):
     """Up Again's Instagram caption ends on the DOG ask (before the hashtags), only while the DOG reply is on
     (comment_reply.DM_LIVE_UPAGAIN), so nobody comments into silence. Facebook sends no message for a comment, so
-    the Facebook Reel keeps the caption as written. Test: up-again-dog-comment-2026-12 in product data/brand_ab.json."""
-    if brand != "up-again" or not caption or DOG_ASK in caption:
+    the Facebook Reel keeps the caption as written, and so does a row marked no_dog_ask. Test: up-again-dog-comment-2026-12 in product data/brand_ab.json."""
+    if brand != "up-again" or not caption or no_dog_ask or DOG_ASK in caption:
         return caption
     import comment_reply
     if not comment_reply.DM_LIVE_UPAGAIN:
@@ -141,7 +142,7 @@ def cmd_run(commit):
                                                     "by_hand": "reel_schedule.py, owner approved: " + e["approved"]})
             _write(b.STORIES, data, nl, 1)
             print("STORY POSTED", e["brand"], e["film"], mid); did = True; did_brands.add(e["brand"]); continue
-        mid = b.publish(e["brand"], "REELS", f, caption=ig_caption(e["brand"], e["caption"]), ai=e.get("ai", True))
+        mid = b.publish(e["brand"], "REELS", f, caption=ig_caption(e["brand"], e["caption"], e.get("no_dog_ask", False)), ai=e.get("ai", True))
         r = b.call(e["brand"], "GET", mid, fields="permalink,is_ai_generated")
         data, nl = _read(REC)
         data.setdefault(e["brand"], []).append({"film": e["film"], "at": _now().isoformat(), "id": mid, "url": r["permalink"],
@@ -166,7 +167,7 @@ def cmd_run(commit):
         print("NOTHING DUE")
 
 
-def cmd_add(brand, film, file, caption, at, words, not_ai=False, story=False):
+def cmd_add(brand, film, file, caption, at, words, not_ai=False, story=False, no_dog_ask=False):
     if brand not in b.BRANDS:
         sys.exit(f"unknown brand {brand}")
     if not (HERE / file).exists():
@@ -180,17 +181,20 @@ def cmd_add(brand, film, file, caption, at, words, not_ai=False, story=False):
         line["ai"] = False
     if story:
         line["kind"] = "story"
+    if no_dog_ask:
+        line["no_dog_ask"] = True
     data["entries"].append(line)
     _write(LIST, data, nl, 1)
     print("scheduled", brand, film, at)
 
 
 did_brands = set()
+FLAGS = ("--not-ai", "--story", "--no-dog-ask")
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["list"]: cmd_list()
     elif a[:1] == ["check"]: cmd_check()
     elif a[:1] == ["run"]: cmd_run("--commit" in a)
-    elif a[:1] == ["add"] and len([x for x in a if x not in ("--not-ai", "--story")]) == 7:
-        cmd_add(*[x for x in a[1:] if x not in ("--not-ai", "--story")], not_ai="--not-ai" in a, story="--story" in a)
+    elif a[:1] == ["add"] and len([x for x in a if x not in FLAGS]) == 7:
+        cmd_add(*[x for x in a[1:] if x not in FLAGS], not_ai="--not-ai" in a, story="--story" in a, no_dog_ask="--no-dog-ask" in a)
     else: sys.exit(__doc__)
