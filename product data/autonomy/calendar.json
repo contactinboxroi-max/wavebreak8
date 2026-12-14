@@ -4116,12 +4116,10 @@
    "why": "Without a tag per film and the checkout outcomes, no film or checkout test can be read down to money.",
    "then": "Commit, write the result in the plan's Progress, then start CP2 (the film factory). Before any CP1 deploy, amend brand_ab.json tests dog-comment-2026-12, up-again-page-trust-2026-12 and up-again-search-answers-2026-12 (plan CP1).",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "node cloudflare/upagain/tests/count.test.mjs && node cloudflare/upagain/tests/pay.test.mjs && node cloudflare/upagain/tests/page-outcomes.test.mjs && node cloudflare/upagain/tests/search-page.test.mjs && node --test cloudflare/dm-worker/worker.test.mjs && python filmcodes.py --selftest",
-   "claimed": {
-    "by": "leverage-plan",
-    "at": "2026-12-14T11:06:36+00:00"
-   }
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed (filmcodes selftest: all pass)"
   },
   {
    "id": "up-again-runner-prompt",

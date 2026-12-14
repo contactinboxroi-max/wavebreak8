@@ -458,3 +458,23 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   - Open, lead's step on the owner's yes: the hourly runner's prompt (T0.2) so reads run every hour and
     `upagain_reads.jsonl` is committed. Until then a read missed is taken late on the next run that happens.
   - Next: CP1 (T1.1 to T1.5 in parallel; code only, no deploy before 2026-12-30).
+- **2026-12-14 about 11:30 UTC, owner "Yes you may"** to master and the hourly reads. Master fast forwarded to
+  4e75c89d (CP0 only). `update_trigger` was refused: agents may edit only routines they created. Paste-ready text:
+  `docs/reel-runner-prompt-2026-12-14.md`; calendar `up-again-runner-prompt`. Owner then said "I allow you to change
+  it"; asked whether to replace it instead (new routine, same minute and Haiku model, old one deleted with its run
+  logs). Waiting on that answer.
+- **2026-12-14, CP1 code DONE, nothing deployed** (commits 818ea23c T1.1, 2fc81d4f T1.2, f697034a
+  T1.3, a80ee0fa T1.4, 5c86d819 T1.5). All five sub-agents stopped once on the 5 hour usage limit (reset 11:00 UTC)
+  and were resumed. The lead read every diff and ran: count, pay, page-outcomes, search-page tests 0; `node --test`
+  worker 11 of 11; `filmcodes.py --selftest` 0; `pieces.py --selftest` 0; `brand_post.py --selftest` 0; `git diff
+  --check` clean; no dashes in 19 changed files; `due.py done up-again-leverage-cp1` ran its check and closed it.
+  Break run by the lead: film tag regex `{2}` fails count.test (exit 1), restored identical, passes.
+  - Findings: gift_counts' `counts()` already keeps only keys whose first 4 characters are digits, so `code|` keys
+    never reached the split (T1.4 changed only its comment). The search page's claims each trace to a live page
+    line or product.md (list in the T1.5 report); it leaves out every rating, review and the borrowed buyer photo.
+    History from count.js comments moved to `docs/owner-decisions.md`.
+  - **CP1 stays off master until card (a):** any `deploy.sh main` from master would publish the search page (and
+    tell IndexNow) without the owner's yes. Still open before card (a): the draft check (`deploy.sh draft`, open
+    with `?src=test` in a normal browser, not an automated one, since the page sends nothing from a program run
+    browser), and the brand_ab.json amendments in CP1's header.
+  - Next: CP2 (the film factory: T2.1 to T2.3 in parallel; T2.4 after).
