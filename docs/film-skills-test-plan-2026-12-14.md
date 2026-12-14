@@ -54,6 +54,12 @@ README files and a few raw files were read, so everything below must be re-read 
 | 2. `klsoen/opus-js-animations` | 42, MIT, 2026-10-03 | Node 22, Chrome, ffmpeg, Python, whisper | frame as a pure function of time, a determinism check. Mild flag: a fallback path downloads and runs an unchecked `yt-dlp` binary |
 | 1. `Safiullah-Rahu/claude-video-skills` | 7, MIT, 2026-11-11 | Node, Python, Chrome, ffmpeg, `npx -y hyperframes@0.8.210` | 61 skills, a QA analyser. `npx -y` runs a remote package; font downloader and engine unread |
 | 4. `MarcinSufa/claude-watch-video` (plugin watch-video) | 19, MIT, 2026-12-14 | Python, ffmpeg; optional hosted speech to text and Jira | not a film maker: it reads a finished MP4 (keyframes and transcript). Tested only as a read-back check on our own films |
+| 5. plugin `animation-studio` (Afaq Rashid, Anthropic plugin directory, community tier, version 1.1.0) | not known | not known | added 2026-12-14 on the owner's yes. Listing text only: hand-drawn animated short films, every frame drawn in code, soundtrack synthesized in code, 1080p MP4, 16:9 or vertical 9:16. Closest to our drawn style. Files not seen |
+| 6. plugin `video-shotcraft` (Wei Yihao, Anthropic plugin directory, community tier) | not known | Remotion (Node) | added 2026-12-14 on the owner's yes. Listing text only: product videos with Remotion, shot recipes, motion previews, SFX, a template. Files not seen |
+
+Left out on purpose (owner told 2026-12-14): hosted generators that run on an account and credits (ManyMotions editor, Clipwave, two
+Abracadabrax plugins), because the rules are never to pay or attach accounts; `Video Factory` (needs a Mac app and camera takes),
+`My Video Gift` (photo and song gifts), `Video Cleanup` (talking-head audio and picture).
 
 ## 3. Tasks (each owns its files; none share a file in a checkpoint)
 
@@ -71,6 +77,12 @@ post, deploy, pay, accept terms or touch `product data/*.json`, `calendar.json`,
 - T0.3 candidate 1: the same for `Safiullah-Rahu/claude-video-skills`, including `fonts/get_fonts.py` and what `hyperframes` does.
   Owns `skilltest/safety-1.md`. Lowest priority; skip if T0.1 and T0.2 both fail.
 - T0.4 candidate 4: the same for `MarcinSufa/claude-watch-video` `scripts/`. Owns `skilltest/safety-4.md`.
+- T0.5 candidate 5: `animation-studio`. First find where its files live (the plugin listing's author, the directory entry, a
+  public repo) and download every file to `skilltest/src-5/` with `curl`; if the full files cannot be got, the verdict is
+  "not read, not tested", never a guess from the listing. Same report as T0.1; also say what the synthesized soundtrack
+  step runs and whether anything reaches the network. Owns `skilltest/safety-5.md`.
+- T0.6 candidate 6: `video-shotcraft`. Same as T0.5, and also read what `npm install` of Remotion and the template would
+  run (install scripts, downloads, the browser it fetches). Owns `skilltest/safety-6.md`. Lowest priority after 3, 2 and 5.
 - Pitfall for every task: report only what the files say, mark each statement SEEN (file and line) or GUESSED, and name
   the files not read. A summary of a file is not the file.
 
@@ -81,14 +93,14 @@ post, deploy, pay, accept terms or touch `product data/*.json`, `calendar.json`,
   (created before checkpoint 0, see section 9).
 
 **Checkpoint 2 (offline trial, one sub-agent per surviving candidate, in parallel):**
-- T2.1, T2.2 and, if kept, T2.3: install the candidate only in its own throwaway folder. Install and render are
+- T2.1, T2.2, T2.5 (candidate 5), and, if kept, T2.3 and T2.6 (candidate 6): install the candidate only in its own throwaway folder. Install and render are
   two separate steps. Install with scripts off (`npm install --ignore-scripts`; pip with no build hooks where
   possible); a candidate that cannot install that way is reported, not forced. Run every step with a cleared
   environment that keeps ONLY the proxy and certificate variables this container needs (`HTTPS_PROXY`,
   `HTTP_PROXY`, `NO_PROXY`, `SSL_CERT_FILE`, `NODE_EXTRA_CA_CERTS`, `REQUESTS_CA_BUNDLE`, copied by name, values never
   printed) plus `HOME=<its folder>` and `PATH`: never `env -i` with nothing kept, and never unset the proxy. Render
   with the network blocked (`unshare -n`; if that does not work here, say so and stop that candidate, do not
-  render with the network on). Render the fixed brief silent (no voice-over script is ever run). Never run candidate 2's
+  render with the network on). Render the fixed brief silent (no voice-over script is ever run; candidate 5's own code-made soundtrack may run only if safety-5 shows it uses no network). Never run candidate 2's
   `yt-dlp` fallback. Save the MP4, six frames from the MP4 at fixed times (0.5, 2, 4, 6, 8 s and the last second),
   and a note of render time and any error. Each owns only its folder
   `skilltest/<name>/`. Pitfalls: `api.elevenlabs.io` is already connected to the owner's account by the network proxy,
@@ -210,3 +222,10 @@ Verdict of the review: "needs changes". Every finding is written here and applie
 - Buildable: all cited line numbers hit; commit 8f1f0930 exists; the view counts are at `results.md` lines 65 to 91
   (applied: cited); the target is the Linux container, commands are `bash` and `python` (applied: stated in section 2).
 - Calendar: `film-skills-test` added with the check `grep -q '^RESULT:' docs/film-skills-test-plan-2026-12-14.md`.
+
+## 10. Change after review, 2026-12-14 (owner "Yes")
+
+Candidates 5 (`animation-studio`) and 6 (`video-shotcraft`) were added to section 2 and tasks T0.5, T0.6, T2.5, T2.6 were
+added. Reason: the first list came from a GitHub search only; the plugin search had found them and they were left out
+without a written reason. Their files have not been seen, so they stay behind the same checkpoint 0 safety read as the others.
+Nothing is installed. The review of section 9 was not repeated for this change.
