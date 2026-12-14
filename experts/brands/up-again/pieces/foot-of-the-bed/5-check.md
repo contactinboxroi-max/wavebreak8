@@ -1,12 +1,12 @@
 # 5. Check: foot-of-the-bed
 
-Caption: Years ago he picked the foot of the bed. He has never picked anywhere else.
+Caption: The foot of the bed. He has never picked anywhere else.
 
 #seniordog #olddog
 
 Where each claim comes from (no health claim, no product, no link, no tag or review asked, no "Comment DOG"):
-- "he picked the foot of the bed", "never picked anywhere else": one chosen spot for an old dog is the feeling in `audience.md` line 50 (S4, Newsweek 2024-05-03, "she refused to sleep anywhere but the foot of my bed", via `sources.md` P1.1) and line 55 (S8, Newsweek, no date shown, "this is his new favorite spot", via `sources.md` P1.3). Neither line is quoted; the caption is our own words for that feeling. S8 has no date: recheck before any public quote of it.
-- "Still his spot." (words on the frame): the same two lines, `sources.md` P1.3. The passing of time (window, blanket, grey muzzle) is a drawing, `sources.md` P1.2, our own words, no claim.
+- "the foot of the bed", "never picked anywhere else" (changed 2026-12-13 from "Years ago he picked the foot of the bed. ..." because the first sentence repeated the new on-screen line "He picked this spot years ago."): one chosen spot for an old dog is the feeling in `audience.md` line 50 (S4, Newsweek 2024-05-03, "she refused to sleep anywhere but the foot of my bed", via `sources.md` P1.1) and line 55 (S8, Newsweek, no date shown, "this is his new favorite spot", via `sources.md` P1.3). Neither line is quoted; the caption and the two lines on the frame are our own words for that feeling. S8 has no date: recheck before any public quote of it.
+- "He picked this spot years ago." (words on the frame from 0.0 s to about 4.1 s): the same feeling as the caption, `audience.md` line 50 (S4, `sources.md` P1.1); our own words, not a quote. "Still his spot." (words on the frame from 5.9 s): the same two lines, `sources.md` P1.3. The passing of time (window, blanket, grey muzzle) is a drawing, `sources.md` P1.2, our own words, no claim.
 - The two hashtags are two of the four the account's films already carry (see the schedule rows).
 - Product facts: none used. No steps are drawn and no size, price or link appears (stage 1 rule, brief line 68).
 

@@ -3,7 +3,8 @@
 The piece: experts/brands/up-again/pieces/foot-of-the-bed/ (its idea, chain and shots files). Drawn in the shared ink
 look (ink.py) with the shared dog (dog.py) and motion (anim.py). One shot, no cut until the end card.
 
-    A  0.0  first frame, no words: the old dog asleep at the foot of the bed, a little grey on his muzzle.
+    A  0.0  first frame: the old dog asleep at the foot of the bed, a little grey on his muzzle; the words "He picked this
+            spot years ago." are already on it and fade out from 3.6 s.
     B  0.9  one continuous move of the camera while the window sun and moon cross three and a bit times and the blanket changes at
             each night: years go by, he does not move.
     C  4.2  the camera comes in on his face: the grey spreads over his muzzle and his brows go white.
@@ -27,11 +28,13 @@ from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
 OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/anim/foot-of-the-bed")
+FIRST = ["He picked this spot", "years ago."]      # on screen from the first frame, gone before the payoff line
 LINE = "Still his spot."
 HANDLE = "@upagaindogs"
 FOOT = 30.0
 XD = 150.0                               # where his hips are, on the bed, a little in from its foot
 T_HAND, T_WORDS, T_END, END = 5.35, 5.9, 7.2, 8.8
+T_FIRST_OUT = 3.6                        # the first line starts to fade here and is gone 0.5 s later
 CUTS = [T_END]
 MAT = ink.TOP + 1.5 * ink.D[1]           # the mattress top, under him
 
@@ -204,6 +207,10 @@ def frame(t):
     im = ink.draw(shapes(td), CAM, t, k)
     im = Image.fromarray(tint(im, phase(td) % 1.0)).convert("RGBA")
     over = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    a1 = 1 - ease((t - T_FIRST_OUT) / 0.5)
+    if a1 > 0:
+        caption(over, FIRST[0], 760, size=76, x=130, alpha=a1)
+        caption(over, FIRST[1], 850, size=76, x=130, alpha=a1)
     if t > T_WORDS:
         caption(over, LINE, 400, size=76, x=130, alpha=ease((t - T_WORDS) / 0.4))
     return ink.finish(Image.alpha_composite(im, over).convert("RGB"), t)

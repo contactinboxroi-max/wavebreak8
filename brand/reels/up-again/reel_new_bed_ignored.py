@@ -3,10 +3,10 @@
 The piece: experts/brands/up-again/pieces/new-bed-ignored/. Drawn in the look of ink.py with the shared dog (dog.py)
 and motion (anim.py), the rig and the sheet of reel_her_back.py. No person, no product, no steps, no link, no price.
 
-    A  0.0  a new round bed is set down on the floor and settles; a small old dog stands at the left, eyes on it.
+    A  0.0  "New bed." is up from the first frame. A new round bed is set down on the floor and settles; a small old dog stands at the left, eyes on it.
     B  1.1  he walks right, in front of the bed, chin up, past it.
     C  3.9  he reaches the old flat mat by the door, steps, lies down on its worn patch and sighs.
-    D  4.9  his face turns to us. "New bed." / "He has other plans." from 5.5 s.
+    D  4.9  his face turns to us. "He has other plans." joins "New bed." from 5.5 s.
     END 7.0 the handle only, "@upagaindogs", for 1.8 s.
 
     python reel_new_bed_ignored.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
@@ -29,7 +29,7 @@ OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/
 LINES = ("New bed.", "He has other plans.")
 HANDLE = "@upagaindogs"
 T_WALK, T_STOP, T_LIE, T_FACE = 1.1, 3.9, 4.05, 4.9
-T_W1, T_W2, T_END, END = 5.5, 6.0, 7.0, 8.8
+T_PLANS, T_END, END = 5.5, 7.0, 8.8
 CUTS = [T_END]
 
 DF = 16.0                                 # the floor under his paws: nearer us than the bed's base, so he passes in front
@@ -203,10 +203,9 @@ def frame(t):
     k = int(round(on(t, 2) * FPS))
     im = Image.fromarray(ink.draw(shapes(on(t, 2)), CAM, t, k)).convert("RGBA")
     over = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    if t >= T_W1:
-        caption(over, LINES[0], 300, size=72, alpha=min(1.0, (t - T_W1) / 0.2))
-    if t >= T_W2:
-        caption(over, LINES[1], 386, size=72, alpha=min(1.0, (t - T_W2) / 0.2))
+    caption(over, LINES[0], 300, size=72)
+    if t >= T_PLANS:
+        caption(over, LINES[1], 386, size=72, alpha=min(1.0, (t - T_PLANS) / 0.2))
     return ink.finish(Image.alpha_composite(im, over).convert("RGB"), t)
 
 
