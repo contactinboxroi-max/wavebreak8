@@ -1,0 +1,12 @@
+{
+  "film": "stubborn-bed",
+  "piece": "stubborn-bed",
+  "seconds": 9.0,
+  "beats": [
+    {"scene": "waits-by-bed", "from": 0.0, "to": 3.4, "words": ["She's 14. Everyone says", "her bed days are over."], "params": {}},
+    {"scene": "climbs-steps", "from": 3.4, "to": 6.4, "words": ["She disagrees.", "She's 14. Not stupid."], "params": {}},
+    {"scene": "settles-on-bed", "from": 6.4, "to": 9.0, "words": ["She's 14. Not stupid."], "params": {}}
+  ],
+  "end_card": true,
+  "sound": {"ticks": true, "bell_at": 9.7}
+}
