@@ -593,3 +593,5 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   - Open: owner's answers on the live site (items 1, 3, 4, 5, 6, 7, 14 of the audit left; the live "$30" line and
     "Maker's photo" captions untouched); card (a) waits for Google's review (owner: "Wait"); CP1 stays off master;
     hourly poster first real post still unseen (next line: Story `story-never-use-them` at 16:00 UTC).
+
+- 2026-12-14 about 14:00 UTC: `chew-bedtime` rendered (11.4 s, "no check problems"), 6 frames looked at, `5-check.md` written (weaker than his-chew: no stop-and-leave beat, same words all film, climb seems to happen twice). Committed 5942b9e0, not posted. Owner on the voice-over test: "No unless it's the highest lever", so none is planned. Left uncommitted on purpose: `stubborn-bed/6-yes.md` and `chew-bedtime/6-yes.md` (empty templates; posting needs its own owner yes). Next: film-skills test in a fresh chat (claim `film-skills-test`); poster's first real post (story-never-use-them, 16:00 UTC) then check it committed.
