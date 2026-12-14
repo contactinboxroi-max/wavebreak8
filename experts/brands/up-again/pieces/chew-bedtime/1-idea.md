@@ -16,7 +16,7 @@ Not a posted test yet. A film made from a spec (CP2 of `docs/upagain-leverage-pl
 
 ## Proven reference
 his-chew: reached 1,556 views with a skip rate of 28.4%, the lowest of the four books films (arm middle 32.5%); read 2026-12-12 in ../../results.md. It moved E6 (3.8M views, 737.5K likes, 25.2K shares): the old dog's bedtime errand with a U-turn, the snack becoming his toy; E6's dementia line is not carried over (../../evidence.md).
-Different from the winner, said first: his-chew had three moves (he goes up two steps, stops and leaves the room, then comes back with the chew); this cut has two (he waits at the steps, then fetches his rope toy and climbs with it), so the "is he giving up?" beat is shorter. The same two lines of words stay on screen for the whole story, so nothing changes in the words.
+Different from the winner, said first: his-chew had three moves (he goes up two steps, stops and leaves the room, then comes back with the chew); this cut has two (he waits at the steps, then fetches his rope toy and climbs with it), so the "is he giving up?" beat is shorter. The words change once, at 4.4 s, when he goes for the toy: "He can't jump anymore." becomes "He still brings the toy to bed." (hooksmith run 2026-12-14, owner "Yes"; one change, the opening line is his-chew's). Not measured yet.
 
 ## Research
 - research/findings/2026-12-02-q-0196.md: under a bed clip 29% of comments name a fix (stairs, a ramp, a floor bed): as cited for his-chew in ../his-chew/1-idea.md.
