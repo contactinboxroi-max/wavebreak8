@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "",
-      "offer_sale_price": "10.05",
+      "offer_sale_price": "9.22",
       "sku_id": "12000059719213218",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "21.39",
-      "offer_bulk_sale_price": "10.05",
+      "sku_price": "19.61",
+      "offer_bulk_sale_price": "9.22",
       "sku_available_stock": 86,
       "id": ""
      }
@@ -71,6 +71,12 @@
       "attr_value": "Mainland China"
      },
      {
+      "attr_name_id": 200000199,
+      "attr_value_id": 486,
+      "attr_name": "Material Type",
+      "attr_value": "Plush"
+     },
+     {
       "attr_name_id": -1,
       "attr_name": "Choice",
       "attr_value": "yes"
@@ -88,7 +94,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a715417971435642366174",
-  "_trace_id_": "212a7b8d17971435642355302e0e60"
+  "request_id": "2151e4fa17972301738081033",
+  "_trace_id_": "2151fd2c17972301738076528e0f77"
  }
 }

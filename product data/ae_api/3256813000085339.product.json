@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "",
-      "offer_sale_price": "3.22",
+      "offer_sale_price": "3.45",
       "sku_id": "12000060447499503",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "6.86",
-      "offer_bulk_sale_price": "3.22",
-      "sku_available_stock": 1985,
+      "sku_price": "6.88",
+      "offer_bulk_sale_price": "3.45",
+      "sku_available_stock": 1984,
       "id": ""
      }
     ]
@@ -95,6 +95,12 @@
       "attr_value": "Mainland China"
      },
      {
+      "attr_name_id": 20259,
+      "attr_value_id": 31,
+      "attr_name": "Theme",
+      "attr_value": "Animal"
+     },
+     {
       "attr_name_id": -1,
       "attr_name": "Choice",
       "attr_value": "yes"
@@ -112,7 +118,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a640e17971436400248412",
-  "_trace_id_": "212a7b8d17971436400226312e100d"
+  "request_id": "212a640e17972302495554605",
+  "_trace_id_": "2151fd3a17972302495521925e0e56"
  }
 }

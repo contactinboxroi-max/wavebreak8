@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:1254#Coffee",
-      "offer_sale_price": "7.45",
+      "offer_sale_price": "7.42",
       "sku_id": "12000059409846831",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.45",
-      "offer_bulk_sale_price": "7.45",
+      "sku_price": "7.42",
+      "offer_bulk_sale_price": "7.42",
       "sku_available_stock": 55,
       "id": "14:1254#Coffee",
       "ae_sku_property_dtos": {
@@ -51,12 +51,12 @@
      },
      {
       "sku_attr": "14:366#Pink",
-      "offer_sale_price": "7.62",
+      "offer_sale_price": "7.59",
       "sku_id": "12000059409846829",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.62",
-      "offer_bulk_sale_price": "7.62",
+      "sku_price": "7.59",
+      "offer_bulk_sale_price": "7.59",
       "sku_available_stock": 81,
       "id": "14:366#Pink",
       "ae_sku_property_dtos": {
@@ -74,12 +74,12 @@
      },
      {
       "sku_attr": "14:691#Black",
-      "offer_sale_price": "7.45",
+      "offer_sale_price": "7.42",
       "sku_id": "12000059409846828",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "7.45",
-      "offer_bulk_sale_price": "7.45",
+      "sku_price": "7.42",
+      "offer_bulk_sale_price": "7.42",
       "sku_available_stock": 0,
       "id": "14:691#Black",
       "ae_sku_property_dtos": {
@@ -212,6 +212,18 @@
       "attr_value": "Women"
      },
      {
+      "attr_name_id": 351,
+      "attr_value_id": 361196,
+      "attr_name": "Type",
+      "attr_value": "Headbands"
+     },
+     {
+      "attr_name_id": 248492706,
+      "attr_value_id": 9180548,
+      "attr_name": "Style type",
+      "attr_value": "Bow"
+     },
+     {
       "attr_name_id": -1,
       "attr_name": "Choice",
       "attr_value": "yes"
@@ -234,7 +246,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2140c5a217971431681806460",
-  "_trace_id_": "21013cc617971431681788418e0f8e"
+  "request_id": "212e398317972295771938608",
+  "_trace_id_": "2140f89017972295771911220e116b"
  }
 }
