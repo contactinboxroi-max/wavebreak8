@@ -14,7 +14,8 @@ A spec is JSON:
   (a name the scene does not have is refused).
 - sound: a soft pad under everything; ticks adds a small tick at every cut; bell_at rings one bell at that second of
   the film's own clock (it may fall on the end card, after seconds).
-- every cut (each beat start after the first, and the start of the end card) is passed to studio.check as planned.
+- every cut is passed to studio.check as planned: each beat start after the first, the start of the end card, and the
+  cuts inside a scene (scene.cuts on its action clock, placed by scene.span across the beat).
 
     python brand/reels/up-again/spec_film.py <spec.json>          gate, render, check, write the piece's 4-cut.md
     python brand/reels/up-again/spec_film.py <spec.json> --at 2.0 one still at that second, in the scratch folder
@@ -87,6 +88,14 @@ def library():
     return scenes
 
 
+def _inner_cuts(b):
+    """Film times of the cuts a scene makes inside its own beat. A scene's cuts are on its action clock; the beat plays
+    the action seconds t0 to t1 (scene.span) across from to to."""
+    sc = b["scene"]
+    t0, t1 = sc.span(b["params"]) if hasattr(sc, "span") else (0.0, b["to"] - b["from"])
+    return [b["from"] + (c - t0) * (b["to"] - b["from"]) / (t1 - t0) for c in getattr(sc, "cuts", ()) if t0 < c < t1]
+
+
 def parse(raw, get_library=library):
     """A spec (a dict) checked and filled in: a Film. Keys, slugs and numbers are checked before the scene library is
     asked for; every refusal is a SpecError with one plain line."""
@@ -154,6 +163,9 @@ def parse(raw, get_library=library):
         full.append({"scene": sc, "name": b["scene"], "from": float(b["from"]), "to": float(b["to"]),
                      "words": list(b.get("words", [])), "params": {**sc.params, **b.get("params", {})}})
     cuts = [b["from"] for b in full[1:]] + ([float(secs)] if end_card else [])
+    for b in full:
+        cuts += _inner_cuts(b)
+    cuts = sorted({round(c, 4) for c in cuts})
     return SimpleNamespace(film=raw["film"], piece=raw["piece"], seconds=float(secs), total=total, beats=full,
                            end_card=end_card, t_end=float(secs), ticks=ticks, bell_at=bell, cuts=cuts, lib=lib)
 
@@ -310,10 +322,11 @@ def make(film, frame, mp4, gate):
 # ---- the selftest: a stub scene library, no scenes.py ----
 
 def _stub_library():
-    def scene(bg, bar):
+    def scene(bg, bar, cuts=(), flip=None):
         def draw(t_local, dur, params):
-            return {"t": t_local, "bg": params["bg"], "bar": bar}, None
-        return SimpleNamespace(params={"bg": bg}, draw=draw)
+            a = t_local * 3.0 / dur                                   # the action clock, span (0, 3)
+            return {"t": t_local, "bg": flip if cuts and a >= cuts[0] - 1e-9 else params["bg"], "bar": bar}, None
+        return SimpleNamespace(params={"bg": bg}, draw=draw, cuts=cuts, span=lambda p=None: (0.0, 3.0))
 
     def frame(shapes, cam, t):
         im = np.empty((H, W, 3), np.uint8)
@@ -323,7 +336,8 @@ def _stub_library():
         return grain(im, t)
 
     return SimpleNamespace(SCENES={"stub-light": scene((236, 232, 224), (40, 60, 90)),
-                                   "stub-dark": scene((22, 28, 38), (230, 170, 90))}, frame=frame)
+                                   "stub-dark": scene((22, 28, 38), (230, 170, 90)),
+                                   "stub-inner": scene((236, 232, 224), (40, 60, 90), cuts=(1.0,), flip=(22, 28, 38))}, frame=frame)
 
 
 def _refused(raw, lib=None):
@@ -345,16 +359,17 @@ def selftest():
     from studio import check
     good = {"film": "selftest", "piece": "selftest", "seconds": 6, "end_card": True,
             "sound": {"ticks": True, "bell_at": 6.7},
-            "beats": [{"scene": "stub-light", "from": 0, "to": 2.5, "words": ["Stub line one", "stub line two"]},
-                      {"scene": "stub-dark", "from": 2.5, "to": 6.0, "words": ["Second beat"], "params": {"bg": [20, 26, 36]}}]}
+            "beats": [{"scene": "stub-inner", "from": 0, "to": 2.0, "words": ["Stub line one", "stub line two"]},
+                      {"scene": "stub-light", "from": 2.0, "to": 3.5},
+                      {"scene": "stub-dark", "from": 3.5, "to": 6.0, "words": ["Third beat"], "params": {"bg": [20, 26, 36]}}]}
     bad = []
     for name, raw, want in (
             ("unknown key", {**good, "colour": "red"}, "unknown key 'colour'"),
             ("unknown beat key", {**good, "beats": [{**good["beats"][0], "extra": 1}] + good["beats"][1:]}, "unknown key 'extra'"),
             ("unknown scene", {**good, "beats": [{**good["beats"][0], "scene": "no-such-scene"}] + good["beats"][1:]}, "unknown scene"),
             ("unknown param", {**good, "beats": [{**good["beats"][0], "params": {"nope": 1}}] + good["beats"][1:]}, "no param 'nope'"),
-            ("gap between beats", {**good, "beats": [good["beats"][0], {**good["beats"][1], "from": 2.8}]}, "a gap between beats 1 and 2"),
-            ("overlap between beats", {**good, "beats": [good["beats"][0], {**good["beats"][1], "from": 2.0}]}, "an overlap between beats 1 and 2"),
+            ("gap between beats", {**good, "beats": [good["beats"][0], {**good["beats"][1], "from": 2.3}] + good["beats"][2:]}, "a gap between beats 1 and 2"),
+            ("overlap between beats", {**good, "beats": [good["beats"][0], {**good["beats"][1], "from": 1.5}] + good["beats"][2:]}, "an overlap between beats 1 and 2"),
             ("three word rows", {**good, "beats": [{**good["beats"][0], "words": ["a", "b", "c"]}] + good["beats"][1:]}, "up to 2 strings"),
             ("beats short of seconds", {**good, "seconds": 7}, "must end at seconds"),
             *[(f"slug {s} as {k}", {**good, k: s}, "refused") for k in ("film", "piece") for s in sorted(FORBIDDEN)]):
@@ -371,14 +386,22 @@ def selftest():
             if not ok:
                 bad.append(f"command line: {name}")
     film = parse(good, _stub_library)
-    mp4 = SCRATCH / "selftest" / "selftest.mp4"
+    SCRATCH.mkdir(parents=True, exist_ok=True)
+    work = tempfile.TemporaryDirectory(prefix="spec-film-selftest-", dir=SCRATCH)   # its own folder: two runs never share a file
+    mp4 = Path(work.name) / "selftest.mp4"
     problems = make(film, make_frame(film), mp4, gate=False)
     if problems:
         bad.append("check problems on the selftest film")
-    missed = check(mp4, cuts=film.cuts[1:])
-    print("check with one cut left out: " + ("flags it, ok" if missed else "FAILED: it passed"))
-    if not missed:
-        bad.append("check did not notice a dropped cut")
+    inner = [c for c in film.cuts if abs(c - 2.0 / 3) < 0.01]
+    print(f"cuts passed to check: {film.cuts} (the stub scene's inner cut is {inner})")
+    if len(inner) != 1 or len(film.cuts) != 4:
+        bad.append("the scene's inner cut is not among the planned cuts")
+    for c in film.cuts:
+        if not check(mp4, cuts=[x for x in film.cuts if x != c]):
+            print(f"check with the cut at {c} left out: FAILED, it passed")
+            bad.append(f"check did not notice a dropped cut at {c}")
+    print("check with any one cut left out: " + ("flags it, ok" if not any(b.startswith("check did not") for b in bad) else "FAILED"))
+    work.cleanup()
     print("selftest: " + ("FAILED " + "; ".join(bad) if bad else "ok"))
     return 1 if bad else 0
 
