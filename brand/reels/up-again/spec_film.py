@@ -20,6 +20,7 @@ A spec is JSON:
     python brand/reels/up-again/spec_film.py <spec.json>          gate, render, check, write the piece's 4-cut.md
     python brand/reels/up-again/spec_film.py <spec.json> --at 2.0 one still at that second, in the scratch folder
     python brand/reels/up-again/spec_film.py <spec.json> --sheet  one still per beat on one sheet
+    python brand/reels/up-again/spec_film.py <spec.json> --cuts   the frame before and the frame after every cut, on one sheet
     python brand/reels/up-again/spec_film.py --selftest           a 6 s film from a stub scene library, then the refusals
 
 Stills and sheets go to $WB8_SCRATCH (else the temp folder) under anim/<film>. The scene library is
@@ -300,6 +301,30 @@ def stills(film, frame, at, sheet):
     print(out / "beats-sheet.jpg")
 
 
+def cut_pairs(film):
+    """For each cut, the times of the last frame of the old shot and the first frame of the new one."""
+    first, last = 1 / FPS, film.total - 1 / FPS
+    return [(max(0.0, round(c * FPS) / FPS - first), min(round(c * FPS) / FPS, last)) for c in film.cuts]
+
+
+def cut_strip(film, frame, out):
+    """One sheet with, for every cut, the frame before it and the frame after it side by side, so a change of size or
+    style across the cut (the same dog drawn two ways) shows without playing the film."""
+    if not film.cuts:
+        raise SpecError("the film has no cuts to show")
+    cw, ch, per_row = 270, 480, 2
+    cell = 2 * cw + 30
+    rows = -(-len(film.cuts) // per_row)
+    page = Image.new("RGB", (per_row * cell + 10, rows * (ch + 40) + 10), "white")
+    draw = ImageDraw.Draw(page)
+    for k, (cut, pair) in enumerate(zip(film.cuts, cut_pairs(film))):
+        x, y = 10 + (k % per_row) * cell, 10 + (k // per_row) * (ch + 40)
+        draw.text((x, y), f"cut at {cut:.2f} s: last frame before, first frame after", fill="black")
+        for j, t in enumerate(pair):
+            page.paste(Image.fromarray(frame(t)).resize((cw, ch), Image.LANCZOS), (x + j * (cw + 4), y + 20))
+    page.save(out, quality=88)
+
+
 def make(film, frame, mp4, gate):
     """Render, check and print the problems; with the gate, refuse first and write the piece's 4-cut.md after."""
     from studio import check, render
@@ -401,6 +426,14 @@ def selftest():
             print(f"check with the cut at {c} left out: FAILED, it passed")
             bad.append(f"check did not notice a dropped cut at {c}")
     print("check with any one cut left out: " + ("flags it, ok" if not any(b.startswith("check did not") for b in bad) else "FAILED"))
+    frame = make_frame(film)
+    strip = Path(work.name) / "cuts.jpg"
+    cut_strip(film, frame, strip)
+    jumps = [float(np.abs(frame(a).astype(int) - frame(b).astype(int)).mean()) for a, b in cut_pairs(film)]
+    ok = strip.exists() and Image.open(strip).size == (2 * (2 * 270 + 30) + 10, 2 * 520 + 10) and min(jumps) > 30
+    print(f"cut strip: {len(jumps)} cuts, smallest change across a cut {min(jumps):.0f}, " + ("ok" if ok else "FAILED"))
+    if not ok:
+        bad.append("the cut strip did not show every cut")
     work.cleanup()
     print("selftest: " + ("FAILED " + "; ".join(bad) if bad else "ok"))
     return 1 if bad else 0
@@ -411,6 +444,7 @@ def main(argv):
     ap.add_argument("spec", nargs="?", help="a spec JSON file, from the repo root or as given")
     ap.add_argument("--at", type=float, help="write one still at this second and stop")
     ap.add_argument("--sheet", action="store_true", help="write one still per beat on one sheet and stop")
+    ap.add_argument("--cuts", action="store_true", help="write the frame before and after every cut on one sheet and stop")
     ap.add_argument("--no-gate", action="store_true", help="skip the piece gate (the selftest only)")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args(argv)
@@ -423,6 +457,12 @@ def main(argv):
             raise SpecError("give a spec file, or --selftest")
         film = parse(read(a.spec))
         frame = make_frame(film)
+        if a.cuts:
+            out = SCRATCH / film.film
+            out.mkdir(parents=True, exist_ok=True)
+            cut_strip(film, frame, out / "cuts-sheet.jpg")
+            print(out / "cuts-sheet.jpg")
+            return 0
         if a.at is not None or a.sheet:
             stills(film, frame, a.at, a.sheet)
             return 0

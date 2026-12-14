@@ -299,3 +299,13 @@ the verdict stays "not read, not tested". Candidate 6's Remotion license questio
 The first read's files in `docs/film-skills-test-2026-12-14/safety-1.md` and `safety-6.md` are overwritten by the second, with the
 first verdict kept in a line above.
 
+## 12. Follow-up built, 2026-12-14 (owner "Yes" to the cut strip)
+
+`spec_film.py --cuts` now writes one sheet with the last frame before and the first frame after every cut (`cut_pairs`, `cut_strip`),
+and the selftest checks that every cut shows a change (4 of 4 cuts on the stub film; with the pair forced to the same frame the
+selftest fails, so the check can fail). Idea taken from `opus-js-animations` (`stills.mjs`, MIT); no code was copied.
+Baseline on `lifted-nightly`: `docs/film-skills-test-2026-12-14/cuts-baseline-lifted-nightly.jpg`. At the 4.60 s cut the dog changes
+from the large lifted dog to a small climbing dog with a grey muzzle and a shorter body (`scenes.py:593` draws the climbing dog at
+0.65 of the rig); the fading caption overlaps the window and the person's head at that cut. Next, not started: the one-dog fix, a
+separate test written first in `docs/testing.md`, with the owner's yes. Review: the lead read the diff (about 35 lines); the
+heavier `code-review` skill was not run for a change this small.
