@@ -21,7 +21,9 @@ bedroom: the bed's head end at the left, the steps against its near side.
 
     python reel_never_use.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_never_use.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -35,7 +37,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/never-use")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "never-use"
 LINE = "Everyone said he'd never use them."
 BED = -210.0                             # the bed's head end, at the left: its headboard just out of the first frame
 XS = -158.0                              # his seat, left of the steps, his nose clear of them

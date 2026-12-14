@@ -68,7 +68,9 @@ he stands up with his front paws on the bed's edge and gets down again on his ow
 
     python reel_his_system.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_his_system.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -83,7 +85,7 @@ import person  # noqa: E402
 from anim import Camera, ease, key, mix, on, rot  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/his-system")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "his-system"
 LINE = "He's 14 and he has a system."
 P = dog.P
 S = ink.S

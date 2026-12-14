@@ -28,7 +28,9 @@ out of a bowl.
 
     python reel_his_chew.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_his_chew.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -42,7 +44,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on, rot  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/his-chew")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "his-chew"
 LINES = ("He can't jump anymore.", "He still does bedtime his way.")
 BED = -170.0                             # the bed's head end, at the left: headboard and pillow in the first frame;
                                          # 40 right of never-use-them's, so he lies on the bed, not at its very end

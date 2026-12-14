@@ -13,7 +13,9 @@ picked on 2026-12-04 (ink.py), with the shared dog (dog.py), her (person.py) and
 
     python reel_her_back.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_her_back.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -28,7 +30,7 @@ import person  # noqa: E402
 from anim import Camera, ease, key, mix, on, two_bone  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/her-back")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "her-back"
 LINES = ("She's lifted him", "every night for two years.")
 FOOT = 30.0
 XS, XB, XC = 150.0, 220.0, 250.0         # he sits on the floor; where she sets him on the bed; where he lies the next night

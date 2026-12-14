@@ -24,7 +24,9 @@ noses rounded, as foam ("a concrete block"); the last card a second longer ("las
 
     python reel_his_spot.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_his_spot.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -39,7 +41,7 @@ import person  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/his-spot")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "his-spot"
 LINE = "He used to sleep right there."
 BED = -106.0                             # the bed's left end, its head end: her pillow is out of the first frame,
                                          # her feet and his old spot are in it

@@ -18,7 +18,9 @@ Everything outside LINE_BOX, and the sound, is the same in both.
     python reel_takes_her_pillow.py                       both films, their sheets and the check
     python reel_takes_her_pillow.py --version owner       one of them
     python reel_takes_her_pillow.py --at 0 3.1            stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -33,7 +35,7 @@ import studio  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/513853739471/scratchpad/anim/takes-her-pillow")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "takes-her-pillow"
 VERSIONS = ("owner", "child")
 OPENERS = {"owner": "Your dog, your bed.", "child": "Mom's dog, mom's bed."}
 OPEN_Y, OPEN_SIZE, OPEN_FADE = 300, 64, (2.1, 2.5)       # the opener: where, how big, when it fades out

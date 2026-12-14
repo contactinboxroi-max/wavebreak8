@@ -13,7 +13,9 @@ look (ink.py) with the shared dog (dog.py) and motion (anim.py). One shot, no cu
 
     python reel_foot_of_the_bed.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_foot_of_the_bed.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -27,7 +29,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/anim/foot-of-the-bed")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "foot-of-the-bed"
 FIRST = ["He picked this spot", "years ago."]      # on screen from the first frame, gone before the payoff line
 LINE = "Still his spot."
 HANDLE = "@upagaindogs"

@@ -19,7 +19,9 @@ lies down beside her, and the round bed is empty. Two versions: only the opening
     python reel_first_night_up.py --at 1.0 5.5         stills of those moments, in the scratch folder named by OUT
     python reel_first_night_up.py --sheet              the sheets only"""
 import argparse
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -34,7 +36,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on, two_bone  # noqa: E402
 from studio import FPS, H, W, SAFE, Sound, caption, font  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/513853739471/scratchpad/anim/first-night-up")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "first-night-up"
 OPENERS = {"owner": "His climb up, alone.", "child": "Mom's dog climbs up alone."}
 LINE2, LINE3 = "Years on the floor by her bed.", "Tonight."
 P = dog.P

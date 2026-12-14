@@ -13,7 +13,9 @@ until he walks to them (stage 2: the steps are the last beat). No person: the hu
 
     python reel_any_spot_will_do.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_any_spot_will_do.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -28,7 +30,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on, two_bone  # noqa: E402
 from studio import FPS, H, W, SAFE, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/anim/any-spot-will-do")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "any-spot-will-do"
 LINES = ("He's 16. Everyone says", "any spot will do.")
 SAY = "He disagrees."
 P = dog.P

@@ -12,7 +12,9 @@ dog (dog.py) and motion (anim.py), built on reel_her_back.py.
 
     python reel_air_mattress_year.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_air_mattress_year.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -26,7 +28,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on, two_bone  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/anim/air-mattress-year")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "air-mattress-year"
 LINES = ("She's slept on the floor", "beside him for a year.")
 FOOT = 30.0
 T_B, T_C, T_END, END = 2.4, 4.0, 6.8, 9.0

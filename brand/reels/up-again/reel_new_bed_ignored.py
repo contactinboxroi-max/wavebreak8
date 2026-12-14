@@ -11,7 +11,9 @@ and motion (anim.py), the rig and the sheet of reel_her_back.py. No person, no p
 
     python reel_new_bed_ignored.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_new_bed_ignored.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -25,7 +27,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, _note, caption, font  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/204198804509/scratchpad/anim/new-bed-ignored")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "new-bed-ignored"
 LINES = ("New bed.", "He has other plans.")
 HANDLE = "@upagaindogs"
 T_WALK, T_STOP, T_LIE, T_FACE = 1.1, 3.9, 4.05, 4.9

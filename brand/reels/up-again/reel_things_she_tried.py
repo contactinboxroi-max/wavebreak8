@@ -24,7 +24,9 @@ its first frame; the steps get none. No window in any scene (v7: in some scenes 
 
     python reel_things_she_tried.py              the film, its sheet and the check (stages 1 to 3 must be done)
     python reel_things_she_tried.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -39,7 +41,7 @@ import person  # noqa: E402
 from anim import Camera, ease, key, mix, on, rot  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/things-she-tried")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "things-she-tried"
 LINES = ("Things she tried", "before the steps:")
 BED = -200.0                             # the bed's head end, at the left: its headboard and pillow
 T_B, T_C, T_END = 3.2, 6.7, 9.0          # the lift, the steps, the end card (v10: her back beat 0.4 s longer)

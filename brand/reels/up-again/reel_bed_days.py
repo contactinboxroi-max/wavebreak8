@@ -88,7 +88,9 @@ bed's top level with the top step, a pounce for the wind-up, her head close in t
 
     python reel_bed_days.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_bed_days.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -103,7 +105,7 @@ from anim import Camera, ease, key, mix, on, rot  # noqa: E402
 from sketch import spline  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/bed-days")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "bed-days"
 LINES = ("She's 14. Everyone says", "her bed days are over.")   # line 1, from frame 0 to the end card
 SAY = "She disagrees."                         # line 2 (v11): from the frame she starts down into the crouch (T_CR)
 PUNCH = "She's 14. Not stupid."                # line 3 (v11): in line 2's place from the frame her head turns to

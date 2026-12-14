@@ -20,7 +20,9 @@ and motion (anim.py). No person is drawn. One drawing is made twice: the two ver
     python reel_wont_use_steps.py --at 1.0 5.6       stills of those moments, in the scratch folder named by OUT
 
 Exports for who_diff.py: frame(t, version), sound(version=None), LINE_BOX, FPS, END."""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -34,7 +36,7 @@ import ink  # noqa: E402
 from anim import Camera, ease, key, mix, on  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/513853739471/scratchpad/anim/wont-use-steps")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "wont-use-steps"
 PIECE = "wont-use-steps"
 OPENERS = {"owner": ("He won't use", "the steps."), "child": ("Mom's dog won't", "use the steps.")}
 LINE2 = "He took one."

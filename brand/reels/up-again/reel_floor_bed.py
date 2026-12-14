@@ -18,7 +18,9 @@ the bedroom of his-spot and never-use-them: the bed's head end at the left, the 
 
     python reel_floor_bed.py              the film, its sheet and the check (the piece's stages 1 to 3 must be done)
     python reel_floor_bed.py --at 0 3.1   stills of those moments, in the scratch folder named by OUT"""
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -33,7 +35,7 @@ import person  # noqa: E402
 from anim import Camera, ease, key, mix, on, two_bone  # noqa: E402
 from studio import FPS, H, W, Sound, caption  # noqa: E402
 
-OUT = Path(r"C:/Users/Hugil/AppData/Local/Temp/claude/s/075018299949/scratchpad/anim/floor-bed")
+OUT = Path(os.environ.get("WB8_SCRATCH", tempfile.gettempdir())) / "anim" / "floor-bed"
 LINES = ("She moved her bed", "to the floor for him.")
 BED = -210.0                             # the bed's head end, at the left, as in never-use-them
 SH = np.array([0.0, 340.0])              # the mattress on the floor, well in front of the frame, the frame's legs and
