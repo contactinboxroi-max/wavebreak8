@@ -208,7 +208,7 @@ never post, never write to calendar.json, brand_ab.json or any live system.
   must be picked with `late` true.
 - In `reel_schedule.cmd_run`, call `upagain_reads.run()` on every run, also when nothing is due to post, inside
   try/except that prints and never stops the run.
-- **Lead's step, owner's yes:** the hourly scheduled task (`trig_01EmBtmHvQj6WwZ4SUQLKJEf`) today stops when nothing
+- **Lead's step, owner's yes:** the hourly scheduled task (was `trig_01EmBtmHvQj6WwZ4SUQLKJEf`, replaced 2026-12-14 by `trig_01Di7N5VJyeS8N7phFZ52h3u`) today stops when nothing
   is due and commits only brand_posts.json and brand_stories.json. Its prompt must run `reel_schedule.py run --commit`
   every hour and also commit `product data/upagain_reads.jsonl` (and, from CP1, `product data/upagain_filmcodes.json`),
   or reads are lost each run. Show the owner the new prompt, then `update_trigger`.
@@ -483,3 +483,7 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   no connectors needed). Deleting the old `trig_01EmBtmHvQj6WwZ4SUQLKJEf` was refused (made via the API, so agents
   may not delete it), so the new one was switched OFF to avoid two posters at one minute. Waiting on the owner to
   delete the old one; then the new one is turned on (calendar `up-again-runner-prompt`).
+- **2026-12-14 11:31 UTC, owner "Done": T0.2's runner step DONE.** get_trigger shows the old routine gone; the new
+  `trig_01Di7N5VJyeS8N7phFZ52h3u` ("Reel schedule runner (any brand)") is on: 5 past each hour, Haiku, runs
+  `reel_schedule.py run --commit` every time and commits the reads and film codes files. First run 12:05 UTC.
+  Calendar `up-again-runner-prompt` closed. Next: CP2, in a fresh chat.

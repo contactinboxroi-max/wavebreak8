@@ -4129,8 +4129,10 @@
    "why": "Owner 'Yes you may' 2026-12-14. Without it the poster stops when nothing is due and film reads at 24 hours are lost or taken late.",
    "then": "Close with --note naming what get_trigger showed.",
    "repeat_days": null,
-   "done": false,
-   "check": null
+   "done": true,
+   "check": null,
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: Checked 2026-12-14 11:31 UTC with get_trigger: old trig_01EmBtmHvQj6WwZ4SUQLKJEf not found (owner deleted it); new trig_01Di7N5VJyeS8N7phFZ52h3u enabled, 5 past each hour, Haiku, step 4 runs run --commit every time, step 5 adds upagain_reads.jsonl and upagain_filmcodes.json; first run 12:05 UTC."
   }
  ]
 }
