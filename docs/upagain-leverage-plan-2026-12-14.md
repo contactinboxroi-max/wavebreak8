@@ -487,3 +487,15 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   `trig_01Di7N5VJyeS8N7phFZ52h3u` ("Reel schedule runner (any brand)") is on: 5 past each hour, Haiku, runs
   `reel_schedule.py run --commit` every time and commits the reads and film codes files. First run 12:05 UTC.
   Calendar `up-again-runner-prompt` closed. Next: CP2, in a fresh chat.
+- **2026-12-14 11:40 UTC, /verify of CP0, CP1 and the runner swap.** Driven at the real surfaces: film stills,
+  `reel_schedule.py run` (dry), a real read only Meta read of bed-days and his-chew through `upagain_reads.run`
+  (clock set to 25 hours after his-chew; every metric accepted), `gift_counts --json`, the live scoreboard and its
+  refusal on a bad token, the site served locally by wrangler with a local KV and driven in Chromium (both pages:
+  visit, approve before capture, cancel, error; tag sp, test, ig; no order id; stored as plain totals).
+  - **Finding for CP2: `reel_bed_days.py --at 3.0` fails in the cloud** (Pillow 13: `GaussianBlur(f)` with a numpy
+    float radius, since `np.float64 == (0, 0)` is an array). her-back, his-chew, first-night-up, floor-bed and
+    things-she-tried render. Fix in T2.1 when lifting bed-days: pass `float(f)`.
+  - Meta insights are lifetime totals at the moment of the call, so a read is a 24 hour read only when taken at 24 to
+    30 hours: the hourly runner is what makes it one.
+  - Not yet observed: the new poster's first scheduled run (12:05 UTC). The DOG worker's live path was not driven
+    (it sends real messages); its deploy dry run shows the new binding.
