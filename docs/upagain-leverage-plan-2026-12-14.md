@@ -108,7 +108,7 @@ can stop.
 
 ### 1c. What only the owner can do (each a plain yes or an action)
 
-1. **Merchant Center: request the third review** (Setup and policy issues, Misrepresentation). Allowed since
+1. **Merchant Center: request the third review** (Setup and policy issues, Misrepresentation). DONE by the owner 2026-12-14 about 07:30 UTC; answer due about 2026-12-17. Allowed since
    2026-12-13; the fix it waited for went live 2026-12-12 (calendar `up-again-merchant-center`). In the owner's
    browser, or Claude in the built-in browser on the owner's computer. Not reachable from a cloud session.
 2. **Three deploy cards (CP1), one yes each, not before 2026-12-30** (after the page trust read of 2026-12-29 and
