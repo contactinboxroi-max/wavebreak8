@@ -4143,7 +4143,11 @@
    "then": "Write a line starting RESULT: in the plan, then python due.py done film-skills-test.",
    "repeat_days": null,
    "done": false,
-   "check": "grep -q '^RESULT:' docs/film-skills-test-plan-2026-12-14.md"
+   "check": "grep -q '^RESULT:' docs/film-skills-test-plan-2026-12-14.md",
+   "claimed": {
+    "by": "film-skills-test",
+    "at": "2026-12-14T15:19:18+00:00"
+   }
   },
   {
    "id": "poster-first-post-check",
