@@ -1,0 +1,17 @@
+{
+ "about": "Up Again inputs ledger, read by upagain_inputs.py (rule: docs/upagain-leverage-plan-2026-12-14.md section 1a). A tag is the ?src= value on a link. code: that letter plus three digits is also the input's tag (y003, d012). Any tag not listed goes to other. dropped: tags of our own checks, never counted. cost: one entry a week, {\"week\": \"YYYY-MM-DD\", \"owner_minutes\": n, \"dollars\": n}. set stays false until section 1a's everything is set holds; decisions holds the weekly verdicts. counts_from: no window starts before this day, the first on which count.js drops robot and test browser visits.",
+ "counts_from": "2026-12-08",
+ "set": false,
+ "set_on": null,
+ "dropped": ["test"],
+ "inputs": [
+  {"name": "shopping", "tags": ["gs"], "cost": []},
+  {"name": "search-page", "tags": ["sp"], "cost": []},
+  {"name": "film-ig", "tags": ["ig"], "cost": []},
+  {"name": "film-fb", "tags": ["fb"], "cost": []},
+  {"name": "film-yt", "tags": ["yt"], "code": "y", "cost": []},
+  {"name": "dm-dog", "tags": ["dm"], "code": "d", "cost": []},
+  {"name": "other", "tags": [], "cost": []}
+ ],
+ "decisions": []
+}
