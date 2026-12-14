@@ -17,6 +17,8 @@ if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
 fi
 node tests/pay.test.mjs
 node tests/count.test.mjs
+[ ! -f tests/page-outcomes.test.mjs ] || node tests/page-outcomes.test.mjs
+[ ! -f tests/search-page.test.mjs ] || node tests/search-page.test.mjs
 npx wrangler pages deploy public --project-name "${PROJECT:-upagaindogs}" --branch "$BRANCH" --commit-dirty=true 2>&1 | grep -v "Notice to agents" | tail -3
 # IndexNow (owner "Yes 1 to 10", 2026-12-07, item 5): after a live publish, tell Bing and the other IndexNow engines
 # (Yandex, Seznam, Naver, Yep; not Google) that the sitemap's addresses changed. The key is public by design: IndexNow

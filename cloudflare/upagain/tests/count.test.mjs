@@ -22,6 +22,14 @@ assert.equal(source("", FB), "fb");
 assert.equal(source("anything", FB), "fb");          // an unknown tag is never stored
 assert.equal(source("", "Mozilla/5.0 Safari"), "");
 
+// A film's own tag (d or y plus three digits), sp and yt are kept; anything else falls back as an unknown tag does.
+for (const t of ["d012", "y003", "sp", "yt"]) assert.equal(source(t, FB), t, t);
+assert.equal(source("D012", ""), "d012");
+for (const t of ["d12", "x012", "d0123", "<script>", "y12", "d01a", " d012"]) {
+  assert.equal(source(t, ""), "", t);
+  assert.equal(source(t, IG), "ig", t);
+}
+
 // A visit adds 1 to a plain daily total; nothing else about the visitor is in the key.
 let env = { COUNTS: kv() };
 assert.equal((await visit(env, "test")).status, 204);
@@ -46,7 +54,7 @@ for (const ua of [IG, FB, "Mozilla/5.0 (Linux; Android 11; CUBOT P40) Chrome/120
 assert.equal(env.COUNTS.m.size, 2);
 assert.equal(env.COUNTS.m.get(`${day()}|visit||ig`), "1");
 
-// The browser may add only visits: a payment can be counted only by pay.js.
+// The browser may add only visits and checkout outcomes: a payment can be counted only by pay.js.
 for (const e of ["paid", "buy", "notus", "nothing"]) assert.equal((await visit(env, "ig", "", e)).status, 204);
 assert.equal(env.COUNTS.m.size, 2);
 
@@ -58,6 +66,27 @@ await bump({}, "visit");
 assert.equal((await visit({}, "ig")).status, 204);
 const broken = { COUNTS: { get: async () => { throw new Error("down"); }, put: async () => { throw new Error("down"); } } };
 assert.equal((await visit(broken, "ig")).status, 204);
+
+// The PayPal button's outcomes are plain daily totals by event, pack and tag, like a visit. The pack comes from &p=
+// (a visit keeps none); an unknown pack, an unknown event or a robot counts nothing; an order id is never stored.
+const send = (env, query, ua = "") =>
+  count({ env, request: new Request("https://x/count?" + query, { method: "POST", headers: { "user-agent": ua } }) });
+const out = { COUNTS: kv() };
+for (const e of ["approve", "cancel", "error"]) assert.equal((await send(out, `e=${e}&p=2&src=d012`)).status, 204);
+await send(out, "e=approve&src=sp");
+await send(out, "e=cancel&p=1&src=nonsense", IG);
+await send(out, "e=error&p=1&src=yt&id=ORDER12345");
+await send(out, "e=visit&p=2&src=y003");
+assert.equal((await send(out, "e=approve&p=7&src=ig")).status, 204);
+assert.equal((await send(out, "e=refund&p=1&src=ig")).status, 204);
+assert.equal((await send(out, "e=approve&p=1&src=ig", "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)")).status, 204);
+assert.equal((await send(out, "e=cancel&p=1&src=ig", "Mozilla/5.0 (X11; Linux x86_64) HeadlessChrome/131.0.0.0")).status, 204);
+assert.deepEqual(Object.fromEntries(out.COUNTS.m), {
+  [`${day()}|approve|2|d012`]: "1", [`${day()}|cancel|2|d012`]: "1", [`${day()}|error|2|d012`]: "1",
+  [`${day()}|approve||sp`]: "1", [`${day()}|cancel|1|ig`]: "1", [`${day()}|error|1|yt`]: "1", [`${day()}|visit||y003`]: "1",
+});
+assert.equal((await send(broken, "e=approve&p=1&src=ig")).status, 204);
+assert.equal((await send({}, "e=cancel&p=1&src=ig")).status, 204);
 
 // pay.js: "buy" when PayPal opens an order, "notus" when one is refused for its address, "paid" when money is taken.
 const answer = routes => { globalThis.fetch = async url => {
