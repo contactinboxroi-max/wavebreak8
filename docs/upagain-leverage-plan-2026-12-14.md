@@ -234,6 +234,9 @@ never post, never write to calendar.json, brand_ab.json or any live system.
   double. The ledger holds `"set": false`; while false the verdict is printed under "Not set yet (plan 1a): report
   only, nothing doubles", and the lead flips it when section 1a's "everything is set" holds. Inputs under 5 visits
   are listed as "too few to read" and left out of the shared step.
+- Added 2026-12-14 at CP0's check: the ledger holds `"counts_from": "2026-12-08"` and no window starts earlier,
+  said in the window line, because count.js drops robot and test browser visits only from that date (count.js:10
+  to 14). Costs not logged mean "doubled only with the owner's yes", never zero.
 
 ### Checkpoint 1: one tag per film, and the checkout watch (code now; live only on the three cards of section 1c item 2, not before 2026-12-30; all five in parallel)
 
