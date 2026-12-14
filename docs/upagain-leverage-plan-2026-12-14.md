@@ -574,3 +574,6 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
     live page's "$30" line and "Maker's photo" captions.
   - Open for card (a): set the policies "Last updated" date to the deploy day; `pay.js` still names the PayPal order
     "Back on the Bed Steps" (outside the page files).
+- **2026-12-14 about 14:30 UTC, owner: "Wait".** Asked "Publish the page", then "Should I?", lead advised waiting (Google's
+  Misrepresentation review of 2026-12-07 is open; the page's words are frozen until it answers), owner answered "Wait".
+  Nothing published. Card (a) stays for 2026-12-30 or after Google answers, one yes, with the draft check first.
