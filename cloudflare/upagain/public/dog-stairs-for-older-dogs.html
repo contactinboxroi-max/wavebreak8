@@ -622,6 +622,9 @@ const PAY = location.protocol.startsWith("http") ? "/pay" : "pay";
 const ask = (what, body) => fetch(PAY + "?do=" + what, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then(r => r.json());
 const closed = () => { document.getElementById("soon").hidden = false; };
 const busy = on => { document.getElementById("placing").hidden = !on; document.getElementById("pay").classList.toggle("busy", on); };
+// Each PayPal button outcome (approve, cancel, error) goes to the counter the way the visit does: the event, the pack
+// chosen and the tag, nothing else. It never waits and never throws, so it cannot hold up or break a payment.
+const outcome = e => { try { if (location.protocol.startsWith("http") && !navigator.webdriver) navigator.sendBeacon("/count?e=" + e + "&p=" + encodeURIComponent(pick().pack) + "&src=" + encodeURIComponent(SRC)); } catch (_) {} };
 fetch(PAY).then(r => r.json()).then(({ client }) => {
   if (!client) return closed();
   const s = document.createElement("script");
@@ -633,14 +636,15 @@ fetch(PAY).then(r => r.json()).then(({ client }) => {
       return ask("create", { ...pick(), src: SRC }).then(o => { if (!o.id) throw new Error(o.why || "no order"); return o.id; });
     },
     // Doherty: the buyer's yes in PayPal gets an answer at once, not after our server has taken the payment.
-    onApprove: (data, actions) => { busy(true); return ask("capture", { id: data.orderID, src: SRC }).then(o => {
+    onApprove: (data, actions) => { outcome("approve"); busy(true); return ask("capture", { id: data.orderID, src: SRC }).then(o => {
       if (o.ok) { location.href = "thanks.html?p=" + o.pack; return; }
       busy(false);
       if (o.why === "declined") return actions.restart();
       else if (o.why === "not_us") document.getElementById("notus").hidden = false;
       else throw new Error(o.why || "not completed");
     }, e => { busy(false); throw e; }); },
-    onError: () => { busy(false); document.getElementById("payerr").hidden = false; },
+    onCancel: () => outcome("cancel"),
+    onError: () => { outcome("error"); busy(false); document.getElementById("payerr").hidden = false; },
   }).render("#pay").then(() => { document.getElementById("soon").hidden = true; });
   s.onerror = closed;
   document.head.appendChild(s);
