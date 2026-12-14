@@ -4135,6 +4135,17 @@
    "done_note": "Closed 2026-12-14: check passed (brand_post selftest: all pass)"
   },
   {
+   "id": "film-skills-test",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Run docs/film-skills-test-plan-2026-12-14.md: safety read of four candidate film skills from full files, the test written in docs/testing.md before any data, an offline trial per surviving candidate in a throwaway folder, two blind readers, and one owner card: keep our factory or take one named idea. Plan only until then; nothing installed or posted.",
+   "why": "Owner, 2026-12-14: 'Yes goal' (find out whether an outside film skill beats our factory, at no cost and without risk). A better engine is a smaller lever than a better story (leverage plan lines 14 to 21), so the plan has a stop line.",
+   "then": "Write a line starting RESULT: in the plan, then python due.py done film-skills-test.",
+   "repeat_days": null,
+   "done": false,
+   "check": "grep -q '^RESULT:' docs/film-skills-test-plan-2026-12-14.md"
+  },
+  {
    "id": "up-again-round-1-read",
    "due": "2026-12-25",
    "goal": "up-again",
