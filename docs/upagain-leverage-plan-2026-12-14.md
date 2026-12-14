@@ -513,3 +513,19 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
     photos reads as Liron's own photo: say "Supplier's photo"; (4) over 25 lb: "not the right steps" in one place,
     "ask us first" in another; (5) a French bulldog can top 25 lb, so check the photo's dog against the limit;
     (6) the bed measuring text appears three times. Low: "accidents that come with age" twice.
+- **2026-12-14 about 12:20 UTC, CP2 state (context at 200k, owner asked to type /compact).** Done and committed on
+  `claude/adoring-albattani-eaesi8`: T2.3 specs and README (009a2a4c), T2.2 engine `spec_film.py` (99ecf782; selftest
+  exit 0 run by the lead), T2.1 `scenes.py` (all five stills opened by the lead, selftest exit 0), T2.4 `brand_post.py`
+  `youtube_link` (`?src=y<code>`, her-back reads y019; selftest exit 0; the two dashes in brand_post.py were already
+  there), the `lifted-nightly` piece files (idea, chain, shots; Go quotes "Start Checkpoint 2, the film factory." for
+  build and render only).
+  - **Open, in order:** (1) the T2.2 agent (resumed) adds scene-internal cuts to the planned cuts: `lifted-nightly`
+  renders but `studio.check` says "a jump at 2.33 s that is not a planned cut" (the owner-lifts scene has her-back's
+  own cut at 2.3 s); its report is due; the lead then reads the diff and reruns `spec_film.py --selftest`. (2) Run the
+  CP2 check: `spec_film.py --selftest && spec_film.py specs/lifted-nightly.json` (no check problem) `&& brand_post.py
+  --selftest`. (3) The lead watches `lifted-nightly.mp4` (frames), writes `5-check.md`, commits mp4 and sheet. (4)
+  `python due.py done up-again-leverage-cp2`; add CP3 and CP4 calendar items.
+  - Said first about `lifted-nightly`: it is weaker than her-back (no wince, no smiling lie-back; ends on the bed-days
+  dog settling). `stubborn-bed` and `chew-bedtime` have specs but no piece folders yet (`pieces.py new`, then their
+  idea files; the gate needs `scenes.py` and `buyer-bed-dogs.jpg` listed in each 3-shots.md).
+  - Not rendered yet: `stubborn-bed`, `chew-bedtime` (need `--sheet` look, piece files, then a render).
