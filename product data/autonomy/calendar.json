@@ -4125,7 +4125,7 @@
    "id": "up-again-runner-prompt",
    "due": "2026-12-15",
    "goal": "up-again",
-   "what": "Owner pastes docs/reel-runner-prompt-2026-12-14.md into the hourly poster routine (trig_01EmBtmHvQj6WwZ4SUQLKJEf; agents may not edit it). Then the lead reads it with get_trigger and checks its step 4 says run --commit every time and step 5 adds upagain_reads.jsonl.",
+   "what": "Owner said make the new poster and delete the old (2026-12-14). New routine trig_01Di7N5VJyeS8N7phFZ52h3u made (new instructions, 5 past each hour, Haiku) and left OFF, because agents may neither edit nor delete the old trig_01EmBtmHvQj6WwZ4SUQLKJEf and two posters at one minute can post a film twice. Owner: delete the old one at claude.ai/code/routines, then turn the new one on (or tell Claude, who can turn it on). Lead then checks with get_trigger: old gone, new enabled.",
    "why": "Owner 'Yes you may' 2026-12-14. Without it the poster stops when nothing is due and film reads at 24 hours are lost or taken late.",
    "then": "Close with --note naming what get_trigger showed.",
    "repeat_days": null,

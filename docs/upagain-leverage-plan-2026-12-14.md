@@ -478,3 +478,8 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
     with `?src=test` in a normal browser, not an automated one, since the page sends nothing from a program run
     browser), and the brand_ab.json amendments in CP1's header.
   - Next: CP2 (the film factory: T2.1 to T2.3 in parallel; T2.4 after).
+- **2026-12-14 11:24 UTC, owner "Yes, make the new one and delete the old".** New routine
+  `trig_01Di7N5VJyeS8N7phFZ52h3u` created with the new instructions (5 past each hour, fresh session each run, Haiku,
+  no connectors needed). Deleting the old `trig_01EmBtmHvQj6WwZ4SUQLKJEf` was refused (made via the API, so agents
+  may not delete it), so the new one was switched OFF to avoid two posters at one minute. Waiting on the owner to
+  delete the old one; then the new one is turned on (calendar `up-again-runner-prompt`).
