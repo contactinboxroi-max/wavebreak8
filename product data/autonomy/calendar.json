@@ -4122,6 +4122,17 @@
     "by": "leverage-plan",
     "at": "2026-12-14T11:06:36+00:00"
    }
+  },
+  {
+   "id": "up-again-runner-prompt",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "Owner pastes docs/reel-runner-prompt-2026-12-14.md into the hourly poster routine (trig_01EmBtmHvQj6WwZ4SUQLKJEf; agents may not edit it). Then the lead reads it with get_trigger and checks its step 4 says run --commit every time and step 5 adds upagain_reads.jsonl.",
+   "why": "Owner 'Yes you may' 2026-12-14. Without it the poster stops when nothing is due and film reads at 24 hours are lost or taken late.",
+   "then": "Close with --note naming what get_trigger showed.",
+   "repeat_days": null,
+   "done": false,
+   "check": null
   }
  ]
 }

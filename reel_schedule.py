@@ -170,6 +170,11 @@ def cmd_run(commit):
         upagain_reads.run()
     except Exception as ex:
         print("UP AGAIN READS did not run:", ex)
+    try:
+        import filmcodes
+        filmcodes.assign()
+    except Exception as ex:
+        print("FILM CODES did not run:", ex)
 
 
 def cmd_add(brand, film, file, caption, at, words, not_ai=False, story=False, no_dog_ask=False):
