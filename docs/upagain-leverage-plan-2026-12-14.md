@@ -200,6 +200,11 @@ never post, never write to calendar.json, brand_ab.json or any live system.
   Facebook copy's plays the way `meta_post.py:740` to 744 does, when the row has `fb`.
 - `upagain_reads.py --selftest`: a fixture of 3 rows at 23, 25 and 31 hours picks only the 25 hour row, with Meta
   calls stubbed.
+- Late reads (added 2026-12-14 at CP0's start, so the pitfall below is buildable): a row posted on or after
+  `READS_FROM` (a constant, 2026-12-14T00:00:00Z) that is past 30 hours with no read is read at once and stored with
+  its real `hours` and `"late": true`. A row posted before `READS_FROM` and past 30 hours is history and is never
+  read. The selftest's 31 hour row is posted before `reads_from`; a second case with a 40 hour row posted after it
+  must be picked with `late` true.
 - In `reel_schedule.cmd_run`, call `upagain_reads.run()` on every run, also when nothing is due to post, inside
   try/except that prints and never stops the run.
 - **Lead's step, owner's yes:** the hourly scheduled task (`trig_01EmBtmHvQj6WwZ4SUQLKJEf`) today stops when nothing
@@ -224,6 +229,10 @@ never post, never write to calendar.json, brand_ab.json or any live system.
   section 1a. Exit 1 when a source cannot be read; a missing `upagain_reads.jsonl` is "no reads yet", not a failure.
 - `--selftest`: a fixture where shopping has 6 checkouts and films 1 must rank shopping first and say "twice the
   volume: shopping"; a fixture with fewer than 5 events everywhere must say "too few to read" for each.
+- Added 2026-12-14 at CP0's start: `other` (untagged visits) is shown but never ranked, since it has no lever to
+  double. The ledger holds `"set": false`; while false the verdict is printed under "Not set yet (plan 1a): report
+  only, nothing doubles", and the lead flips it when section 1a's "everything is set" holds. Inputs under 5 visits
+  are listed as "too few to read" and left out of the shared step.
 
 ### Checkpoint 1: one tag per film, and the checkout watch (code now; live only on the three cards of section 1c item 2, not before 2026-12-30; all five in parallel)
 
@@ -418,5 +427,8 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
 
 ## 8. Progress
 
-(Empty at the start. The session that runs this plan writes here: next step, checks, findings, changes of plan,
-dead ends.)
+- **2026-12-14 07:40 UTC, CP0 started.** Claimed `up-again-leverage-plan`; added and claimed calendar item
+  `up-again-leverage-cp0` (its check: both selftests, the live JSON read, soundfile in requirements.txt, no
+  `C:/Users` path). Plan changes written before building: late reads (T0.2), `other` never ranked and the `set` flag
+  (T0.4). T0.1 to T0.4 given to four sub-agents at once. Next: the lead checks the actual files, runs CP0's check,
+  commits.

@@ -4089,7 +4089,26 @@
    "then": "Claim with python due.py claim up-again-leverage-plan --by leverage-plan. At CP2's end add calendar items up-again-round-1-read and up-again-inputs-week (Mondays from 2027-01-04), as the plan says.",
    "repeat_days": null,
    "done": false,
-   "check": "python upagain_inputs.py --selftest && python upagain_reads.py --selftest && test -f brand/reels/up-again/spec_film.py"
+   "check": "python upagain_inputs.py --selftest && python upagain_reads.py --selftest && test -f brand/reels/up-again/spec_film.py",
+   "claimed": {
+    "by": "leverage-plan",
+    "at": "2026-12-14T07:40:10+00:00"
+   }
+  },
+  {
+   "id": "up-again-leverage-cp0",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "Checkpoint 0 of docs/upagain-leverage-plan-2026-12-14.md: films render in the cloud (no Windows output paths), reads at 24 hours (upagain_reads.py), counts as JSON (gift_counts.py --json), the inputs scoreboard (upagain_inputs.py). Nothing live changes.",
+   "why": "The plan's tools come first: no test of any input can be read without them.",
+   "then": "Commit, write the result in the plan's Progress, then start CP1. The hourly runner's prompt change (plan T0.2) is a lead's step on the owner's yes.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python upagain_reads.py --selftest && python upagain_inputs.py --selftest && python gift_counts.py --up-again --json > /dev/null && grep -q soundfile requirements.txt && ! grep -l 'C:/Users' brand/reels/up-again/*.py",
+   "claimed": {
+    "by": "leverage-plan",
+    "at": "2026-12-14T07:40:24+00:00"
+   }
   }
  ]
 }
