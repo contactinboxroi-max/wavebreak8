@@ -559,3 +559,18 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   - (4) Both "not the right steps" lines now say "Ask us first; a taller set or a ramp may suit better", matching the
     existing "ask us first" in the foam card.
   - (5) French bulldog photo left as it is, as the owner said. Page tests pass. Branch only.
+- **2026-12-14 about 14:10 UTC, live-site audit (read-only, 15 findings) and nine fixes on the branch (owner: "Yes 2, 8, 9, 10, 11, 13, 12, 15, 16").**
+  Audit pages: `/dog-stairs-for-older-dogs`, `/policies`, `/thanks`; live matched master apart from host changes.
+  Done on the branch (not live; goes live with card (a)): (2) the owner's one promise wording beside the price, in the
+  promise line and in the policies bold line; (8) a Google Fonts sentence in the privacy list; (9) noscript notices
+  (phone, and the email spelled "hello (at) upagaindogs.com"); (10) policies meta description and canonical, internal
+  links to /policies (the bed page still links `policies.html` because `search-page.test.mjs` requires it), "Last
+  updated" and the sitemap lastmod set to 2026-12-14; (11) "wide" removed from the descriptions and structured data;
+  (13) PetMD credited before the claim; (12) "Dog stairs" and "older dog" used; (15) `404.html` added, no hours or
+  reply time (owner: "Anytime I don't really care", so none stated); (16) sticky bar hidden from keyboards, payment
+  errors announced, star spans given role img. Four page tests pass; no dashes.
+  - Not done (owner did not choose them): 1 "these same steps", 3 the Amazon score, 4 buyer photo permission, 5 AI
+    label outside the caption, 6 over 25 lb on the live page, 7 "chosen by us" note, 14 SKU and "free return"; and the
+    live page's "$30" line and "Maker's photo" captions.
+  - Open for card (a): set the policies "Last updated" date to the deploy day; `pay.js` still names the PayPal order
+    "Back on the Bed Steps" (outside the page files).

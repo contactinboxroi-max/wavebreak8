@@ -30,13 +30,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
 <title>Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again</title>
-<meta name="description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
+<meta name="description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
 <link rel="canonical" href="https://upagaindogs.com/dog-stairs-for-older-dogs">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Up Again">
 <meta property="og:url" content="https://upagaindogs.com/dog-stairs-for-older-dogs">
 <meta property="og:title" content="Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again">
-<meta property="og:description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
+<meta property="og:description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
 <meta property="og:image" content="https://upagaindogs.com/img/hero-bedtime.jpg">
 <meta property="og:image:width" content="904">
 <meta property="og:image:height" content="1128">
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Up Again Bed Steps for Older Dogs, 4 step foam dog stairs",
-  "description": "Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches, for small dogs up to 25 lb.",
+  "description": "Soft foam steps for an older dog who can no longer jump onto your bed. Four steps, 18 inches to the top, for beds up to 23 inches, for small dogs up to 25 lb.",
   "image": [
     "https://upagaindogs.com/img/steps-grey.webp",
     "https://upagaindogs.com/img/hero-bedtime.jpg",
@@ -213,8 +213,8 @@
 
   .us { margin-top: 44px; padding: 20px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 16px; }
   footer { text-align: center; padding: 34px 16px 26px; color: var(--soft); font-size: 14px; }
-  .stick { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); padding: 10px max(16px, calc(50% - 264px)); display: flex; align-items: center; justify-content: space-between; gap: 16px; z-index: 5; transition: transform 220ms cubic-bezier(0.23,1,0.32,1); }
-  .stick.away { transform: translateY(100%); transition-duration: 160ms; pointer-events: none; }
+  .stick { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); padding: 10px max(16px, calc(50% - 264px)); display: flex; align-items: center; justify-content: space-between; gap: 16px; z-index: 5; transition: transform 220ms cubic-bezier(0.23,1,0.32,1), visibility 0s; }
+  .stick.away { transform: translateY(100%); visibility: hidden; transition-duration: 160ms, 0s; transition-delay: 0s, 160ms; pointer-events: none; }
   .stick .p { font-size: 15px; line-height: 1.25; } /* 16 px breaks the price line in two at 375 px */
   .stick .p b { display: block; font-size: 16px; color: var(--deep); }
   .stick .p s { color: var(--soft); }
@@ -256,8 +256,8 @@
     .zoom img, #shot { transition: none; }
     .total.pulse, #placing i { animation: none; }
     .shotbox .tag2 { transition: none; }
-    .stick { transition: opacity 150ms ease; }
-    .stick.away { transform: none; opacity: 0; }
+    .stick { transition: opacity 150ms ease, visibility 0s; }
+    .stick.away { transform: none; opacity: 0; transition-duration: 150ms, 0s; transition-delay: 0s, 150ms; }
     .buy:active, .stick .get:active, .opt:active, .colors label:active, .galwrap .nav:active { transform: none; opacity: .85; }
   }
   /* a phone at 200% text zoom is about 195 px wide: the pack cards stack, the bar keeps only its button */
@@ -336,9 +336,9 @@
 </div>
 
   <section class="buycol">
-    <h1>Dog stairs for older dogs <span class="sub">Your old dog, back on the bed. On its own.</span></h1>
+    <h1>Dog stairs for older dogs <span class="sub">Your older dog, back on the bed. On its own.</span></h1>
     <!-- funnel test: the price and the promise in one line on the first screen (the reel's parts 1 and 6) -->
-    <p class="quick"><b>$69</b> &middot; Your dog uses them, or your money back.</p>
+    <p class="quick"><b>$69</b> &middot; Your dog uses them within 14 days, or your money back. Keep the steps.</p>
     <p class="lede">Soft foam steps for the dog who has started waiting by the bed for you to lift it up.</p>
     <!-- funnel test, decision 1 (owner 2026-12-08: keep the reviews, take the other store's name and its brand name off,
          then option A): the stars stay, with where they come from said in the same line instead of a box that named
@@ -353,7 +353,7 @@
 
     <div class="shotbox"><img class="shot" id="shot" src="img/steps-grey.webp" width="1000" height="1000" alt="The grey four step foam dog stairs"><span class="tag2" id="tag2" hidden>2 SETS</span></div>
     <div class="packs" id="buy" role="radiogroup" aria-label="Choose one or two sets">
-      <label class="opt on"><input type="radio" name="pack" value="1" checked><b>The Steps</b><span class="pr"><span>$69</span></span><small>one set</small></label>
+      <label class="opt on"><input type="radio" name="pack" value="1" checked><b>Dog stairs</b><span class="pr"><span>$69</span></span><small>one set</small></label>
       <label class="opt"><input type="radio" name="pack" value="2"><b>Two sets</b><span class="pr"><span>$119</span></span><span class="off">SAVE $19</span><small>vs two singles &middot; $59.50&nbsp;a&nbsp;set</small></label>
     </div>
     <div class="colors" role="radiogroup" aria-label="Color">
@@ -361,23 +361,23 @@
       <label><input type="radio" name="c" value="beige"><i style="background:#E9E1D0"></i>Beige</label>
       <label><input type="radio" name="c" value="brown"><i style="background:#6B4C3B"></i>Brown</label>
     </div>
-    <!-- funnel test: the same promise, said as what the buyer gets rather than a test the dog must pass ("uses them within
-         14 days" read to shoppers as a loophole). The terms are the policies page's, unchanged. -->
-    <p class="promise">&#10003; 14 days to try them at home. If your dog is not going up on its own, full refund. Keep the steps.</p>
-    <p class="total" id="total">The Steps, Grey: $69 &middot; free shipping</p>
+    <!-- the promise, in the owner's one wording; the terms are the policies page's -->
+    <p class="promise">&#10003; Your dog uses them within 14 days, or your money back. Keep the steps.</p>
+    <p class="total" id="total" aria-live="polite" aria-atomic="true">Dog stairs, Grey: $69 &middot; free shipping</p>
     <!-- funnel test: shoppers saw "No PayPal account needed" above a big yellow PayPal button and read it as a trick, and
          no line said who handles the card -->
     <p class="fine"><b>Pay by card or PayPal.</b> No PayPal account needed: choose the black &ldquo;Debit or Credit Card&rdquo; button. Your card goes into PayPal&rsquo;s own form; we never see it.</p>
     <p class="fine" id="placing" role="status" hidden><i aria-hidden="true"></i>Placing your order. One moment.</p>
     <div id="pay"></div>
+    <noscript><p class="fine payerr">Checkout needs JavaScript turned on. Please turn it on, or contact us by phone +972 58 401 6667 or by email: hello (at) upagaindogs.com</p></noscript>
     <p class="fine" id="soon" hidden><b>Checkout opens soon.</b></p>
-    <p class="fine payerr" id="payerr" hidden>The payment did not go through. Please try again, or write to us at <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a>.</p>
-    <p class="fine payerr" id="notus" hidden>We ship to US addresses only. You have not been charged.</p>
+    <p class="fine payerr" id="payerr" role="alert" hidden>The payment did not go through. Please try again, or write to us at <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a>.</p>
+    <p class="fine payerr" id="notus" role="alert" hidden>We ship to US addresses only. You have not been charged.</p>
     <!-- funnel test: a gift buyer could not tell whether the steps can go to another address or who claims the promise.
          Checkout ships to the address chosen in PayPal (functions/pay.js reads it); policies.html: ask by email with the
          order number. -->
     <p class="fine gift"><b>Sending them to someone?</b> At checkout, choose a different shipping address. You or they can claim the promise with the order number.</p>
-    <p class="said bybuy"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>A buyer of these same steps, from another store</small></p>
+    <p class="said bybuy"><span class="st" role="img" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>A buyer of these same steps, from another store</small></p>
 
     <ul class="assure">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Ships free from a US warehouse.</b> Arrives in 3 to 8 days. We email you the tracking number.</span></li>
@@ -400,7 +400,7 @@
       <li>You lift it at bedtime, again when it wants down, and sometimes again in the night.</li>
       <li>It still tries the jump now and then, and misses.</li>
     </ul>
-    <p>Twice a night is 730 lifts a year. And the jump is the hard part for your dog: a veterinarian writing for PetMD says jumping up and down from beds and couches can wear on a dog&rsquo;s joints over time.</p>
+    <p>Twice a night is 730 lifts a year. And a veterinarian writing for PetMD explains that jumping up and down from beds and couches can wear on a dog&rsquo;s joints over time. So the jump is the hard part for your dog.</p>
   </section>
 
   <section>
@@ -423,7 +423,7 @@
     </ul>
     <h3 class="kith">With your order</h3>
     <ul class="kit">
-      <li><b>The first three days plan</b>, on your order page: how to get a shy old dog to use them, a few treats and a few minutes a day.</li>
+      <li><b>The first three days plan</b>, on your order page: how to get a shy older dog to use them, a few treats and a few minutes a day.</li>
       <li><b>The tracking number</b>, by email, when your steps ship.</li>
       <li><b>The promise</b>: if your dog is not going up on its own within 14 days, a full refund, and you keep the steps.</li>
     </ul>
@@ -462,10 +462,10 @@
          ratings, photo and quotes, unchanged, each said to come from another store; and the plain line that none are
          ours yet (docs/upagain-orders.md step 5: the day 10 email, every review shown as written with the buyer's OK) -->
     <h2 id="reviews">What owners of older dogs wrote</h2>
-    <div class="score"><span class="big">4.6</span><p><span class="st part" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>994 ratings on Amazon, for a 4 step foam stair sold there under another brand.</b><small class="src">We matched it to ours by how it is built (read 1 December 2026). Up Again is new, so none of these are from our own buyers yet.</small></p></div>
-    <div class="said withpic"><figure><img loading="lazy" src="img/buyer-chihuahua.jpg" width="904" height="1200" alt="This buyer's own photo: a small white Chihuahua standing on grey foam dog steps"><figcaption>This buyer&rsquo;s own photo</figcaption></figure><div><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Perfect for my little guys who struggle to get up on my bed.&rdquo;<small>Amazon buyer, 5 stars</small></div></div>
-    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>Amazon buyer, 5 stars</small></p>
-    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;These stairs Make our pup&rsquo;s senior years easier!&rdquo;<small>Amazon buyer, 5 stars</small></p>
+    <div class="score"><span class="big">4.6</span><p><span class="st part" role="img" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>994 ratings on Amazon, for a 4 step foam stair sold there under another brand.</b><small class="src">We matched it to ours by how it is built (read 1 December 2026). Up Again is new, so none of these are from our own buyers yet.</small></p></div>
+    <div class="said withpic"><figure><img loading="lazy" src="img/buyer-chihuahua.jpg" width="904" height="1200" alt="This buyer's own photo: a small white Chihuahua standing on grey foam dog stairs"><figcaption>This buyer&rsquo;s own photo</figcaption></figure><div><span class="st" role="img" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Perfect for my little guys who struggle to get up on my bed.&rdquo;<small>Amazon buyer, 5 stars</small></div></div>
+    <p class="said"><span class="st" role="img" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>Amazon buyer, 5 stars</small></p>
+    <p class="said"><span class="st" role="img" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;These stairs Make our pup&rsquo;s senior years easier!&rdquo;<small>Amazon buyer, 5 stars</small></p>
     <p class="fine">We ask every buyer how it went, about 10 days after delivery, and will show the answers here as they were written, good or bad, with each buyer&rsquo;s OK.</p>
   </section>
 
@@ -482,7 +482,7 @@
     <h2>Questions</h2>
     <div class="faqs">
       <div class="faq"><h3 id="ramp">Dog stairs or a ramp?</h3><p>A veterinarian writing for PetMD says small dogs generally do well with stairs, while larger dogs may prefer ramps. For a dog who already has arthritis or a back or joint condition, the same article says &ldquo;a ramp is recommended over stairs.&rdquo; So if your vet has found one, ask about a ramp first. These steps are for small dogs up to 25 lb.</p></div>
-      <div class="faq"><h3>Are stairs bad for a dog&rsquo;s joints?</h3><p>The jumping is the hard part. PetMD&rsquo;s vet explains that jumping up and down from beds and couches can wear on a dog&rsquo;s joints over time, and that stairs or a ramp reduce that strain. Stairs still ask for a small step up each time; a ramp is a gentle slope. These steps are soft foam: 4 steps, each 7 inches deep, 18 inches to the top.</p></div>
+      <div class="faq"><h3>Are stairs bad for a dog&rsquo;s joints?</h3><p>PetMD&rsquo;s vet explains that jumping up and down from beds and couches can wear on a dog&rsquo;s joints over time, and that stairs or a ramp reduce that strain. So the jumping is the hard part. Stairs still ask for a small step up each time; a ramp is a gentle slope. These steps are soft foam: 4 steps, each 7 inches deep, 18 inches to the top.</p></div>
       <div class="faq"><h3>Are dog stairs OK for a dachshund?</h3><p>PetMD&rsquo;s vets say as many as 1 in 4 dachshunds develop back disc disease (IVDD), and advise pet stairs or a ramp by the bed so a dachshund does not jump. If your dachshund already has back trouble, PetMD recommends a ramp over stairs. Ask your vet which suits your dog.</p></div>
       <div class="faq"><h3>Do dog stairs work for older dogs?</h3><p>For a small dog who can still walk but can no longer jump onto the bed, yes: the dog walks up instead of jumping. Some dogs walk straight up; others need a few days and some treats. If yours is not going up on its own within 14 days, we refund you in full and you keep the steps.</p></div>
       <div class="faq"><h3>How do I get my older dog to use dog stairs?</h3><p>Put a treat on the first step, then the second. A few short tries a day. The first three days plan walks you through it. If your dog is still not using them on its own after 14 days, we refund you in full and you keep them.</p></div>
@@ -499,11 +499,11 @@
 </div>
 </main>
 
-<footer id="contact">Up Again, a trading name of Wavebreak8 &middot; Hadudaim 26, Yokneam Hatzafon 2062625, Israel<br>Phone <a href="tel:+972584016667">+972 58 401 6667</a> &middot; Email <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a><br><a href="policies.html">Shipping, refunds and privacy</a></footer>
+<footer id="contact">Up Again, a trading name of Wavebreak8 &middot; Hadudaim 26, Yokneam Hatzafon 2062625, Israel<br>Phone <a href="tel:+972584016667">+972 58 401 6667</a> &middot; Email <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a><br><a href="/policies">Shipping, refunds and privacy</a><noscript><br>Checkout needs JavaScript turned on. The email address above also needs it. Without JavaScript, contact us by phone +972 58 401 6667 or by email: hello (at) upagaindogs.com</noscript></footer>
 
 <!-- funnel test: the bar starts hidden and shows only once the headline has scrolled away (it covered the headline on the
      first screen of every phone and computer we tried) -->
-<div class="stick away"><span class="p"><b id="stickname">The Steps</b><span id="stickp">$69</span> &middot; free US shipping</span><a class="get" href="#buy">GET THEM</a></div>
+<div class="stick away"><span class="p"><b id="stickname">Dog stairs</b><span id="stickp">$69</span> &middot; free US shipping</span><a class="get" href="#buy">GET THEM</a></div>
 
 <dialog class="zoom" id="zoom" aria-label="Photo, enlarged"><button class="nav x" type="button" aria-label="Close">&times;</button><button class="nav prev" type="button" aria-label="Previous photo">&#8249;</button><img alt="" draggable="false"><button class="nav next" type="button" aria-label="Next photo">&#8250;</button><span class="n"></span></dialog>
 
@@ -557,7 +557,7 @@ zimg.addEventListener('pointerup', letgo); zimg.addEventListener('pointercancel'
 zimg.onclick = e => { if (dragged) { dragged = false; return; } const r = zimg.getBoundingClientRect(); zimg.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + "% " + ((e.clientY - r.top) / r.height * 100) + "%"; zimg.classList.toggle('big'); };
 
 // Choices: which pack and which colour. The price shown is the page's; the price charged is set by functions/pay.js.
-const PRICE = { 1: 69, 2: 119 }, PACKNAME = { 1: "The Steps", 2: "Two sets" }, COLOR = { grey: "Grey", beige: "Beige", brown: "Brown" };
+const PRICE = { 1: 69, 2: 119 }, PACKNAME = { 1: "Dog stairs", 2: "Two sets" }, COLOR = { grey: "Grey", beige: "Beige", brown: "Brown" };
 const pick = () => ({ pack: document.querySelector('.packs input:checked').value, color: document.querySelector('.colors input:checked').value });
 // Crossfade with blur: the next colour's photo is fetched first (a still-loading photo says so, H), then melts in.
 let want = "";
