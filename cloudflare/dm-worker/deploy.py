@@ -11,6 +11,7 @@ from pathlib import Path
 import requests
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent))
+from gift_counts import UP_AGAIN   # the Up Again counts namespace, where the film codes ("code|<media id>") live
 
 
 def main():
@@ -18,6 +19,7 @@ def main():
     upagain = "--upagain-on" in sys.argv
     if not commit:
         print(f"DRY RUN: would publish wb8-dm, MASK {'ON' if live else 'OFF'}, Up Again DOG {'ON' if upagain else 'OFF'}, every minute")
+        print(f"DRY RUN: would bind UPAGAIN_COUNTS to KV namespace {UP_AGAIN} (read only: film codes for the DOG link)")
         return 0
     import journal
     acct, head = os.environ["CLOUDFLARE_ACCOUNT_ID"], {"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"]}
@@ -40,6 +42,7 @@ def main():
         marked += len(done)
     meta = {"main_module": "worker.js", "compatibility_date": "2026-01-01", "bindings": [
         {"type": "kv_namespace", "name": "DM", "namespace_id": ns["id"]},
+        {"type": "kv_namespace", "name": "UPAGAIN_COUNTS", "namespace_id": UP_AGAIN},
         {"type": "plain_text", "name": "DM_LIVE", "text": "1" if live else "0"},
         {"type": "plain_text", "name": "DM_LIVE_UPAGAIN", "text": "1" if upagain else "0"},
         {"type": "secret_text", "name": "META_DM_TOKEN", "text": os.environ["META_DM_TOKEN"]}]}
