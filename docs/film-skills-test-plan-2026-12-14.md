@@ -185,6 +185,13 @@ no em dashes or en dashes. Before calling it done, read the real files, not the 
 
 (empty at the start)
 
+## 8b. Owner note, 2026-12-14
+
+Owner: "my eleven labs account has free credits so I don't mind using them if it makes the films better". Recorded, not used
+in this test: this test changes one thing (the engine), and a voice-over is a second change (`docs/testing.md` step 5), so
+no candidate renders with a voice. Our winners are silent with ticks. A voice test is its own entry, written first, and
+uses only free credits: if they run out, nothing is bought (never pay, `CLAUDE.md`).
+
 ## 9. Review of this plan, 2026-12-14 (fresh sub-agent; findings and what was done)
 
 Verdict of the review: "needs changes". Every finding is written here and applied above.
