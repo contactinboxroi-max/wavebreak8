@@ -4199,12 +4199,10 @@
    "why": "Owner, 2026-12-14: 'Yes' to the one dog fix. The film skills test found our control scored 3 and 3 on same dog, the one known weakness (docs/film-skills-test-plan-2026-12-14.md section 8, cuts-baseline-lifted-nightly.jpg).",
    "then": "Write a line starting DOG RESULT: in docs/testing.md under the test, then python due.py done film-dog-continuity-test.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "grep -q 'DOG RESULT:' docs/testing.md",
-   "claimed": {
-    "by": "dog-continuity-test",
-    "at": "2026-12-14T17:58:03+00:00"
-   }
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed"
   }
  ]
 }
