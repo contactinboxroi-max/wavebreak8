@@ -547,3 +547,15 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   (2) "Similar steps sell from about $30" (open two listings or cut), (3) "Maker's photo" to "Supplier's photo",
   (4) over 25 lb wording, (5) the French bulldog photo against the 25 lb limit. Explanatory lines that say "full
   refund" (how the promise works, FAQ, timeline) were left as they are.
+- **2026-12-14 about 13:20 UTC, bed page findings 2, 3, 4 done (owner: "Yes 2 check, 3, 4 in both places, leave 5 as is").**
+  - (2) Opened listings: only one could be read, Target "Precious Tails 4-Step Foam Pet Stairs", $56.99, out of stock,
+    25 lb limit in its specs, washable cover. Walmart (bot check), Chewy (429) and Home Depot (403) would not open. The
+    "from about $30" line stays unproven (search summaries only: a Walmart $29.99 and a Chewy/Walmart $35.99 to
+    $49.99 range), so it was cut: the card now says "Some similar steps cost less than ours." (true against the one
+    opened listing). The same $30 line is still on the live `dog-stairs-for-older-dogs.html` (line 411) and in its
+    source notes (line 703): not touched; owner to say.
+  - (3) "Maker's photo" is "Supplier's photo" on both Frenchie photos of the bed page. The same caption is on the
+    older-dogs page: not touched.
+  - (4) Both "not the right steps" lines now say "Ask us first; a taller set or a ramp may suit better", matching the
+    existing "ask us first" in the foam card.
+  - (5) French bulldog photo left as it is, as the owner said. Page tests pass. Branch only.
