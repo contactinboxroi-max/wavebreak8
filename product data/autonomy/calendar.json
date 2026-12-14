@@ -4129,12 +4129,30 @@
    "why": "Round 1 needs many films made from one engine. The measured winners are lifted as scenes, not re-invented.",
    "then": "Lead watches the lifted-nightly film, writes the result in the plan's Progress, then adds calendar items up-again-round-1-read and up-again-inputs-week (CP3, CP4 start 2026-12-24).",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "python brand/reels/up-again/spec_film.py --selftest && python brand/reels/up-again/spec_film.py brand/reels/up-again/specs/lifted-nightly.json && python brand_post.py --selftest",
-   "claimed": {
-    "by": "leverage-plan CP2 lead",
-    "at": "2026-12-14T11:45:08+00:00"
-   }
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed (brand_post selftest: all pass)"
+  },
+  {
+   "id": "up-again-round-1-read",
+   "due": "2026-12-25",
+   "goal": "up-again",
+   "what": "CP3 of docs/upagain-leverage-plan-2026-12-14.md: register round 1 in brand_ab.json before the first post, schedule the batch (python reel_schedule.py list shows it), and confirm the 24 to 30 hour reads land in product data/upagain_reads.jsonl. Round 1 goes live from 2026-12-24, after deploy card (a).",
+   "why": "No film arm can be read, or doubled, without its reads. Round 1 is the first test made from the film factory.",
+   "then": "Write the result in the plan's Progress. Then the Monday inputs-week item takes over.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-inputs-week",
+   "due": "2027-01-04",
+   "goal": "up-again",
+   "what": "CP4 of docs/upagain-leverage-plan-2026-12-14.md: every Monday run python upagain_inputs.py, rank the inputs by yield at the shared step (plan section 1a), write the verdict in decisions with the date, and double the top input's volume the next week. Over 60 owner minutes a week or any dollar needs the owner's yes.",
+   "why": "The owner asked for the inputs most likely to make all others irrelevant, tested fast, then doubled.",
+   "then": "Close each week with python due.py done up-again-inputs-week --note saying the verdict and what doubles.",
+   "repeat_days": 7,
+   "done": false
   },
   {
    "id": "up-again-runner-prompt",

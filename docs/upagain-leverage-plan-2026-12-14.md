@@ -529,3 +529,14 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   dog settling). `stubborn-bed` and `chew-bedtime` have specs but no piece folders yet (`pieces.py new`, then their
   idea files; the gate needs `scenes.py` and `buyer-bed-dogs.jpg` listed in each 3-shots.md).
   - Not rendered yet: `stubborn-bed`, `chew-bedtime` (need `--sheet` look, piece files, then a render).
+- **2026-12-14 about 12:35 UTC, CP2 done (calendar `up-again-leverage-cp2` closed by `due.py done`, check passed).**
+  - Poster (`trig_01Di7N5VJyeS8N7phFZ52h3u`): ran 12:05 UTC, succeeded; nothing was due, so no post and no commit
+    (master still 4e75c89d). Next line: Story `story-never-use-them` at 16:00 UTC. The first run with something due is the
+    real test of its commit step; still open.
+  - Engine fix 7ef6421f: scene-internal cuts count as planned cuts (selftest covers it, exit 0 run by the lead).
+  - `lifted-nightly` rendered (9.8 s, 8.4 MB), tool check "no check problems", 6 frames looked at, piece files and
+    `5-check.md` written, committed 8f1f0930. Not posted. Said first: the lifted dog and the climbing dog are drawn
+    differently (two winners joined), and it is weaker than her-back (no wince, no smiling lie-back). Sound not listened to.
+  - Calendar: added `up-again-round-1-read` (2026-12-25) and `up-again-inputs-week` (2027-01-04, every 7 days).
+  - Still open: `stubborn-bed` and `chew-bedtime` have specs but no piece folders; page fixes from the brand review
+    (owner not yet asked to answer); deploy card (a) draft check and the `brand_ab.json` amendments. CP1 stays off master.
