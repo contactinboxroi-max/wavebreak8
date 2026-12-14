@@ -577,3 +577,19 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
 - **2026-12-14 about 14:30 UTC, owner: "Wait".** Asked "Publish the page", then "Should I?", lead advised waiting (Google's
   Misrepresentation review of 2026-12-07 is open; the page's words are frozen until it answers), owner answered "Wait".
   Nothing published. Card (a) stays for 2026-12-30 or after Google answers, one yes, with the draft check first.
+- **2026-12-14 about 15:10 UTC, state before /compact (context at 300k).**
+  - `stubborn-bed` rendered (11.4 s), tool check "no check problems", 6 frames looked at, `5-check.md` written, committed
+    0e27e6b6. Not posted. Weak, said first: the climb seems to happen twice (she climbs in beat 1, is at the foot of
+    the steps in beat 2), the dog and room change look between beats, no run-up.
+  - `chew-bedtime`: the first render was refused by the gate ("Research names no research/findings/ file"); added
+    `research/findings/2026-12-02-q-0196.md` (as his-chew cites it) to its `1-idea.md` (committed) and started a new
+    render in the background (`/tmp/render3.out`, about 5 minutes). Next: if `/tmp/render3.out` says exit 0, look at
+    `brand/reels/up-again/chew-bedtime.mp4` (6 frames), write `5-check.md` honestly (weaker than his-chew: no
+    stop-and-leave beat; same two lines of words the whole film), commit mp4, sheet, `4-cut.md`, `5-check.md`.
+    If the file is missing, rerun `python brand/reels/up-again/spec_film.py brand/reels/up-again/specs/chew-bedtime.json`.
+  - New plan `docs/film-skills-test-plan-2026-12-14.md` (reviewed by a fresh agent, findings applied) and calendar item
+    `film-skills-test` (due 2026-12-21, closes when the plan holds a `RESULT:` line). Owner confirmed the goal
+    ("Yes goal"). Not started: run it in a fresh chat.
+  - Open: owner's answers on the live site (items 1, 3, 4, 5, 6, 7, 14 of the audit left; the live "$30" line and
+    "Maker's photo" captions untouched); card (a) waits for Google's review (owner: "Wait"); CP1 stays off master;
+    hourly poster first real post still unseen (next line: Story `story-never-use-them` at 16:00 UTC).
