@@ -1,27 +1,18 @@
-Safety read: Safiullah-Rahu/claude-video-skills (branch main). Nothing run.
+First read verdict: not read, not tested (engine and app source not downloaded)
 
-Network (SEEN):
-- engine/fonts/get_fonts.py:12,50: github.com/google/fonts raw, fonts only (header check, :60).
-- engine/audio/tts.py:93: Kokoro KPipeline, repo hexgrad/Kokoro-82M, so a Hugging Face model download (GUESSED, library behaviour).
-- footage-music-video/scripts/footage.py:70-205: curl to mixkit, pixabay, coverr, images-api.nasa.gov, archive.org, openverse; footage.py:284 curl download.
-- hf_resume.py:17,63: huggingface.co.
-- generative-music-video/scripts/gmv.py:145,148,412,453: download.pytorch.org, pypi, fonts.google.com, fonts.googleapis.com.
-- gen_song.py, gen_plate.py, gen_music.py:16: 127.0.0.1:8188 (local ComfyUI).
-- x-posts-news-reel/SKILL.md:147,155: platform.twitter.com, cdn.syndication.twimg.com.
-- THIRD_PARTY.md: GSAP from jsDelivr at render time (which files, GUESSED).
-- No elevenlabs, openai, gemini, groq or deepgram host anywhere (grep of all files).
+Second pass, Safiullah-Rahu/claude-video-skills (main). Nothing run.
 
-Exec (SEEN): render.mjs:6,70,100 (ffmpeg, local 127.0.0.1 server, headless browser); make.sh:15-23; sound.py:572; analyze_video.py:43; footage.py curl/ffmpeg; gmv.py:56,148-149 (pip install torch, demucs, openai-whisper); npm install; npx -y hyperframes@0.8.210 (SKILL.md files). No shell=True, eval or pipe-to-shell found.
+Skill picked: explainer-line-essay. It is 9:16 (1080x1920), a pen-drawn film, uses the engine only, no HyperFrames, no npx.
 
-Env/outside files (SEEN): FFMPEG_PATH, EXPLAINER_PY, EXPLAINER_BROWSER*, GMV_HOME, PICK_DEVICE; ~/.generative-music-video, ~/.claude/skills (tts.py:25, tempo.py:16). No secrets or keys read.
+Read in full from disk: engine make.sh, render.mjs, audio/tts.py, audio/sound.py, qa/analyze_video.py, lib/explainer.js, fonts/get_fonts.py, package.json; line-essay SKILL.md, assets/kit.js, template/*, sample/index.html, scene.js, script.json, sound.json, references/sources.md. No network in any of them except local fetch of script.json and vo.json (kit.js:543, explainer.js:78). render.mjs: ffmpeg spawn (:79), HTTP server bound to 127.0.0.1 (:47), browser launch (:53). SEEN.
+Non-safety bugs: sound.py:570 hardcodes ffmpeg.exe (fails on Linux); analyze_video.py uses arial.ttf.
 
-Installs: README.md:16-21 (npm install, pip kokoro etc.). ffmpeg-static has an install script that downloads a binary (package-lock.json:104).
+Install (SEEN): no root package.json (404). Engine lock: only ffmpeg-static has an install script (package-lock.json:104; registry scripts.install = "node install.js"). Its install.js (read from the source repo tag 5.2.0, tarball itself not read, GUESSED identical) downloads github.com/eugeneware/ffmpeg-static/releases/download/b6.0/ffmpeg-linux-x64.gz plus README and LICENSE, gunzips, chmod 755. Skippable: FFMPEG_PATH set means render.mjs:27 never requires it. playwright-core has no install script and downloads no browser.
 
-hyperframes@0.8.210 (registry metadata, SEEN): no install, preinstall or postinstall script. bins hyperframes and hyperframes-localize-fonts. Deps: puppeteer-core, @puppeteer/browsers (can fetch Chrome), giget (fetches templates), open, hono, esbuild, fontkit, adm-zip; sharp optional. Publisher HeyGen via GitHub Actions trusted publishing, Apache-2.0. Transitive install scripts GUESSED.
+Offline: yes for the line-essay stills or silent render, with node_modules, fonts staged (missing fonts fall back, explainer.js:231), EXPLAINER_BROWSER_PATH pointing at an installed Chromium (render.mjs:53), FFMPEG_PATH. Voice needs cached Kokoro weights (GUESSED). Hyperframes: metadata lists puppeteer-core and @puppeteer/browsers but no path variable, so using an installed Chromium is GUESSED. HyperFrames templates load GSAP from cdn.jsdelivr.net (e.g. explainer-fable-storybook/assets/template/index.html:6), so they need network.
 
-Files not read: the 61 SKILL.md files were grepped, not read in full (only engine SKILL.md to line 160); all assets/sample, assets/template, kit and app source (JS/HTML/TS) not downloaded; sound.py, analyze_video.py, explainer.js, footage.py, gmv.py, hf_resume.py, other scripts grepped only; sr_upscale, voice_qwen, capture_posts.mjs not found.
+Not reachable: repo cannot be listed. 847 non-md files fetched by guessed or referenced names, pattern-scanned only. They contain no elevenlabs, openai, gemini, groq or deepgram host and no credential reads.
 
-Lead's note (read from disk): 115 files are on disk, but the engine and app source that would render (assets, kit, template, JS/HTML/TS) was not downloaded, and the 61 SKILL.md files and most scripts were only grepped. No red flag was seen in what was read, but that is not a full read. The render path is `npx -y hyperframes@0.8.210`, a remote package whose dependencies include puppeteer-core and @puppeteer/browsers (can fetch Chrome) and giget (fetches templates) (registry metadata, SEEN by the reader); it needs the network at run time, which the network-blocked render rule forbids, and its transitive install scripts are GUESSED. ffmpeg-static runs an install script that downloads a binary (package-lock.json:104). Several skills curl stock-footage hosts and pip install torch (footage.py, gmv.py); none of those would be run.
-Plan rule: no guess from partial files. A trial needs a second read of the engine and app source and a way to install hyperframes with scripts off and the browser taken from the container's Chromium. Lowest priority in the plan; not retried now.
+Files not read: all other skills' kits, templates, samples, tools, scripts (pattern-scanned only); references/analysis.md (grepped); fonts.css (url lines only); hyperframes tarball and ffmpeg-static tarball.
 
-VERDICT: not read, not tested (engine and app source not downloaded, 61 SKILL.md grepped only, npx -y hyperframes needs the network)
+VERDICT: no red flag seen, for the files read in full only: explainer-engine (engine/) plus explainer-line-essay (SKILL.md, assets/kit.js, assets/template/*, assets/sample/*, references/sources.md). A trial may use only these.
