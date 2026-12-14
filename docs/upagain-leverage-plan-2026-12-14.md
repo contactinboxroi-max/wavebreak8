@@ -274,6 +274,13 @@ this starts after CP0's commit).
   approved the runner only writes the JSON file. The backfill to KV is `python filmcodes.py --sync`, the lead's step
   on card (c).
 - `python filmcodes.py --selftest`: codes unique, stable on rerun, three digits; with the flag off no network call.
+- Added 2026-12-14 at CP1's start: the `code|<media id>` keys share the counts namespace, and `gift_counts.py`
+  splits every key into 4 parts (a 2 part key stops it with a traceback). So T1.4 also owns `gift_counts.py`:
+  `counts()` leaves out keys that start with `code|`, checked in filmcodes' selftest. T1.2 and T1.5 each own one new
+  test file (`cloudflare/upagain/tests/page-outcomes.test.mjs`, `search-page.test.mjs`) for their proofs. T1.5
+  copies the live page from its committed copy, not the file T1.2 is editing. deploy.sh runs only pay and count
+  tests (:18 to 19), so T1.1 also owns `cloudflare/upagain/deploy.sh` to add the two new test files, each guarded
+  by a file check.
 
 **T1.5 The search page.** Files: `cloudflare/upagain/public/dog-stairs-for-bed.html` (new), `cloudflare/upagain/public/sitemap.xml`.
 - Copy the structure, contact block and buy button of the live page; title and first heading for "dog stairs for

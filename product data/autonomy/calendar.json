@@ -4107,6 +4107,21 @@
    "check": "python upagain_reads.py --selftest && python upagain_inputs.py --selftest && python gift_counts.py --up-again --json > /dev/null && grep -q soundfile requirements.txt && ! grep -l 'C:/Users' brand/reels/up-again/*.py",
    "last_read": "2026-12-14",
    "done_note": "Closed 2026-12-14: check passed (19 of 19 checks passed.)"
+  },
+  {
+   "id": "up-again-leverage-cp1",
+   "due": "2026-12-16",
+   "goal": "up-again",
+   "what": "Checkpoint 1 of docs/upagain-leverage-plan-2026-12-14.md, code only: one link tag per film (count.js, the DOG worker, filmcodes.py), the checkout watch (approve, cancel, error totals), the dog stairs for bed page. Nothing deploys here: the three deploy cards wait for the owner's yes, not before 2026-12-30.",
+   "why": "Without a tag per film and the checkout outcomes, no film or checkout test can be read down to money.",
+   "then": "Commit, write the result in the plan's Progress, then start CP2 (the film factory). Before any CP1 deploy, amend brand_ab.json tests dog-comment-2026-12, up-again-page-trust-2026-12 and up-again-search-answers-2026-12 (plan CP1).",
+   "repeat_days": null,
+   "done": false,
+   "check": "node cloudflare/upagain/tests/count.test.mjs && node cloudflare/upagain/tests/pay.test.mjs && node cloudflare/upagain/tests/page-outcomes.test.mjs && node cloudflare/upagain/tests/search-page.test.mjs && node --test cloudflare/dm-worker/worker.test.mjs && python filmcodes.py --selftest",
+   "claimed": {
+    "by": "leverage-plan",
+    "at": "2026-12-14T11:06:36+00:00"
+   }
   }
  ]
 }
