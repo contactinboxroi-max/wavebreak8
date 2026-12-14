@@ -540,3 +540,10 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   - Calendar: added `up-again-round-1-read` (2026-12-25) and `up-again-inputs-week` (2027-01-04, every 7 days).
   - Still open: `stubborn-bed` and `chew-bedtime` have specs but no piece folders; page fixes from the brand review
     (owner not yet asked to answer); deploy card (a) draft check and the `brand_ab.json` amendments. CP1 stays off master.
+- **2026-12-14 about 13:00 UTC, bed page findings 1, 6, 7 fixed (side copy, branch only; owner said yes to starting the fixes).**
+  Hero, promise box and "What you get" now use the owner's one wording ("Your dog uses them within 14 days, or your
+  money back. Keep the steps."); the bed measuring instruction appears once; "accidents that come with age" once.
+  The three page tests pass (search-page, count, page-outcomes). Still open, each needs the owner's decision:
+  (2) "Similar steps sell from about $30" (open two listings or cut), (3) "Maker's photo" to "Supplier's photo",
+  (4) over 25 lb wording, (5) the French bulldog photo against the 25 lb limit. Explanatory lines that say "full
+  refund" (how the promise works, FAQ, timeline) were left as they are.
