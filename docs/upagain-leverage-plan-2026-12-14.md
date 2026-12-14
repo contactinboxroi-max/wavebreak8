@@ -436,3 +436,18 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
   `C:/Users` path). Plan changes written before building: late reads (T0.2), `other` never ranked and the `set` flag
   (T0.4). T0.1 to T0.4 given to four sub-agents at once. Next: the lead checks the actual files, runs CP0's check,
   commits.
+- **2026-12-14, CP0 DONE** (commits 8cd03b5a T0.1, 805a4c00 T0.2, 93387ee1 T0.4, b4091fb5 T0.3). The lead read each
+  diff and ran: CP0's check exit 0 (`reel_her_back.py --at 2.0` wrote `/tmp/anim/her-back/at-2.0.png`; both selftests;
+  live `upagain_inputs.py`; `gift_counts.py --up-again`); no `C:` folder; `pieces.py --selftest` 0; `git diff
+  --check` clean; no dashes in the 23 changed files; `due.py done up-again-leverage-cp0` ran its check and closed it.
+  Breaks run by the lead: reads window 20 to 30 fails the selftest (exit 1), restored passes; inverted rank sort
+  fails the scoreboard selftest (exit 1), restored passes.
+  - Findings: 15 film scripts had Windows paths, all fixed. gift_counts' plain output is byte identical before and
+    after. The newest Up Again row in brand_posts.json is 2026-12-08 (his-chew), so every current Reel is history:
+    the first real read comes 24 hours after the next Reel. `avg_watch` is stored in milliseconds as Meta gives it.
+    A failed Facebook read keeps the line with `fb_error`.
+  - Live scoreboard, 2026-12-08 to 12-14: film-ig 8 visits, shopping 5 visits (1 checkout opened), dm-dog 2,
+    other 75 (2 checkouts), 0 paid; "Not set yet": report only. film-fb's earlier 8 visits all fell before 12-08.
+  - Open, lead's step on the owner's yes: the hourly runner's prompt (T0.2) so reads run every hour and
+    `upagain_reads.jsonl` is committed. Until then a read missed is taken late on the next run that happens.
+  - Next: CP1 (T1.1 to T1.5 in parallel; code only, no deploy before 2026-12-30).

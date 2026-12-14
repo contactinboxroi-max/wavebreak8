@@ -4103,12 +4103,10 @@
    "why": "The plan's tools come first: no test of any input can be read without them.",
    "then": "Commit, write the result in the plan's Progress, then start CP1. The hourly runner's prompt change (plan T0.2) is a lead's step on the owner's yes.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
    "check": "python upagain_reads.py --selftest && python upagain_inputs.py --selftest && python gift_counts.py --up-again --json > /dev/null && grep -q soundfile requirements.txt && ! grep -l 'C:/Users' brand/reels/up-again/*.py",
-   "claimed": {
-    "by": "leverage-plan",
-    "at": "2026-12-14T07:40:24+00:00"
-   }
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed (19 of 19 checks passed.)"
   }
  ]
 }
