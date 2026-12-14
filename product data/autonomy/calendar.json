@@ -4079,6 +4079,17 @@
    "then": "If yes: build the timer and a dry run, owner adds the secret, check one Story posts on time, close with python due.py done reel-runner-without-claude --note.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "up-again-leverage-plan",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "Run docs/upagain-leverage-plan-2026-12-14.md: checkpoints 0 to 2 (films render in the cloud, reads at 24 hours, the inputs scoreboard, one link tag per film, the checkout watch, the dog stairs for bed page, the film factory). The owner's yes is needed for the CP1 deploy card; the Merchant Center third review is the owner's (plan section 1c).",
+   "why": "Owner 2026-12-14 asked for the inputs most likely to make all others irrelevant, tested fast, then doubled. Measured the same day: 'dog stairs for bed' 22,200 US searches a month against 70 for the page's phrase; 156 visits, 3 checkouts opened, 0 paid.",
+   "then": "Claim with python due.py claim up-again-leverage-plan --by leverage-plan. At CP2's end add calendar items up-again-round-1-read and up-again-inputs-week (Mondays from 2027-01-04), as the plan says.",
+   "repeat_days": null,
+   "done": false,
+   "check": "python upagain_inputs.py --selftest && python upagain_reads.py --selftest && test -f brand/reels/up-again/spec_film.py"
   }
  ]
 }
