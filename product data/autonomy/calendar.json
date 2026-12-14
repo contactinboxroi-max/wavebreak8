@@ -4025,6 +4025,50 @@
     "by": "community-source-plan",
     "at": "2026-12-13T17:28:35+00:00"
    }
+  },
+  {
+   "id": "up-again-carousel-post-lift-ramp-or-steps",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Post the Up Again carousel P5 Lift, ramp or steps BY HAND in the BlueStacks Instagram app at 18:00 UTC (20:00 Israel) on 2026-12-21, then record it. Follow docs/up-again-carousel-hand-post.md. Music (lead's pick, owner: choose what fits): Sunshine Of Life (Global Genius); if missing take another calm instrumental with no words.",
+   "why": "Owner 2026-12-13: yes to this carousel for scheduling; no website deploy (so carousel_post.py cannot post); the app has no Schedule option, so it is posted by hand on its day; music added in the app (owner 'Add music to it as well'). Before pressing Share: check the date, the dry run of carousel_post.py post, charter gap 50 min and 4 a day, and for slide-wobble-price that $69 and $119 still match the live page. Never type a password; never tap Save or Not now on a Save your login info sheet over Settings.",
+   "then": "Run: python carousel_post.py record lift-ramp-or-steps <the post's address> --commit. Add a line to the plan's Progress. The 24 hour read is calendar item community-plan-24h-lift-ramp-or-steps (not yet made).",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import json;d=json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again'];r=d if isinstance(d,list) else next(v for v in d.values() if isinstance(v,list));assert any(x.get('kind')=='carousel' and x.get('film')=='lift-ramp-or-steps' for x in r)\""
+  },
+  {
+   "id": "up-again-carousel-post-will-he-use-them",
+   "due": "2026-12-22",
+   "goal": "up-again",
+   "what": "Post the Up Again carousel P7 Will an old dog use steps BY HAND in the BlueStacks Instagram app at 18:00 UTC (20:00 Israel) on 2026-12-22, then record it. Follow docs/up-again-carousel-hand-post.md. Music (lead's pick, owner: choose what fits): Hush Little Baby Instrumental (Ella Joy Meir); if missing take another calm instrumental with no words.",
+   "why": "Owner 2026-12-13: yes to this carousel for scheduling; no website deploy (so carousel_post.py cannot post); the app has no Schedule option, so it is posted by hand on its day; music added in the app (owner 'Add music to it as well'). Before pressing Share: check the date, the dry run of carousel_post.py post, charter gap 50 min and 4 a day, and for slide-wobble-price that $69 and $119 still match the live page. Never type a password; never tap Save or Not now on a Save your login info sheet over Settings.",
+   "then": "Run: python carousel_post.py record will-he-use-them <the post's address> --commit. Add a line to the plan's Progress. The 24 hour read is calendar item community-plan-24h-will-he-use-them (not yet made).",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import json;d=json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again'];r=d if isinstance(d,list) else next(v for v in d.values() if isinstance(v,list));assert any(x.get('kind')=='carousel' and x.get('film')=='will-he-use-them' for x in r)\""
+  },
+  {
+   "id": "up-again-carousel-post-measure-before-you-pick",
+   "due": "2026-12-22",
+   "goal": "up-again",
+   "what": "Post the Up Again carousel P6 Measure before you pick BY HAND in the BlueStacks Instagram app at 21:00 UTC (23:00 Israel) on 2026-12-22, then record it. Follow docs/up-again-carousel-hand-post.md. Music (lead's pick, owner: choose what fits): Space Instrumental (Global Genius); if missing take another calm instrumental with no words.",
+   "why": "Owner 2026-12-13: yes to this carousel for scheduling; no website deploy (so carousel_post.py cannot post); the app has no Schedule option, so it is posted by hand on its day; music added in the app (owner 'Add music to it as well'). Before pressing Share: check the date, the dry run of carousel_post.py post, charter gap 50 min and 4 a day, and for slide-wobble-price that $69 and $119 still match the live page. Never type a password; never tap Save or Not now on a Save your login info sheet over Settings.",
+   "then": "Run: python carousel_post.py record measure-before-you-pick <the post's address> --commit. Add a line to the plan's Progress. The 24 hour read is calendar item community-plan-24h-measure-before-you-pick (not yet made).",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import json;d=json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again'];r=d if isinstance(d,list) else next(v for v in d.values() if isinstance(v,list));assert any(x.get('kind')=='carousel' and x.get('film')=='measure-before-you-pick' for x in r)\""
+  },
+  {
+   "id": "up-again-carousel-post-slide-wobble-price",
+   "due": "2026-12-23",
+   "goal": "up-again",
+   "what": "Post the Up Again carousel P8 Slide, wobble or price BY HAND in the BlueStacks Instagram app at 18:00 UTC (20:00 Israel) on 2026-12-23, then record it. Follow docs/up-again-carousel-hand-post.md. Music (lead's pick, owner: choose what fits): Constantly Instrumental; if missing take another calm instrumental with no words.",
+   "why": "Owner 2026-12-13: yes to this carousel for scheduling; no website deploy (so carousel_post.py cannot post); the app has no Schedule option, so it is posted by hand on its day; music added in the app (owner 'Add music to it as well'). Before pressing Share: check the date, the dry run of carousel_post.py post, charter gap 50 min and 4 a day, and for slide-wobble-price that $69 and $119 still match the live page. Never type a password; never tap Save or Not now on a Save your login info sheet over Settings.",
+   "then": "Run: python carousel_post.py record slide-wobble-price <the post's address> --commit. Add a line to the plan's Progress. The 24 hour read is calendar item community-plan-24h-slide-wobble-price (not yet made).",
+   "repeat_days": null,
+   "done": false,
+   "check": "python -I -c \"import json;d=json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again'];r=d if isinstance(d,list) else next(v for v in d.values() if isinstance(v,list));assert any(x.get('kind')=='carousel' and x.get('film')=='slide-wobble-price' for x in r)\""
   }
  ]
 }
