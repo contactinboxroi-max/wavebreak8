@@ -7,7 +7,10 @@ Rows "from test" are our own checks; the total line leaves them out. Up Again dr
 python gift_counts.py                         every day on record
 python gift_counts.py 2026-11-12              from that day on
 python gift_counts.py --up-again [2026-12-03] Up Again's counts
+python gift_counts.py [--up-again] --json     one JSON object: namespace, since, and every KV row
+                                              (test rows kept, src "test"), sorted by day, event, pack, src
 """
+import json
 import os
 import sys
 from collections import defaultdict
@@ -35,11 +38,26 @@ def counts(since="", namespace=NAMESPACE):
             return out
 
 
+def as_json(found, since, namespace):
+    """One JSON object; since is the date given on the command line, else the earliest day in the rows."""
+    rows = []
+    for key, n in sorted(found.items(), key=lambda kv: tuple(kv[0].split("|"))):
+        day, event, pack, src = key.split("|")
+        rows.append({"day": day, "event": event, "pack": pack, "src": src, "n": n})
+    since = since or (rows[0]["day"] if rows else "")
+    return json.dumps({"namespace": namespace, "since": since, "rows": rows})
+
+
 def main():
-    args = [a for a in sys.argv[1:] if a != "--up-again"]
+    args = [a for a in sys.argv[1:] if a not in ("--up-again", "--json")]
     namespace = UP_AGAIN if "--up-again" in sys.argv else NAMESPACE
+    since = args[0] if args else ""
+    found = counts(since, namespace)
+    if "--json" in sys.argv:
+        print(as_json(found, since, namespace))
+        return
     rows, total = defaultdict(lambda: defaultdict(int)), defaultdict(int)
-    for key, n in counts(args[0] if args else "", namespace).items():
+    for key, n in found.items():
         day, event, gift, src = key.split("|")
         what = event if event == "visit" else f"{event} {gift}".strip()
         rows[(day, src or "other")][what] += n
