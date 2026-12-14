@@ -19,6 +19,7 @@ his-chew: reached 1,556 views with a skip rate of 28.4%, the lowest of the four 
 Different from the winner, said first: his-chew had three moves (he goes up two steps, stops and leaves the room, then comes back with the chew); this cut has two (he waits at the steps, then fetches his rope toy and climbs with it), so the "is he giving up?" beat is shorter. The same two lines of words stay on screen for the whole story, so nothing changes in the words.
 
 ## Research
+- research/findings/2026-12-02-q-0196.md: under a bed clip 29% of comments name a fix (stairs, a ramp, a floor bed): as cited for his-chew in ../his-chew/1-idea.md.
 - ../../audience.md: the friend whose dog will not sleep without his toy.
 - The steps as built (../../product.md): four foam steps, 18 in to the top; small old dogs up to 25 lb.
 
