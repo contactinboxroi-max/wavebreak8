@@ -234,7 +234,26 @@ Slips and fixes, said plainly: the sealed helper had no loopback (no `ip` in the
 
 Must-pass rows by the lead's own check: row 1 passes for all five (ffprobe above); row 2 passes (no key, no account); row 3 passes (network namespace, loopback only); rows 4 and 5 are read from the contact sheets, see the result below.
 
-Checkpoint 3: blind kit made, labels A to F shuffled with a fixed seed, key kept by the lead, two reader sub-agents started.
+**Checkpoint 3 done, 2026-12-14.** Blind kit, the two readers' files, the checklist and the key are in `docs/film-skills-test-2026-12-14/blind-read/`. Six films (our control and five outside tools) were shown as one contact sheet each, six frames at 0.5, 2, 4, 6, 8 s and the last second, labels shuffled with a fixed seed. The lead re-added every row of both reader tables: all totals match.
+
+| Film (label) | Reader 1 total | Reader 2 total | Row (a) same dog, R1 / R2 | Rows (e) warm and hand made, R1 / R2 |
+|---|---|---|---|---|
+| Our control, lifted-nightly (F) | 25 | 23 | 3 / 3 | 5 / 5 |
+| opus-js-animations (B) | 24 | 23 | 4 / 4 | 4 / 4 |
+| video-shotcraft (C) | 23 | 25 | 3 / 4 | 4 / 4 |
+| claude-easy-video-skills (A) | 22 | 22 | 5 / 4 | 2 / 3 |
+| animation-studio (E) | 20 | 20 | 4 / 4 | 3 / 3 |
+| claude-video-skills (D) | 16 | 16 | 3 / 2 | 1 / 1 |
+
+Against the written win rule (all five must-pass rows, both readers rank it at or above the control on the total, and above it on row (a)): 0 of 5 outside films win. Reader 1 put the control first, so no film could tie or beat it there. Reader 2 put video-shotcraft (25) above the control (23) and opus-js-animations level with it (23), but reader 1 had them at 23 and 24 against 25.
+Against the kill rule (both readers rank it below the control): claude-easy-video-skills, animation-studio and claude-video-skills are killed. opus-js-animations (reader 2 tie) and video-shotcraft (reader 2 above) are not killed, and not wins: inconclusive.
+Against stop line 2 (no film beats the control on dog continuity): not triggered. Three films beat the control on row (a) in both readers: claude-easy-video-skills (5 and 4), opus-js-animations (4 and 4), animation-studio (4 and 4). The control scored 3 and 3, which confirms the weakness known before the test. Both readers' notes on the control say the dog changes from a big close-up to a small, differently drawn dog, and the outlined caption runs into the window and the person.
+Must-pass rows 4 and 5 by the lead, by eye on the sheets (not pixel measured): no film shows a word or shape cut off at the edges; the dog is the same dog in every shot in the films of A, B, C and E; claude-video-skills (D) draws the dog differently in its first frame (readers 3 and 2), so its row 5 is doubtful, which does not matter because it ranks last.
+Blindness check: both readers were asked which film was ours and both guessed claude-easy-video-skills (A, a flat vector look), which was wrong. The drawing style did not give the control away here.
+
+**What this is, said plainly (testing.md step 7):** a lead, never a finding. Two readers, one film per arm, six frames each, so motion was never seen. Every outside film was made by one sub-agent in about 25 tool calls, drawing the story itself from the tool's helpers, against a control that came from a factory tuned over weeks; the score measures tool plus driver, not the tool alone. No win, so no second brief was run.
+
+RESULT: keep our factory. 0 of 5 outside films won (a win needed a total at or above our control from both of 2 readers, and a better dog on row a). Three of the five beat our control on keeping the same dog (claude-easy-video-skills, opus-js-animations, animation-studio), none matched its total from both readers, and opus-js-animations came closest (24 and 23 against 25 and 23). A lead from 2 readers and 1 film per arm, not a finding.
 
 ## 8b. Owner note, 2026-12-14
 
