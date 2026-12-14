@@ -4190,6 +4190,21 @@
    "check": null,
    "last_read": "2026-12-14",
    "done_note": "Closed 2026-12-14: Checked 2026-12-14 11:31 UTC with get_trigger: old trig_01EmBtmHvQj6WwZ4SUQLKJEf not found (owner deleted it); new trig_01Di7N5VJyeS8N7phFZ52h3u enabled, 5 past each hour, Haiku, step 4 runs run --commit every time, step 5 adds upagain_reads.jsonl and upagain_filmcodes.json; first run 12:05 UTC."
+  },
+  {
+   "id": "film-dog-continuity-test",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Run the Dog continuity test written in docs/testing.md (Dog continuity test, 2026-12-14): does drawing the climbing and settling dog without the grey tint (spec change only, grey false) make the dog read as the same dog across the 4.60 s and 6.20 s cuts of lifted-nightly? Stills and two blind readers only, no film rendered or posted.",
+   "why": "Owner, 2026-12-14: 'Yes' to the one dog fix. The film skills test found our control scored 3 and 3 on same dog, the one known weakness (docs/film-skills-test-plan-2026-12-14.md section 8, cuts-baseline-lifted-nightly.jpg).",
+   "then": "Write a line starting DOG RESULT: in docs/testing.md under the test, then python due.py done film-dog-continuity-test.",
+   "repeat_days": null,
+   "done": false,
+   "check": "grep -q 'DOG RESULT:' docs/testing.md",
+   "claimed": {
+    "by": "dog-continuity-test",
+    "at": "2026-12-14T17:58:03+00:00"
+   }
   }
  ]
 }
