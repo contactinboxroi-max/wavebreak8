@@ -251,3 +251,15 @@ Candidates 5 (`animation-studio`) and 6 (`video-shotcraft`) were added to sectio
 added. Reason: the first list came from a GitHub search only; the plugin search had found them and they were left out
 without a written reason. Their files have not been seen, so they stay behind the same checkpoint 0 safety read as the others.
 Nothing is installed. The review of section 9 was not repeated for this change.
+
+## 11. Change after checkpoint 0, 2026-12-14 (owner "Yes retry the dropped ones")
+
+Candidates 1 and 6 get a second safety read before checkpoint 1 is written. Scope: download and read in full the source that
+would run in a render (candidate 1: `engine/`, `assets/`, the template and kit, and every script and SKILL.md of the one skill a
+9:16 drawn film would use; candidate 6: `template/src/**`, `workbench/` render path, every `references/*.md` that names a command),
+settle the repo identity from the author's own pages, and say how the browser download could be avoided with the container's
+Chromium. A verdict covers only the files read in full; a trial may use only those files. If the full files still cannot be got,
+the verdict stays "not read, not tested". Candidate 6's Remotion license question stays the owner's before any commercial use.
+The first read's files in `docs/film-skills-test-2026-12-14/safety-1.md` and `safety-6.md` are overwritten by the second, with the
+first verdict kept in a line above.
+
