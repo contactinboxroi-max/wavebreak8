@@ -196,7 +196,8 @@ never post, never write to calendar.json, brand_ab.json or any live system.
 - `upagain_reads.py run`: for each `up-again` row in `product data/brand_posts.json` (posting time is the row's `at`) posted 24 to 30 hours ago with
   no line yet in `product data/upagain_reads.jsonl`, read its insights with `brand_post.call(brand, "GET",
   f"{id}/insights", metric=...)` (copy the metric list from `brand_post.py:1728` to 1731) and append one JSON line:
-  film, id, posted_at, read_at, hours, views, reach, skip_rate, avg_watch, saves, shares, comments. Also read the
+  film, id, at, read_at, hours, late, views, reach, skip_rate, avg_watch (milliseconds, as Meta gives it), saves,
+  shares, comments, fb_plays. Also read the
   Facebook copy's plays the way `meta_post.py:740` to 744 does, when the row has `fb`.
 - `upagain_reads.py --selftest`: a fixture of 3 rows at 23, 25 and 31 hours picks only the 25 hour row, with Meta
   calls stubbed.
