@@ -4069,6 +4069,16 @@
    "repeat_days": null,
    "done": false,
    "check": "python -I -c \"import json;d=json.load(open('product data/brand_posts.json',encoding='utf-8'))['up-again'];r=d if isinstance(d,list) else next(v for v in d.values() if isinstance(v,list));assert any(x.get('kind')=='carousel' and x.get('film')=='slide-wobble-price' for x in r)\""
+  },
+  {
+   "id": "reel-runner-without-claude",
+   "due": "2026-12-18",
+   "goal": "up-again",
+   "what": "Ask the owner again: set up a posting timer that needs no Claude (GitHub scheduled job or Windows task running python reel_schedule.py run --commit), so Claude's weekly usage limit cannot stall posts. The owner added the Meta key as a secret himself; Claude never handles it. Optional alongside: an overdue alarm in inbox.py and due.py for any row in product data/reel_schedule.json due more than 2 hours and not posted.",
+   "why": "Owner 2026-12-14 answered 'Later'. Two stalls (2026-12-04 19:05 to 12-05 18:05 UTC and 2026-12-10 16:05 to 12-12 18:05 UTC) ended on Saturdays at 19:00 UTC, the weekly limit reset already recorded in calendar item posting-usage-limit. Cause is the best supported reading, not read from run logs. Next reset Sat 2026-12-19 19:00 UTC, inside the six-film test week (films at 01:00 UTC 12-15 to 12-20).",
+   "then": "If yes: build the timer and a dry run, owner adds the secret, check one Story posts on time, close with python due.py done reel-runner-without-claude --note.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
