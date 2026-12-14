@@ -499,3 +499,17 @@ link becomes `?src=y<code>` from `product data/upagain_filmcodes.json`, else `?s
     30 hours: the hourly runner is what makes it one.
   - Not yet observed: the new poster's first scheduled run (12:05 UTC). The DOG worker's live path was not driven
     (it sends real messages); its deploy dry run shows the new binding.
+- **2026-12-14 about 11:50 UTC, new chat, CP2 started.** Checks first: the hourly poster
+  `trig_01Di7N5VJyeS8N7phFZ52h3u` has not run yet (the clock read 11:43 UTC; next run 12:05; `get_trigger` shows no
+  last run). To check after 12:05: did `reel_schedule.py run --commit` run, and is a commit on master (reads or film
+  codes files) when something was due.
+  - `reel_bed_days.py` fixed (commit 8e8088cc): `GaussianBlur(float(f))`; `--at 3.0` renders the old dog and the
+    steps. Calendar `up-again-leverage-cp2` added and claimed. T2.1 to T2.3 given to three sub-agents at once.
+  - Brand review of the bed page (marketing:brand-review, against `promise.md`, `product.md`, the live page): no
+    dashes, no medical claim, no testimonial, AI label on the hero. Findings to fix before card (a): (1) promise
+    wording drifts from the owner's one wording ("Your dog uses them within 14 days, or your money back. Keep the
+    steps."): the hero line drops "within 14 days" and "keep the steps"; (2) "Similar steps sell from about $30" rests
+    on search summaries not opened (2026-12-08); open two listings or cut it; (3) "Maker's photo" on the Frenchie
+    photos reads as Liron's own photo: say "Supplier's photo"; (4) over 25 lb: "not the right steps" in one place,
+    "ask us first" in another; (5) a French bulldog can top 25 lb, so check the photo's dog against the limit;
+    (6) the bed measuring text appears three times. Low: "accidents that come with age" twice.

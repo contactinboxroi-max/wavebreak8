@@ -4122,6 +4122,21 @@
    "done_note": "Closed 2026-12-14: check passed (filmcodes selftest: all pass)"
   },
   {
+   "id": "up-again-leverage-cp2",
+   "due": "2026-12-18",
+   "goal": "up-again",
+   "what": "Checkpoint 2 of docs/upagain-leverage-plan-2026-12-14.md, the film factory: scenes.py (scene library lifted from her-back, bed-days, his-chew), spec_film.py (a film from a JSON spec), three specs and their README, then the YouTube link per film code (brand_post.py). Code only; nothing posts, nothing deploys.",
+   "why": "Round 1 needs many films made from one engine. The measured winners are lifted as scenes, not re-invented.",
+   "then": "Lead watches the lifted-nightly film, writes the result in the plan's Progress, then adds calendar items up-again-round-1-read and up-again-inputs-week (CP3, CP4 start 2026-12-24).",
+   "repeat_days": null,
+   "done": false,
+   "check": "python brand/reels/up-again/spec_film.py --selftest && python brand/reels/up-again/spec_film.py brand/reels/up-again/specs/lifted-nightly.json && python brand_post.py --selftest",
+   "claimed": {
+    "by": "leverage-plan CP2 lead",
+    "at": "2026-12-14T11:45:08+00:00"
+   }
+  },
+  {
    "id": "up-again-runner-prompt",
    "due": "2026-12-15",
    "goal": "up-again",
