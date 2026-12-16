@@ -4250,6 +4250,16 @@
    "check": "python -I -c \"import datetime;t=open('experts/brands/up-again/dog-permissions.md',encoding='utf-8').read();assert 'dog-week '+datetime.date.today().isoformat()+':' in t\"",
    "repeat_days": 7,
    "done": false
+  },
+  {
+   "id": "up-again-voice-guide",
+   "due": "2026-12-30",
+   "goal": "up-again",
+   "what": "HELD until the owner restarts Up Again films (owner 2026-12-09: Google Shopping first). Write experts/brands/up-again/voice.md (three voice attributes, each with a sounds like and a does not sound like line, picked from the posts that held viewers best in results.md, not from taste) and experts/brands/up-again/bets.md (the shape of experts/brands/old-man-winter/bets.md, filled from results.md). Also point promise.md and evidence.md at results.md for the post count instead of stating it, and put the real lost shapes under evidence.md 'Shapes lost'.",
+   "why": "Brand review 2026-12-16 (Claude Doc https://claude.ai/artifact/12MuLQBNsA6cQTFpC4Cjjd): the 27 posts speak in three voices (guilty, wry, careful advisor) and the brand has no voice or bets file. Owner \"Skip it for now\", 2026-12-16, after being told it matters less than the promise fixes and films are held.",
+   "then": "At the first film session after the hold lifts, before any new 1-idea.md: write both files, show the owner voice.md in plain words for a yes.",
+   "check": "test -f experts/brands/up-again/voice.md && test -f experts/brands/up-again/bets.md",
+   "repeat_days": null
   }
  ]
 }
