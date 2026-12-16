@@ -4107,6 +4107,149 @@
    "check": "python upagain_reads.py --selftest && python upagain_inputs.py --selftest && python gift_counts.py --up-again --json > /dev/null && grep -q soundfile requirements.txt && ! grep -l 'C:/Users' brand/reels/up-again/*.py",
    "last_read": "2026-12-14",
    "done_note": "Closed 2026-12-14: check passed (19 of 19 checks passed.)"
+  },
+  {
+   "id": "community-plan-24h-foot-of-the-bed",
+   "due": "2026-12-22",
+   "goal": "up-again",
+   "what": "24 hour read of P1 foot-of-the-bed (film, planned post 2026-12-21 14:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h foot-of-the-bed:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-21 14:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-foot-of-the-bed.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h foot-of-the-bed:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-lift-ramp-or-steps",
+   "due": "2026-12-22",
+   "goal": "up-again",
+   "what": "24 hour read of P5 lift-ramp-or-steps (carousel (hand post), planned post 2026-12-21 18:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h lift-ramp-or-steps:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-21 18:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-lift-ramp-or-steps.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h lift-ramp-or-steps:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-welcome-uadc",
+   "due": "2026-12-22",
+   "goal": "up-again",
+   "what": "24 hour read of P9 welcome-uadc (Story, planned post 2026-12-21 21:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h welcome-uadc:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-21 21:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-welcome-uadc.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h welcome-uadc:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-air-mattress-year",
+   "due": "2026-12-23",
+   "goal": "up-again",
+   "what": "24 hour read of P3 air-mattress-year (film, planned post 2026-12-21 23:30 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h air-mattress-year:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-21 23:30 UTC, write that and its real time. Close with python due.py done community-plan-24h-air-mattress-year.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h air-mattress-year:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-any-spot-will-do",
+   "due": "2026-12-23",
+   "goal": "up-again",
+   "what": "24 hour read of P4 any-spot-will-do (film, planned post 2026-12-22 14:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h any-spot-will-do:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-22 14:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-any-spot-will-do.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h any-spot-will-do:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-will-he-use-them",
+   "due": "2026-12-23",
+   "goal": "up-again",
+   "what": "24 hour read of P7 will-he-use-them (carousel (hand post), planned post 2026-12-22 18:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h will-he-use-them:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-22 18:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-will-he-use-them.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h will-he-use-them:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-measure-before-you-pick",
+   "due": "2026-12-23",
+   "goal": "up-again",
+   "what": "24 hour read of P6 measure-before-you-pick (carousel (hand post), planned post 2026-12-22 21:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h measure-before-you-pick:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-22 21:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-measure-before-you-pick.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h measure-before-you-pick:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-new-bed-ignored",
+   "due": "2026-12-24",
+   "goal": "up-again",
+   "what": "24 hour read of P2 new-bed-ignored (film, planned post 2026-12-23 14:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h new-bed-ignored:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-23 14:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-new-bed-ignored.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h new-bed-ignored:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-slide-wobble-price",
+   "due": "2026-12-24",
+   "goal": "up-again",
+   "what": "24 hour read of P8 slide-wobble-price (carousel (hand post), planned post 2026-12-23 18:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h slide-wobble-price:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-23 18:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-slide-wobble-price.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h slide-wobble-price:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-24h-show-us-your-dog",
+   "due": "2026-12-24",
+   "goal": "up-again",
+   "what": "24 hour read of P10 show-us-your-dog (Story, planned post 2026-12-23 21:00 UTC): views, reach, sends, saves, likes, comments (Story: replies) into experts/brands/up-again/results.md on one line starting 'community-plan-24h show-us-your-dog:'. Numbers only, no verdict: the judging read is day 30.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "python brand_post.py status --brand=up-again (Stories and hand-posted carousels: read in the app or Meta if status lacks them; say which). If the piece did not post at 2026-12-23 21:00 UTC, write that and its real time. Close with python due.py done community-plan-24h-show-us-your-dog.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'community-plan-24h show-us-your-dog:' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-plan-day30",
+   "due": "2027-01-20",
+   "goal": "up-again",
+   "what": "Day 30 read of the source-by-stage plan (T5.2): per stage, sends plus saves per 100 reached, the counts, the win line and kill line applied exactly as written in the brief, plus the secondary numbers. Heading 'source-by-stage day 30' in experts/brands/up-again/results.md. Tell the owner in three lines.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16. Date is 30 days after P1 (2026-12-21); if P1 posted on another day, move this to that day plus 30.",
+   "then": "Run the T5.2 list in the plan. Close with python due.py done community-plan-day30, then python due.py done up-again-community-source-plan.",
+   "check": "python -I -c \"t=open('experts/brands/up-again/results.md',encoding='utf-8').read();assert 'source-by-stage day 30' in t\"",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "community-replies-daily",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Community round (community.md 'Reply rules' and 'How answers are read'): read-only python comment_reply.py list upagaindogs 2, answer as community.md says (HELD goes to the owner); with the owner signed in, read Story replies and DMs by hand; write the day's line in experts/brands/up-again/dog-permissions.md starting 'replies YYYY-MM-DD:' with the counts.",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "Never post a test comment. Close with python due.py done community-replies-daily (repeats daily).",
+   "check": "python -I -c \"import datetime;t=open('experts/brands/up-again/dog-permissions.md',encoding='utf-8').read();assert 'replies '+datetime.date.today().isoformat()+':' in t\"",
+   "repeat_days": 1,
+   "done": false
+  },
+  {
+   "id": "community-dog-weekly",
+   "due": "2026-12-27",
+   "goal": "up-again",
+   "what": "Old dog of the week (community.md 'Weekly dog'): only if a submission with a written yes exists, make the Story card (new file name), get the owner's yes on the card, post it with brand_post.py story. Else post nothing. Either way write a line in experts/brands/up-again/dog-permissions.md starting 'dog-week YYYY-MM-DD:' (the dog, or 'none this week').",
+   "why": "Plan docs/instagram-community-source-plan-2026-12-13.md T5.1; brief experts/brands/up-again/briefs/2026-12-14-source-by-stage.md 'Read dates'. Owner chose 'Approve P3 and add the reads', 2026-12-16.",
+   "then": "No stand-in dog, ever. Close with python due.py done community-dog-weekly (repeats weekly).",
+   "check": "python -I -c \"import datetime;t=open('experts/brands/up-again/dog-permissions.md',encoding='utf-8').read();assert 'dog-week '+datetime.date.today().isoformat()+':' in t\"",
+   "repeat_days": 7,
+   "done": false
   }
  ]
 }
