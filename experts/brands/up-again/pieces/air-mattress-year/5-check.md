@@ -25,13 +25,13 @@ The caption has no "Comment DOG": the Up Again captions in product data/reel_sch
 - Stage 1 to 3 gate: `python pieces.py check up-again air-mattress-year` passed them before the cut was made.
 
 ## Seen
-- `brand/reels/up-again/air-mattress-year-sheet.jpg`: the check's sheet, 8 frames (0.3, 1.2, 2.2, 3.0, 3.8, 4.8, 5.8 and 6.6 s), read 2026-12-13: she lies on a teal air mattress under an orange blanket, he lies at the bed's edge with his head down looking at her; her arm comes up and the orange blanket spreads over his back; then the steps and no mattress, he walks up four, steps onto the bed and lies down beside her while she lies back with her hands behind her head. Words in the safe zone, over the first four frames.
+- `brand/reels/up-again/air-mattress-year-sheet.jpg`: the check's sheet, 8 frames (0.3, 1.2, 2.2, 3.0, 3.8, 4.8, 5.8 and 6.6 s), read 2026-12-13: she lies on a teal air mattress under an orange blanket, he lies beside her on the mattress under the empty bed, looking at her (opening changed 2026-12-16 at the owner's choice, sheet re-read); her arm comes up and the orange blanket spreads over his back; then the steps and no mattress, he walks up four, steps onto the bed and lies down beside her while she lies back with her hands behind her head. Words in the safe zone, over the first four frames.
 - End card, stills at 6.9, 8.0 and 8.9 s: the buyer's photo whole, "A buyer's own photo" above, "Bed steps for small old dogs", and "Link in bio" from 8.0 s, inside the safe zone.
 
 ## Guessed
 - The sound: Claude cannot hear it.
 - The motion between the frames of the sheet, and the cut at 4.0 s from the floor to the next night, were not watched as a clip.
-- How a viewer takes the dog on the bed's edge: the film does not show how he got there (the steps stand only in the next night); a viewer may ask. The brief asked for this picture.
+- Opening changed 2026-12-16 (owner chose "Fix P3 opening"): he now lies on the floor beside her, so the empty bed above says why she is down there and the climb is the change.
 - No cold reader has seen this film yet (her-back's cold reads said the dog looks "spry" and the end card goes dead; the same rig carries those weak points).
 
 ## Owner's look

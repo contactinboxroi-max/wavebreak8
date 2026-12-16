@@ -4,8 +4,8 @@ The piece: experts/brands/up-again/pieces/air-mattress-year/ (its idea, chain an
 experts/brands/up-again/briefs/2026-12-14-source-by-stage.md, "P3". Drawn in the shared look (ink.py) with the shared
 dog (dog.py) and motion (anim.py), built on reel_her_back.py.
 
-    A  0.0  night. An air mattress on the floor by the bed; she lies on it; the old dog lies at the bed's edge, his head
-            down, looking at her. "She's slept on the floor / beside him for a year."
+    A  0.0  night. An air mattress on the floor by the bed; she lies on it and the old dog lies beside her on it, under
+            the empty bed, looking at her. "She's slept on the floor / beside him for a year."
     B  2.4  she reaches up from the mattress and draws his small blanket over his back, a hand along him.
     C  4.0  the steps stand by the bed and no mattress; he climbs all four by himself and lies down beside her in bed.
     END 6.8 a buyer's own photo of the same steps, "Bed steps for small old dogs", "Link in bio", 2.2 s.
@@ -98,20 +98,21 @@ def her_a(t):
     low = [mx(x, 0.55) + (0, 0) for x in np.linspace(b, a, 4)]
     out = [("her_torso", dog.smooth(top + low, 4), ink.SWEATER, 1.0, True)]
     blink = dog.blink(t, 1.55)
-    out += ink.her_head(h, 1.0 - 0.95 * blink, 1, 1.0, 0.0, smile, 0.3, 4.0, (-0.25 * gaze, -0.9 * gaze))
+    out += ink.her_head(h, 1.0 - 0.95 * blink, 1, 1.0, 0.0, smile, 0.3, 4.0, (-0.9 * gaze, -0.15 * gaze))
     return out
 
 
-# ---- A and B: he lies at the bed's edge, his head down, looking at her ----
-LY = dog.lying(XC - 10.0, MAT)
+# ---- A and B: he lies beside her on the air mattress, looking at her ----
+XA = 160.0                               # where he lies on the air mattress in A and B
+LY = dog.lying(XA, MT)
 
 
 def act_a(t):
-    """Lying at the bed's near edge, chin down and eyes on her; a slow blink, one tail thump; as she covers him his
+    """Lying beside her on the air mattress, eyes on her; a slow blink, one tail thump; as she covers him his
     eyes grow heavy and his head settles."""
     cosy = key(t, [(T_B, 0.0), (3.6, 1.0, "io")])
-    head = 62.0 + 4 * np.sin(2 * np.pi * t / 2.6) - 10 * cosy
-    p = dog.pose(**{**LY, "head": head, "neck": -26.0},
+    head = 22.0 + 3 * np.sin(2 * np.pi * t / 2.6) - 6 * cosy
+    p = dog.pose(**{**LY, "head": head, "neck": -20.0},
                  lid=0.42 + 0.35 * cosy + 0.55 * dog.blink(t, 1.2), look=dog.P(0.3, 1.0), brow=-0.8,
                  squash=1 + breath(t), tail=26.0 - 24 * dog.blink(t, 2.0) + 0 * t)
     return p
@@ -217,7 +218,7 @@ def shapes(t):
 # ---- the camera: on ones, while the drawing changes on twos ----
 def cam_x(t):
     if t < T_C:
-        return key(t, [(0.0, 372.0), (T_B, 376.0, "io"), (T_C, 360.0, "io")])
+        return key(t, [(0.0, 335.0), (T_B, 338.0, "io"), (T_C, 325.0, "io")])
     return key(t, [(T_C, 70.0), (5.7, 350.0, "io"), (T_END, 430.0)])
 
 

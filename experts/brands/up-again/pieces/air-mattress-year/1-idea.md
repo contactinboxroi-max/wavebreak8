@@ -16,7 +16,7 @@ price. One small old dog (up to 25 lb), one world, no AI footage, 7 to 9 s, word
 - **Joke:** none, by design: this is a tender film, the shape of her-back (effort first, then the dog). The turn is that
   he gets up beside her by himself and she no longer sleeps on the floor.
 - **Hook, first frame, silent:** night; a teal air mattress on the floor by the bed with a woman lying on it, and above
-  her an old dog at the bed's edge with his head down, looking at her. A thumb stops on the odd picture: why is she on the
+  her an old dog lying beside her on it, under the empty bed, looking at her. A thumb stops on the odd picture: why is she on the
   floor and he on the bed. Weak point, said plainly: the first frame holds two figures and no motion yet; the
   words "She's slept on the floor beside him for a year." carry the question.
 - **Payoff on the product:** he climbs the four steps by himself and lies down beside her (product.md lines 28 to 31, "the
