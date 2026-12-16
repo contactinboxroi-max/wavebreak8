@@ -985,7 +985,8 @@ YT = {"old-man-winter": dict(channel="@OldManWinterCo", key="", category="22", l
                        about=("Bed steps for small old dogs (up to 25 lb) who can't jump onto the bed anymore. Four wide foam "
                               "steps, 18 inches to the top, for beds up to about 23 inches. The cover zips off and goes in "
                               "the wash, and the non slip bottom stays put on wood and tile."),
-                       terms="Free US shipping. Your dog uses them within 14 days, or your money back. Keep the steps.",
+                       terms=("Free US shipping. 14 days to try them at home. If your dog is not going up on its own, full refund. "
+                              "Keep the steps."),
                        tags="#shorts #seniordog #dogstairs #olddog")}
 
 
