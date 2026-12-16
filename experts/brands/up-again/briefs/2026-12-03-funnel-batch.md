@@ -78,7 +78,7 @@ film a day, so a day's link taps can be laid next to what posted.
   your dog ... tries to get a running start", 2.2M views on 817 followers) set with the viewer as the one watching.
   Rehook at 3 s: the dog tries and stays down, text "Mom's dog can't get up there." Visual anchor: the pet cam screen
   over her shoulder. The loop closes on a call (changed 2026-12-02, owner "Yes, change both"): she lifts the phone to her
-  ear, shown from behind with no speech or lip movement, and the last card reads "Mom's dog gets steps tomorrow."
+  ear, shown from behind with no speech or lip movement, and the last card reads "Mom's dog is getting steps." (no delivery day: nothing backs one)
 - **Compared:** my first draft, "She found out on the pet cam.", is a story told about a stranger; E1's "You're at work"
   puts the viewer in the chair, and it is what travelled.
 - **Tests:** the grown child acting for a parent's old dog (`../audience.md` Recipient: "My mom's 16 y/o dog cannot
@@ -144,8 +144,7 @@ film a day, so a day's link taps can be laid next to what posted.
   dropped "most dog stairs do not fit under this bed" because no source backs it.
 
 ## Film 5, a Story set, not a Reel: the offer (stage 5, most aware)
-- **Tests:** the offer for owners ready to buy: "Your dog uses them within 14 days, or your money back. Keep the
-  steps." ($69 launch price, two sets $119, from the live page). Variable: cards in Stories, not a film.
+- **Tests:** the offer for owners ready to buy: the page's promise, line 366, "14 days to try them at home. If your dog is not going up on its own, full refund. Keep the steps." ($69 for one set, $119 for two, from the live page). Variable: cards in Stories, not a film.
 - **Shape:** three Story cards (the steps, the promise, the price and the link), which the owner turns into a
   highlight in the app (Stories cannot be put in a highlight from the web, memory: instagram-highlights-app-only).
 - **Weak point, said first:** no buyer reviews or photos of our own yet, so the cards carry only the promise.

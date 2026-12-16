@@ -6,3 +6,6 @@
 ## Guessed
 - That the hop reads as "he can't make it" and not as begging; that the payoff lands though the dog stops on the top
   step beside her instead of lying on the bed (the redo that fixes this hit Gemini's daily video limit).
+
+## Before posting
+- AI-made film: the caption ends with "(AI-made video)" and Meta's AI label is set (`ai_label: true`), as on every posted AI film.

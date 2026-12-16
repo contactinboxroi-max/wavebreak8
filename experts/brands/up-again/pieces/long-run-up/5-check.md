@@ -8,3 +8,6 @@
 
 ## Owner's look
 {the owner's words on the cut, quoted and dated, or: not yet}
+
+## Before posting
+- AI-made film: the caption ends with "(AI-made video)" and Meta's AI label is set (`ai_label: true`), as on every posted AI film.

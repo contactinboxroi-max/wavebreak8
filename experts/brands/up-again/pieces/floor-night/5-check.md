@@ -6,3 +6,6 @@
 - Sound: Gemini's room sound, quiet (about -41 to -49 dB); hear.py heard no words, only a soft "mm".
 ## Guessed
 - That the look up reads as "he wants to be up there", not just "he heard something"; that 10 s holds without music.
+
+## Before posting
+- AI-made film: the caption ends with "(AI-made video)" and Meta's AI label is set (`ai_label: true`), as on every posted AI film.
