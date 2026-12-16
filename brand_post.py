@@ -33,6 +33,7 @@ import time
 import urllib.parse
 import urllib.request
 import zoneinfo
+from unittest import mock
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -998,6 +999,17 @@ def youtube_file(brand, name):
     return f if f.exists() and f.stat().st_size > 10000 else None
 
 
+def youtube_link(brand, name):
+    """The Short's shop link. Up Again's ?src=yt becomes ?src=y<code> with the film's three digit code from
+    filmcodes' codes file; a film without a code keeps ?src=yt."""
+    link = YT[brand]["link"]
+    if brand != "up-again":
+        return link
+    import filmcodes                           # filmcodes imports this module, so it is read here
+    code = next((c["code"] for c in filmcodes._load(filmcodes.CODES) if c["film"] == name), "")
+    return link.replace("?src=yt", "?src=y" + code) if re.fullmatch(r"\d{3}", code) else link
+
+
 def youtube_words(brand, name):
     """(title, description) for a Short: the film's own line + #shorts; the line, the shop link, shipping and refund,
     the film's AI line, four tags."""
@@ -1022,7 +1034,7 @@ def youtube_words(brand, name):
         end = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
         title = cut[:end + 1] if end > 40 else cut.rsplit(" ", 1)[0].rstrip(",:;")
     title = (title + " #shorts").strip()
-    desc = "\n\n".join(x for x in [line, y["about"] + "\nShop: the link on our channel page, " + y["link"],
+    desc = "\n\n".join(x for x in [line, y["about"] + "\nShop: the link on our channel page, " + youtube_link(brand, name),
                                    y["terms"], ai, y["tags"]] if x)
     return title, desc
 
@@ -2056,8 +2068,17 @@ def selftest():
     want("youtube words: Up Again's title opens with buyer words and its own line, its words carry its own link and no "
          "mask word, and its key is not the mask channel's",
          ut == "Dog stairs for older dogs: She's lifted him every night for two years. #shorts"
-         and "https://upagaindogs.com/?src=yt" in ud and not re.search(r"mask|\bski|oldmanwinter", (ut + ud).lower())
+         and re.search(r"https://upagaindogs\.com/\?src=(yt|y\d{3})\b", ud) and not re.search(r"mask|\bski|oldmanwinter", (ut + ud).lower())
          and not set(yt_env("up-again")) & set(yt_env(brand)) and youtube_words("up-again", "no-such-film") == ("", ""))
+    import filmcodes, tempfile
+    with tempfile.TemporaryDirectory() as td:
+        cf = Path(td) / "codes.json"
+        cf.write_text(json.dumps([{"film": "her-back", "id": "1", "code": "042"}]), encoding="utf-8")
+        with mock.patch.object(filmcodes, "CODES", cf):
+            coded, bare = youtube_words("up-again", "her-back")[1], youtube_link("up-again", "other-film")
+    want("youtube link: a film with a code links ?src=y<code>, a film without one keeps ?src=yt",
+         "https://upagaindogs.com/?src=y042" in coded and "?src=yt" not in coded
+         and bare == "https://upagaindogs.com/?src=yt" and youtube_link("old-man-winter", "her-back").endswith("?src=yt"))
     planned = [n for d in PLAN[brand].values() for n in d]
     want("plan: every planned Reel is in the queue, once, never a still or a shelved film; no shelved film is queued",
          len(planned) == len(set(planned)) and all(n in QUEUE[brand] and not is_still(brand, n) for n in planned)

@@ -23,7 +23,7 @@ export const BRANDS = {
     words: [[WORD, "dm"], [/^\W*gifts?\W*$/i, "dm-gift"], [/^\W*real\W*$/i, "dm-real"]],
   },
   upagaindogs: {
-    live: "DM_LIVE_UPAGAIN", key: "done_upagaindogs",
+    live: "DM_LIVE_UPAGAIN", key: "done_upagaindogs", codes: "UPAGAIN_COUNTS",
     text: "Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=dm",
     // DOG only as the whole comment: on a dog account "my dog loves this" must not be taken for the word.
     words: [[/^\W*dogs?\W*$/i, "dm"]],
@@ -31,6 +31,17 @@ export const BRANDS = {
 };
 export const srcOf = (text, account = ACCOUNT) => (BRANDS[account].words.find(([w]) => w.test(text || "")) || [])[1] || null;
 export const textFor = (src, account = ACCOUNT) => BRANDS[account].text.replace("?src=dm", "?src=" + (src || "dm"));
+// The link tag for a comment: "d" plus the commented film's three digit code, read from the brand's code store (KV
+// key "code|<media id>"). With no store, no media id, no code, a code that is not three digits, or a failed read, the
+// tag is the word's own, so a store problem never stops a reply. Messages have no film and always use the word's tag.
+export async function commentSrc(c, account, codes) {
+  const src = srcOf(c.text, account);
+  try {
+    if (!codes || !c.media) return src;
+    const code = await codes.get("code|" + c.media);
+    return /^[0-9]{3}$/.test(code || "") ? "d" + code : src;
+  } catch { return src; }
+}
 const HOLD = /\b(order(ed|s)?|refund(s|ed)?|return(s|ed|ing)?|money back|charge(d|back)?|paypal|paid|payment|track(ing)?|where('?s| is) my|never (came|arrived|received|got|showed)|still waiting|not received|scam(s|mer|mers)?|fraud|fake|rip.?off|stole|stolen|thie(f|ves)|broken|damaged|defective|wrong (item|size|one)|cancel(led|ed)?|complain(t|ts|ing)?|report(ed|ing)?|lawyer|attorney|sue|lawsuit|bbb|dispute)\b/i;
 const DAY_CAP = 50, WEEK = 7 * 86400e3, TRIES = 5;
 
@@ -99,14 +110,15 @@ async function runOne(env, acc, account, now) {
   const b = BRANDS[account];
   const page = (acc.data || []).find((a) => (a.instagram_business_account || {}).username === account);
   if (!page) throw new Error("the key does not reach the Page of " + account);
-  const media = await get(page.instagram_business_account.id + "/media?limit=30&fields=comments.limit(50){id,text,username,timestamp}", page.access_token);
-  const comments = (media.data || []).flatMap((m) => (m.comments || {}).data || []);
+  const media = await get(page.instagram_business_account.id + "/media?limit=30&fields=id,comments.limit(50){id,text,username,timestamp}", page.access_token);
+  const comments = (media.data || []).flatMap((m) => ((m.comments || {}).data || []).map((c) => ({ ...c, media: m.id })));
   const done = JSON.parse((await env.DM.get(b.key)) || "{}");
   let changed = false;
   for (const c of due(comments, done, now, account)) {
+    const text = textFor(await commentSrc(c, account, b.codes && env[b.codes]), account);
     const r = await fetch(GRAPH + page.id + "/messages?access_token=" + encodeURIComponent(page.access_token), {
       method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text: textFor(srcOf(c.text, account), account) } }),
+      body: JSON.stringify({ recipient: { comment_id: c.id }, message: { text } }),
     });
     const body = await r.json().catch(() => ({}));
     const at = new Date(now).toISOString();

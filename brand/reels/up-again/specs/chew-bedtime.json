@@ -1,0 +1,30 @@
+{
+ "film": "chew-bedtime",
+ "piece": "chew-bedtime",
+ "seconds": 9.0,
+ "beats": [
+  {
+   "scene": "waits-by-bed",
+   "from": 0.0,
+   "to": 4.43,
+   "words": [
+    "He can't jump anymore."
+   ],
+   "params": {}
+  },
+  {
+   "scene": "toy-bedtime",
+   "from": 4.43,
+   "to": 9.0,
+   "words": [
+    "He still brings the toy to bed."
+   ],
+   "params": {}
+  }
+ ],
+ "end_card": true,
+ "sound": {
+  "ticks": true,
+  "bell_at": 9.7
+ }
+}

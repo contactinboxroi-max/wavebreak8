@@ -1,0 +1,40 @@
+{
+  "film": "lifted-nightly-plain",
+  "piece": "lifted-nightly",
+  "seconds": 7.4,
+  "beats": [
+    {
+      "scene": "owner-lifts",
+      "from": 0.0,
+      "to": 4.6,
+      "words": [
+        "She's lifted him",
+        "every night for two years."
+      ],
+      "params": {}
+    },
+    {
+      "scene": "climbs-steps",
+      "from": 4.6,
+      "to": 6.2,
+      "words": [],
+      "params": {
+        "grey": false
+      }
+    },
+    {
+      "scene": "settles-on-bed",
+      "from": 6.2,
+      "to": 7.4,
+      "words": [],
+      "params": {
+        "grey": false
+      }
+    }
+  ],
+  "end_card": true,
+  "sound": {
+    "ticks": true,
+    "bell_at": 8.1
+  }
+}

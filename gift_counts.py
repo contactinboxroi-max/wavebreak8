@@ -31,7 +31,7 @@ def counts(since="", namespace=NAMESPACE):
         if not r.get("success"):
             raise SystemExit(f"Cloudflare refused the read: {r.get('errors')}")
         for k in r["result"]:
-            if k["name"][:4].isdigit() and k["name"][:10] >= since:     # day keys only (a Threads code may sit here an hour)
+            if k["name"][:4].isdigit() and k["name"][:10] >= since:     # day keys only: leaves out a Threads code and film codes (code|<media id>)
                 out[k["name"]] = int(requests.get(base + "/values/" + k["name"], headers=h, timeout=30).text or 0)
         cursor = r.get("result_info", {}).get("cursor")
         if not cursor:

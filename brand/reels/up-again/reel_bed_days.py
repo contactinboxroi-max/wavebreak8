@@ -955,7 +955,7 @@ def tint(im, cam, t, greys, skull):
     for q, s, f, c in zs:
         a = Image.new("L", (x1 - x0, y1 - y0), 0)
         ImageDraw.Draw(a).polygon([tuple(p) for p in q - (x0, y0)], fill=255)
-        a = np.asarray(a.filter(ImageFilter.GaussianBlur(f)), np.float32) / 255 * s
+        a = np.asarray(a.filter(ImageFilter.GaussianBlur(float(f))), np.float32) / 255 * s
         shift = shift * (1 - a[..., None]) + a[..., None] * (c - COAT_SEEN)
         m = 1 - (1 - m) * (1 - a)
     a = Image.new("L", (x1 - x0, y1 - y0), 0)

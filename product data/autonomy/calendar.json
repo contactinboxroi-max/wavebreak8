@@ -4107,6 +4107,102 @@
    "check": "python upagain_reads.py --selftest && python upagain_inputs.py --selftest && python gift_counts.py --up-again --json > /dev/null && grep -q soundfile requirements.txt && ! grep -l 'C:/Users' brand/reels/up-again/*.py",
    "last_read": "2026-12-14",
    "done_note": "Closed 2026-12-14: check passed (19 of 19 checks passed.)"
+  },
+  {
+   "id": "up-again-leverage-cp1",
+   "due": "2026-12-16",
+   "goal": "up-again",
+   "what": "Checkpoint 1 of docs/upagain-leverage-plan-2026-12-14.md, code only: one link tag per film (count.js, the DOG worker, filmcodes.py), the checkout watch (approve, cancel, error totals), the dog stairs for bed page. Nothing deploys here: the three deploy cards wait for the owner's yes, not before 2026-12-30.",
+   "why": "Without a tag per film and the checkout outcomes, no film or checkout test can be read down to money.",
+   "then": "Commit, write the result in the plan's Progress, then start CP2 (the film factory). Before any CP1 deploy, amend brand_ab.json tests dog-comment-2026-12, up-again-page-trust-2026-12 and up-again-search-answers-2026-12 (plan CP1).",
+   "repeat_days": null,
+   "done": true,
+   "check": "node cloudflare/upagain/tests/count.test.mjs && node cloudflare/upagain/tests/pay.test.mjs && node cloudflare/upagain/tests/page-outcomes.test.mjs && node cloudflare/upagain/tests/search-page.test.mjs && node --test cloudflare/dm-worker/worker.test.mjs && python filmcodes.py --selftest",
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed (filmcodes selftest: all pass)"
+  },
+  {
+   "id": "up-again-leverage-cp2",
+   "due": "2026-12-18",
+   "goal": "up-again",
+   "what": "Checkpoint 2 of docs/upagain-leverage-plan-2026-12-14.md, the film factory: scenes.py (scene library lifted from her-back, bed-days, his-chew), spec_film.py (a film from a JSON spec), three specs and their README, then the YouTube link per film code (brand_post.py). Code only; nothing posts, nothing deploys.",
+   "why": "Round 1 needs many films made from one engine. The measured winners are lifted as scenes, not re-invented.",
+   "then": "Lead watches the lifted-nightly film, writes the result in the plan's Progress, then adds calendar items up-again-round-1-read and up-again-inputs-week (CP3, CP4 start 2026-12-24).",
+   "repeat_days": null,
+   "done": true,
+   "check": "python brand/reels/up-again/spec_film.py --selftest && python brand/reels/up-again/spec_film.py brand/reels/up-again/specs/lifted-nightly.json && python brand_post.py --selftest",
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed (brand_post selftest: all pass)"
+  },
+  {
+   "id": "film-skills-test",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Run docs/film-skills-test-plan-2026-12-14.md: safety read of six candidate film skills from full files, the test written in docs/testing.md before any data, an offline trial per surviving candidate in a throwaway folder, two blind readers, and one owner card: keep our factory or take one named idea. Plan only until then; nothing installed or posted.",
+   "why": "Owner, 2026-12-14: 'Yes goal' (find out whether an outside film skill beats our factory, at no cost and without risk). A better engine is a smaller lever than a better story (leverage plan lines 14 to 21), so the plan has a stop line.",
+   "then": "Write a line starting RESULT: in the plan, then python due.py done film-skills-test.",
+   "repeat_days": null,
+   "done": true,
+   "check": "grep -q '^RESULT:' docs/film-skills-test-plan-2026-12-14.md",
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed"
+  },
+  {
+   "id": "poster-first-post-check",
+   "due": "2026-12-14",
+   "goal": "up-again",
+   "what": "After the hourly poster's first real post (story-never-use-them, 16:00 UTC, 2026-12-14), check that its run committed the record to master: a master commit after 16:00 UTC touching product data/brand_stories.json.",
+   "why": "Owner, 2026-12-14: 'Yes' to checking it. The first run at 12:05 UTC had nothing due, so the commit step is still unverified.",
+   "then": "Tell the owner in one plain line: posted and recorded, or what failed.",
+   "repeat_days": null,
+   "done": false,
+   "check": "git fetch -q origin master && test -n \"$(git log origin/master --since=2026-12-14T16:00:00Z --format=%h -- 'product data/brand_stories.json')\""
+  },
+  {
+   "id": "up-again-round-1-read",
+   "due": "2026-12-25",
+   "goal": "up-again",
+   "what": "CP3 of docs/upagain-leverage-plan-2026-12-14.md: register round 1 in brand_ab.json before the first post, schedule the batch (python reel_schedule.py list shows it), and confirm the 24 to 30 hour reads land in product data/upagain_reads.jsonl. Round 1 goes live from 2026-12-24, after deploy card (a).",
+   "why": "No film arm can be read, or doubled, without its reads. Round 1 is the first test made from the film factory.",
+   "then": "Write the result in the plan's Progress. Then the Monday inputs-week item takes over.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "up-again-inputs-week",
+   "due": "2027-01-04",
+   "goal": "up-again",
+   "what": "CP4 of docs/upagain-leverage-plan-2026-12-14.md: every Monday run python upagain_inputs.py, rank the inputs by yield at the shared step (plan section 1a), write the verdict in decisions with the date, and double the top input's volume the next week. Over 60 owner minutes a week or any dollar needs the owner's yes.",
+   "why": "The owner asked for the inputs most likely to make all others irrelevant, tested fast, then doubled.",
+   "then": "Close each week with python due.py done up-again-inputs-week --note saying the verdict and what doubles.",
+   "repeat_days": 7,
+   "done": false
+  },
+  {
+   "id": "up-again-runner-prompt",
+   "due": "2026-12-15",
+   "goal": "up-again",
+   "what": "Owner said make the new poster and delete the old (2026-12-14). New routine trig_01Di7N5VJyeS8N7phFZ52h3u made (new instructions, 5 past each hour, Haiku) and left OFF, because agents may neither edit nor delete the old trig_01EmBtmHvQj6WwZ4SUQLKJEf and two posters at one minute can post a film twice. Owner: delete the old one at claude.ai/code/routines, then turn the new one on (or tell Claude, who can turn it on). Lead then checks with get_trigger: old gone, new enabled.",
+   "why": "Owner 'Yes you may' 2026-12-14. Without it the poster stops when nothing is due and film reads at 24 hours are lost or taken late.",
+   "then": "Close with --note naming what get_trigger showed.",
+   "repeat_days": null,
+   "done": true,
+   "check": null,
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: Checked 2026-12-14 11:31 UTC with get_trigger: old trig_01EmBtmHvQj6WwZ4SUQLKJEf not found (owner deleted it); new trig_01Di7N5VJyeS8N7phFZ52h3u enabled, 5 past each hour, Haiku, step 4 runs run --commit every time, step 5 adds upagain_reads.jsonl and upagain_filmcodes.json; first run 12:05 UTC."
+  },
+  {
+   "id": "film-dog-continuity-test",
+   "due": "2026-12-21",
+   "goal": "up-again",
+   "what": "Run the Dog continuity test written in docs/testing.md (Dog continuity test, 2026-12-14): does drawing the climbing and settling dog without the grey tint (spec change only, grey false) make the dog read as the same dog across the 4.60 s and 6.20 s cuts of lifted-nightly? Stills and two blind readers only, no film rendered or posted.",
+   "why": "Owner, 2026-12-14: 'Yes' to the one dog fix. The film skills test found our control scored 3 and 3 on same dog, the one known weakness (docs/film-skills-test-plan-2026-12-14.md section 8, cuts-baseline-lifted-nightly.jpg).",
+   "then": "Write a line starting DOG RESULT: in docs/testing.md under the test, then python due.py done film-dog-continuity-test.",
+   "repeat_days": null,
+   "done": true,
+   "check": "grep -q 'DOG RESULT:' docs/testing.md",
+   "last_read": "2026-12-14",
+   "done_note": "Closed 2026-12-14: check passed"
   }
  ]
 }

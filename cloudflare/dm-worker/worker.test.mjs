@@ -56,3 +56,40 @@ test("each account has its own switch and record", async () => {
   assert.notEqual(BRANDS.oldmanwinterco.key, BRANDS.upagaindogs.key);
   assert.equal(BRANDS.upagaindogs.live, "DM_LIVE_UPAGAIN");
 });
+// One Up Again run with Meta stubbed: DOG comments on films M1 (c1) and M2 (c2) and one DOG message (from u-amy).
+// Returns the text sent to each recipient. `codes` is the stub code store, or null for no binding.
+async function sentTexts(codes) {
+  const { run } = await import("./worker.js");
+  const sent = {}, realFetch = globalThis.fetch;
+  const ok = (body) => ({ ok: true, status: 200, json: async () => body });
+  globalThis.fetch = async (url, opts = {}) => {
+    const u = String(url);
+    if (u.includes("me/accounts")) return ok({ data: [{ id: "P1", access_token: "pt", instagram_business_account: { id: "IG1", username: "upagaindogs" } }] });
+    if (u.includes("IG1/media")) return ok({ data: [{ id: "M1", comments: { data: [c("c1", "DOG")] } }, { id: "M2", comments: { data: [c("c2", "dog")] } }] });
+    if (u.includes("P1/conversations")) return ok({ data: [conv(msg("m1", "DOG"))] });
+    if (u.includes("P1/messages")) { const b = JSON.parse(opts.body); sent[b.recipient.comment_id || b.recipient.id] = b.message.text; return ok({ message_id: "x" }); }
+    if (u.includes("/replies")) return ok({ id: "r" });
+    throw new Error("unexpected fetch " + u);
+  };
+  try {
+    const env = { DM_LIVE: "0", DM_LIVE_UPAGAIN: "1", META_DM_TOKEN: "t", DM: { get: async () => null, put: async () => {} }, ...(codes ? { UPAGAIN_COUNTS: codes } : {}) };
+    assert.equal(await run(env, now), "changed");
+  } finally { globalThis.fetch = realFetch; }
+  return sent;
+}
+const kv = (rows) => ({ get: async (k) => (k in rows ? rows[k] : null) });
+const tag = (text) => text.match(/\?src=(.*)$/)[1];
+test("DOG on a film with a code gets d plus the code; a film without one and a message get dm", async () => {
+  const sent = await sentTexts(kv({ "code|M1": "012", "code|m1": "345" }));
+  assert.equal(sent.c1, "Up Again here. The steps: https://upagaindogs.com/dog-stairs-for-older-dogs?src=d012");
+  assert.equal(tag(sent.c2), "dm");
+  assert.equal(tag(sent["u-amy"]), "dm");
+});
+test("a store that fails, no store, or a code that is not three digits gives dm, and the reply still goes", async () => {
+  const stores = [{ get: async () => { throw new Error("kv down"); } }, { get() { throw new Error("kv down"); } }, null,
+    kv({ "code|M1": "12" }), kv({ "code|M1": "abc" }), kv({ "code|M1": "0123" })];
+  for (const s of stores) {
+    const sent = await sentTexts(s);
+    assert.deepEqual([tag(sent.c1), tag(sent.c2), tag(sent["u-amy"])], ["dm", "dm", "dm"]);
+  }
+});
