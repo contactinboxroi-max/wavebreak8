@@ -7008,7 +7008,7 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
   with the fixes for the owner to review. Not live: publishing needs the owner's yes.
 - **In the draft:** borrowed ratings, quotes and other stores' buyer photos removed (reverses the owner's 2026-12-06 and
   2026-12-08 choices to keep them, on the third refusal); the made-with-AI photo removed from the gallery, the share
-  image and the product data; top bar now "Run from Israel · Ships free from a US warehouse · 3 to 8 days"; new About
+  image and the product data; top bar "Free US shipping · Ships from a US warehouse · 3 to 8 days" and "from Israel" in the Who we are box by the buy button (owner chose this over the top bar, 2026-12-17); new About
   and Contact pages, linked from the footer and listed in sitemap.xml.
 - **Left for the owner in Merchant Center:** the return label cost to match "nothing to send back", the customer
   service email to hello@upagaindogs.com, and the site address move to upagaindogs.com.
