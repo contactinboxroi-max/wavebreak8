@@ -16,7 +16,7 @@
      /dog-stairs-for-older-dogs (this file's name is the address; public/_redirects sends / here), the title and the
      heading start with the search words, and a canonical tag, sharing tags and a product data block were added. The
      block's price must equal pay.js's one-set price: tests/pay.test.mjs fails the deploy otherwise. No rating goes in
-     the block: the 994 ratings are another store's, not ours.
+     the block until our own buyers' reviews exist.
      2026-12-07 (the domain job, docs/owner-decisions.md): the page's one address is now upagaindogs.com. The canonical,
      the sharing tags, the product data, sitemap.xml and robots.txt name it; every word on the page is unchanged.
      2026-12-08 DRAFT, waiting for the owner's yes (cloudflare/upagain/drafts/2026-12-08-funnel/README.md): the funnel
@@ -37,10 +37,10 @@
 <meta property="og:url" content="https://upagaindogs.com/dog-stairs-for-older-dogs">
 <meta property="og:title" content="Dog Stairs for Older Dogs: Soft Foam Bed Steps | Up Again">
 <meta property="og:description" content="Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches. Free US shipping.">
-<meta property="og:image" content="https://upagaindogs.com/img/hero-bedtime.jpg">
-<meta property="og:image:width" content="904">
-<meta property="og:image:height" content="1128">
-<meta property="og:image:alt" content="An old grey-muzzled terrier climbing grey four step foam stairs onto a bed">
+<meta property="og:image" content="https://upagaindogs.com/img/steps-grey.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The grey four step foam dog stairs">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json" id="product-data">
 {
@@ -50,8 +50,8 @@
   "description": "Soft foam steps for an older dog who can no longer jump onto your bed. Four wide steps, 18 inches to the top, for beds up to 23 inches, for small dogs up to 25 lb.",
   "image": [
     "https://upagaindogs.com/img/steps-grey.webp",
-    "https://upagaindogs.com/img/hero-bedtime.jpg",
-    "https://upagaindogs.com/img/buyer-bed-dogs.jpg"
+    "https://upagaindogs.com/img/maker-bed-grey.webp",
+    "https://upagaindogs.com/img/maker-beige-dog.webp"
   ],
   "brand": { "@type": "Brand", "name": "Up Again" },
   "offers": {
@@ -310,7 +310,7 @@
 <body>
 
 <!-- funnel test: "Money-back promise" moved from this bar to the line under the headline, so the first screen says it once -->
-<p class="shipbar">Free US shipping &middot; Ships from the USA &middot; 3 to 8 days</p>
+<p class="shipbar">Run from Israel &middot; Ships free from a US warehouse &middot; 3 to 8 days</p>
 <a class="mast" href="#"><img class="mastlogo" src="/img/up-again-lockup.svg" alt="Up Again" width="190" height="52"><small>For dogs who have been with you a long time</small></a>
 
 <main>
@@ -319,15 +319,7 @@
 <div class="galwrap">
 <button class="nav prev" type="button" aria-label="Previous photo" disabled>&#8249;</button>
 <div class="gal" aria-label="Photos" tabindex="0">
-  <!-- Hero: a staged campaign photo made 2026-12-01 in the owner's Gemini from Petfairs' own photo of the grey unit
-       (four steps, tag), checked frame by frame for steps, paws and hands. Not a buyer's photo, so no buyer label.
-       funnel test: now labelled as made with AI, as the films are on Instagram (all 6 film shoppers took it for a
-       stock or AI picture; test-buyers.md), and served as a 74 KB WebP (was a 151 KB JPEG). -->
-  <figure><img class="hero" src="img/hero-bedtime.webp" srcset="img/hero-bedtime-600.webp 600w, img/hero-bedtime.webp 904w" sizes="(min-width: 900px) 500px, 88vw" width="904" height="1128" fetchpriority="high" alt="An old grey-muzzled terrier climbing the grey four step foam stairs onto the bed at night, its owner smiling from the bed"><figcaption>Made with AI from the maker&rsquo;s photo</figcaption></figure>
-  <!-- funnel test: "A buyer's own photo" read as our own buyer; it is an owner of the same steps who bought them from
-       another store, so the caption no longer says "buyer" (decision 1: the photo stays) -->
-  <figure><img loading="lazy" src="img/buyer-bed-dogs.jpg" alt="A real home photo of these same steps, taken by an owner who bought them from another store: grey four step foam dog stairs against a bed, two small dogs lying on the bed"><figcaption>A real home photo of these steps</figcaption></figure>
-  <figure><img class="whole" loading="lazy" src="img/maker-bed-grey.webp" width="1000" height="1000" alt="A French bulldog walking down the grey four step foam stairs from a bed"><figcaption>Maker&rsquo;s photo</figcaption></figure>
+  <figure><img class="whole" src="img/maker-bed-grey.webp" width="1000" height="1000" fetchpriority="high" alt="A French bulldog walking down the grey four step foam stairs from a bed"><figcaption>Maker&rsquo;s photo</figcaption></figure>
   <figure><img class="whole" loading="lazy" src="img/maker-beige-dog.webp" width="1000" height="1000" alt="A French bulldog standing on the beige four step foam stairs"><figcaption>Maker&rsquo;s photo</figcaption></figure>
 </div>
 <button class="nav next" type="button" aria-label="Next photo">&#8250;</button>
@@ -340,12 +332,6 @@
     <!-- funnel test: the price and the promise in one line on the first screen (the reel's parts 1 and 6) -->
     <p class="quick"><b>$69</b> &middot; Your dog uses them, or your money back.</p>
     <p class="lede">Soft foam steps for the dog who has started waiting by the bed for you to lift it up.</p>
-    <!-- funnel test, decision 1 (owner 2026-12-08: keep the reviews, take the other store's name and its brand name off,
-         then option A): the stars stay, with where they come from said in the same line instead of a box that named
-         the store. The struck $89, "$20 OFF" and "first 50 families" came off (decision 2). The shoppers' reasons:
-         docs/upagain-funnel-stress-test-2026-12-08.md. The fit limits now say plainly who these are not for. -->
-    <!-- 2026-12-12, Google Shopping fix (refused for Misrepresentation 2026-12-11): no borrowed star score beside the price; the reviews stay below, each with its source named (docs/upagain-redo-cloud-tasks-2026-12-12.md) -->
-    <p class="meta"><a href="#reviews">What Amazon buyers wrote about steps built like these</a></p>
     <p class="spec">4 steps &middot; 18 in to the top &middot; for beds up to about 23 in &middot; for small dogs up to 25 lb. <b>Taller bed or bigger dog?</b> Then these are not the right steps; a taller set or a ramp is. <a href="#ramp">Back or joint trouble? Read this first.</a></p>
     <!-- funnel test: real dates instead of a range (the script below fills them in; this line shows without it). The
          Christmas line was taken off on 2026-12-12 (owner: "remove the christmas line") -->
@@ -377,7 +363,6 @@
          Checkout ships to the address chosen in PayPal (functions/pay.js reads it); policies.html: ask by email with the
          order number. -->
     <p class="fine gift"><b>Sending them to someone?</b> At checkout, choose a different shipping address. You or they can claim the promise with the order number.</p>
-    <p class="said bybuy"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>A buyer of these same steps, from another store</small></p>
 
     <ul class="assure">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Ships free from a US warehouse.</b> Arrives in 3 to 8 days. We email you the tracking number.</span></li>
@@ -458,14 +443,8 @@
   </section>
 
   <section>
-    <!-- funnel test, decision 1 (owner 2026-12-08: keep the reviews, take the names off, option A): the live page's
-         ratings, photo and quotes, unchanged, each said to come from another store; and the plain line that none are
-         ours yet (docs/upagain-orders.md step 5: the day 10 email, every review shown as written with the buyer's OK) -->
-    <h2 id="reviews">What owners of older dogs wrote</h2>
-    <div class="score"><span class="big">4.6</span><p><span class="st part" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>994 ratings on Amazon, for a 4 step foam stair sold there under another brand.</b><small class="src">We matched it to ours by how it is built (read 1 December 2026). Up Again is new, so none of these are from our own buyers yet.</small></p></div>
-    <div class="said withpic"><figure><img loading="lazy" src="img/buyer-chihuahua.jpg" width="904" height="1200" alt="This buyer's own photo: a small white Chihuahua standing on grey foam dog steps"><figcaption>This buyer&rsquo;s own photo</figcaption></figure><div><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Perfect for my little guys who struggle to get up on my bed.&rdquo;<small>Amazon buyer, 5 stars</small></div></div>
-    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;Nice steps for my aging Pug Mix. She took to them very quickly and they are stable and sturdy.&rdquo;<small>Amazon buyer, 5 stars</small></p>
-    <p class="said"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>&ldquo;These stairs Make our pup&rsquo;s senior years easier!&rdquo;<small>Amazon buyer, 5 stars</small></p>
+    <h2 id="reviews">Reviews</h2>
+    <p>Up Again is new, so there are no reviews from our own buyers yet.</p>
     <p class="fine">We ask every buyer how it went, about 10 days after delivery, and will show the answers here as they were written, good or bad, with each buyer&rsquo;s OK.</p>
   </section>
 
@@ -499,7 +478,7 @@
 </div>
 </main>
 
-<footer id="contact">Up Again, a trading name of Wavebreak8 &middot; Hadudaim 26, Yokneam Hatzafon 2062625, Israel<br>Phone <a href="tel:+972584016667">+972 58 401 6667</a> &middot; Email <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a><br><a href="policies.html">Shipping, refunds and privacy</a></footer>
+<footer id="contact">Up Again, a trading name of Wavebreak8 &middot; Hadudaim 26, Yokneam Hatzafon 2062625, Israel<br>Phone <a href="tel:+972584016667">+972 58 401 6667</a> &middot; Email <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a><br><a href="about">About us</a> &middot; <a href="contact">Contact</a> &middot; <a href="policies.html">Shipping, refunds and privacy</a></footer>
 
 <!-- funnel test: the bar starts hidden and shows only once the headline has scrolled away (it covered the headline on the
      first screen of every phone and computer we tried) -->
@@ -666,25 +645,15 @@ SOURCES FOR EVERY FACT ON THIS PAGE
   sets are; nothing added or changed in the unit. maker-*.webp swapped for Petfairs' 1000 px originals the same day.
 - Two sets "SAVE $19 vs two singles": two single sets at today's $69 each ($138), against $119 for two (owner, 2026-12-01).
 - "$20 OFF" and "SAVE $20": $89 minus $69, the launch price and the price after the first 50 (owner, 2026-12-01).
-- Photos: one buyer's own review photo of the 4 step unit at another store (the listing and photo are named in
-  docs/older-dog-offer-2026-12-01.md; kept: four steps countable; the owner's yes and accepted risk,
-  docs/owner-decisions.md 2026-12-01). Removed 2026-12-01: one showing 5 steps, three where four steps cannot be
-  counted. maker-*.webp: Petfairs' own photos on item UUWWU0200502, read 2026-12-01.
-- The Chihuahua photo (buyer-chihuahua.jpg): posted at that store with the review quoted beside it ("Perfect for my
-  little guys...", docs/older-dog-offer-2026-12-01.md). Four steps cannot be counted in it, so it may be another
-  version of the listing; shown on the owner's "Yes, add it" (2026-12-03).
-- Rating 4.6 from 994 and the three quotes: that store's listing of the same steps, read 2026-12-01
-  (research/findings/2026-12-01-q-0170.md and the photo search); the quotes are verbatim from its 5 star reviews.
-  Shown as "from another store" (owner, 2026-12-08, option A).
+- Photos: the maker's own photos only (maker-*.webp, steps-*.webp, Petfairs item UUWWU0200502). No made-with-AI photo,
+  no photo, rating or quote from another store's buyers (Google Shopping fix, docs/owner-decisions.md 2026-12-17).
 - The Christmas order-by line (cut-off December 14): shown 2026-12-08 to 2026-12-12 (3 to 8 days delivery plus a day for ordering by hand, to arrive by December 23); taken off 2026-12-12 (owner).
 - Not on this page on purpose: any health claim. The maker's size picture (img/maker-sizes.webp), taken out of the
   gallery 2026-12-04 (owner "1, 2"): it is labelled 4-Step but draws five standing levels, while every photo of the
   unit shows four. Its numbers stay in the fit table, from Petfairs' size guide and description.
 
 FUNNEL TEST DRAFT, 2026-12-08 (waits for the owner's yes; docs/upagain-funnel-stress-test-2026-12-08.md)
-- Decision 1 (owner, 2026-12-08: keep the reviews and take the two names off, then option A): the rating,
-  the quotes and both photos stay; where they come from is said beside them ("from another store"); the store's name
-  and the seller's brand name are no longer on the page or in this file. Decision 2: the struck $89, "$20 OFF",
+- Decision 2: the struck $89, "$20 OFF",
   "SAVE $20" and "first 50 families, then $89" came off. The price test (product data/brand_ab.json,
   up-again-price-89-2026-12) still moves one set to $89 at paid order 51.
 - Footprint about 28 x 16 in: Petfairs' size guide (q-0169), the unit we ship. The old range, which mixed in the other

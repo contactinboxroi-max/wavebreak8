@@ -7002,3 +7002,13 @@ gets a copy of each Up Again Instagram Reel, and the schedule puts up 4 a day, s
 - 2026-12-13: Up Again community file approved as written; one yes covers all 14 Story question cards; dog photos and yes words kept 12 months after last use; owner chose to change the reply tool's word list for Up Again (change shown and approved before it is made). `experts/brands/up-again/community.md`.
 - 2026-12-13, owner "Exempt them" (asked: should stage 1 films P1 foot-of-the-bed and P2 new-bed-ignored skip the auto-added "Comment DOG and we will message you the link." line, which `reel_schedule.ig_caption` adds to every Up Again Instagram caption while the DOG reply is on). Done: `reel_schedule.py add ... --no-dog-ask` keeps the Instagram caption as written; use it for those two films only. Other films are unchanged.
 - 2026-12-13, owner, on the redone carousels P5 to P8: "do we really need more than 1 disclaimer? Remove all but 1 disclaimer". Done: each carousel carries one "ask your vet" line (on its keep-this card), none on other cards or in the caption, so no other card or caption uses a health word. This replaces the brief's rule that every card naming a ramp carries the VET-C line (`briefs/2026-12-14-source-by-stage.md` line 123, `sources.md` line 66). Source lines stay.
+
+## 2026-12-17: Google Shopping fix after the third Misrepresentation refusal (owner: "yes" to a draft)
+- **Asked:** after the fix list (project file up-again/merchant-center-fix-list-2026-12-17.md), make a draft of the page
+  with the fixes for the owner to review. Not live: publishing needs the owner's yes.
+- **In the draft:** borrowed ratings, quotes and other stores' buyer photos removed (reverses the owner's 2026-12-06 and
+  2026-12-08 choices to keep them, on the third refusal); the made-with-AI photo removed from the gallery, the share
+  image and the product data; top bar now "Run from Israel · Ships free from a US warehouse · 3 to 8 days"; new About
+  and Contact pages, linked from the footer and listed in sitemap.xml.
+- **Left for the owner in Merchant Center:** the return label cost to match "nothing to send back", the customer
+  service email to hello@upagaindogs.com, and the site address move to upagaindogs.com.
