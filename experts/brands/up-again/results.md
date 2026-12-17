@@ -93,3 +93,4 @@ Method: `../../04_platforms/METHOD.md`.
   is_ai_generated false from Meta, so no wrong AI label. Their skip rates, 48.6% and 51.5%, are worse than every
   dog film posted since 2026-12-04 (28.6% to 36.6%).
 - who-film takes-her-pillow-owner: reach 1086, views 1405, skip 31.5%, shares 3, saved 0, DOG comments 0, read 2026-12-16T02:06 UTC (25 hours, hourly runner's stored read in product data/upagain_reads.jsonl; Facebook plays 762, average watch 7.0 s)
+- who-film first-night-up-child: reach 1259, views 1678, skip 28.8%, shares 0, saved 1, DOG comments 0, read 2026-12-17T02:06 UTC (25 hours, hourly runner's stored read in product data/upagain_reads.jsonl; Facebook plays 373, average watch 7.8 s)
