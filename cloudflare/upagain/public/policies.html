@@ -3,13 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Up Again shipping, refunds and privacy (owner: "3. fix", 2026-12-01). Live since 2026-12-01. Every line matches what
-     the store does: PayPal takes payment, the owner places the order with a US warehouse supplier, nothing else is
-     collected. No tracking scripts are on the Up Again pages. Since 2026-12-03 the shop page counts visits (owner
-     "Yes"; functions/count.js): plain daily totals, no cookie, no identifier, no IP address kept. The "Cookies and
-     counting" line below says so; any other counting added must be said there too. PayPal's buttons script keeps
-     "__paypal_storage__" in the browser's local storage as soon as the page opens, before any payment (read
-     2026-12-03 in a browser); the same line says so. -->
 <title>Shipping, refunds and privacy | Up Again</title>
 <style>
   :root { --paper:#F7F4EE; --deep:#2E3A4A; --ink:#232A33; --soft:#666B73; }
@@ -70,8 +63,6 @@
 <p>Wavebreak8 (Up Again)<br>Hadudaim 26, Yokneam Hatzafon 2062625, Israel<br>Phone: <a href="tel:+972584016667">+972 58 401 6667</a><br>Email: <a href="mailto:hello@upagaindogs.com">hello@upagaindogs.com</a></p>
 </main>
 <script>
-// Back to where the reader was on the page, not its top (theecommguy's tip 4, owner 2026-12-06). A reader who came
-// from elsewhere still gets the plain link.
 const home = document.querySelector('a.home');
 if (home && document.referrer.startsWith(location.origin + '/dog-stairs-for-older-dogs') && history.length > 1) {
   home.addEventListener('click', e => { e.preventDefault(); history.back(); });
